@@ -60,13 +60,14 @@
           importance: parsed.importance || {},
           solved: parsed.solved || {},
           highlights: parsed.highlights || {},
+          memos: parsed.memos || {},
           dark: !!parsed.dark,
         };
       }
     } catch (e) {
       console.warn('Failed to load state:', e);
     }
-    return { importance: {}, solved: {}, highlights: {}, dark: false };
+    return { importance: {}, solved: {}, highlights: {}, memos: {}, dark: false };
   }
 
   function saveState() {
@@ -300,11 +301,13 @@
       }
 
       if (q) {
+        const memoText = (state.memos[c.id] || '').toLowerCase();
         const inConcept =
           c.title.toLowerCase().includes(q) ||
           c.category.toLowerCase().includes(q) ||
           c.summary.toLowerCase().includes(q) ||
           c.mnemonics.toLowerCase().includes(q) ||
+          memoText.includes(q) ||
           c.keyPoints.some((kp) => kp.toLowerCase().includes(q));
         if (inConcept) return true;
 
@@ -379,6 +382,9 @@
 
   function renderConceptCard(c) {
     const imp = state.importance[c.id] || 0;
+    const row = document.createElement('div');
+    row.className = 'card-memo-row';
+
     const card = document.createElement('article');
     card.className = `concept-card${imp ? ' imp-' + imp : ''}${focusedConceptId === c.id ? ' active-focus' : ''}`;
     card.dataset.conceptId = c.id;
@@ -469,7 +475,20 @@
       }
     });
 
-    return card;
+    const memoText = state.memos[c.id] || '';
+    const memoPanel = document.createElement('aside');
+    memoPanel.className = 'card-memo-panel';
+    memoPanel.innerHTML = `
+      <div class="card-memo-header">
+        <span>✏️ 메모</span>
+        <span class="card-memo-status" data-memo-status="${c.id}">${memoText ? '저장됨' : ''}</span>
+      </div>
+      <textarea class="card-memo-textarea" data-memo-id="${c.id}" placeholder="이 개념·문제에 대한 암기 팁, 헷갈리는 포인트, 나만의 정리를 자유롭게 적어두세요...">${escapeHtml(memoText)}</textarea>
+    `;
+
+    row.appendChild(card);
+    row.appendChild(memoPanel);
+    return row;
   }
 
   function renderCards(resetPage = true) {
@@ -687,6 +706,21 @@
     // Mobile sidebar
     $('openSidebarBtn').addEventListener('click', () => sidebar.classList.add('open'));
     $('closeSidebarBtn').addEventListener('click', () => sidebar.classList.remove('open'));
+
+    // Card memo auto-save
+    cardsContainer.addEventListener('input', (e) => {
+      if (!e.target.classList.contains('card-memo-textarea')) return;
+      const cid = e.target.dataset.memoId;
+      const val = e.target.value;
+      if (val.trim()) {
+        state.memos[cid] = val;
+      } else {
+        delete state.memos[cid];
+      }
+      saveState();
+      const statusEl = cardsContainer.querySelector(`[data-memo-status="${cid}"]`);
+      if (statusEl) statusEl.textContent = val.trim() ? '저장됨' : '';
+    });
 
     // Card interactions (delegated)
     cardsContainer.addEventListener('click', (e) => {
@@ -991,6 +1025,7 @@
             importance: imported.importance || {},
             solved: imported.solved || {},
             highlights: imported.highlights || {},
+            memos: imported.memos || {},
             dark: !!imported.dark,
           };
           saveState();

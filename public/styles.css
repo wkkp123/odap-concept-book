@@ -515,10 +515,10 @@ body.dark .topbar {
 
 /* Content Header */
 .content-header {
-  max-width: 980px;
+  max-width: 100%;
   width: 100%;
-  margin: 0 auto;
-  padding: 22px 24px 8px;
+  margin: 0;
+  padding: 20px 20px 8px;
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
@@ -540,13 +540,83 @@ body.dark .topbar {
 
 /* Cards Container */
 .cards-container {
-  max-width: 980px;
+  max-width: 100%;
   width: 100%;
-  margin: 0 auto;
-  padding: 12px 24px 40px;
+  margin: 0;
+  padding: 12px 20px 40px;
   display: flex;
   flex-direction: column;
   gap: 20px;
+}
+
+/* Card + Right Memo Full-Width Row */
+.card-memo-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 32%);
+  gap: 14px;
+  align-items: stretch;
+}
+
+.card-memo-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-height: 160px;
+}
+
+.card-memo-header {
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.card-memo-status {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-light);
+}
+
+.card-memo-textarea {
+  flex: 1;
+  width: 100%;
+  min-height: 120px;
+  border: none;
+  outline: none;
+  resize: none;
+  padding: 14px 15px;
+  font-family: inherit;
+  font-size: 13.8px;
+  line-height: 1.7;
+  background: #fffdf5;
+  color: var(--text);
+}
+
+body.dark .card-memo-textarea {
+  background: #141c2f;
+}
+
+.card-memo-textarea::placeholder {
+  color: var(--text-light);
+  opacity: 0.7;
+}
+
+@media (max-width: 1100px) {
+  .card-memo-row {
+    grid-template-columns: 1fr;
+  }
+  .card-memo-panel {
+    min-height: 130px;
+  }
 }
 
 /* Concept Card */
