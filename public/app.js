@@ -756,6 +756,22 @@
       }
     });
 
+    // Hide popover immediately when starting a new click/drag outside it, or when text selection is cleared
+    document.addEventListener('mousedown', (e) => {
+      if (e.target.closest('#hlPopover')) return;
+      if (!e.target.closest('mark.user-hl')) {
+        hidePopover();
+      }
+    });
+
+    document.addEventListener('selectionchange', () => {
+      if (!pendingSelection) return;
+      const sel = window.getSelection();
+      if (!sel || sel.isCollapsed || sel.toString().length === 0) {
+        hidePopover();
+      }
+    });
+
     // Drag-to-highlight detection
     document.addEventListener('mouseup', (e) => {
       if (e.target.closest('#hlPopover')) return;
