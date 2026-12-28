@@ -1,0 +1,137 @@
+{
+  "batchId": "batch_30",
+  "subject": "천연물화학",
+  "part": 3,
+  "totalParts": 3,
+  "concepts": [
+    {
+      "category": "천연물화학",
+      "keyPoints": [
+        "**Cardenolide** vs **Bufadienolide** 구분: Cardenolide는 **C23** 골격·불포화 **5원환 lactone**(α,β-unsaturated butenolide)·UV **215~220 nm** 흡수극대(예: **digitoxin**, **lanatoside C**, **purpurea glycoside A**, **K-strophanthin**, **ouabain**), Bufadienolide는 **C24** 골격·불포화 **6원환 lactone**(α-pyrone)·UV **300 nm** 흡수극대(예: **scillaren A**).",
+        "**Digitoxin**: *Digitalis purpurea*의 주배당체로 비당체(**digitoxigenin**)에 **3분자의 D-digitoxose**가 β-결합하며, 원배당체는 **purpurea glycoside A**이다.",
+        "**Keller-Killiani 반응**: 강심배당체의 **2-deoxysugar(digitoxose)** 확인 반응이므로 당이 결합된 **digitoxin**이 양성이다(비당체인 **diginigenin**, 스테롤인 fucosterol·ergosterol, 사포게닌인 hederagenin은 오답).",
+        "함정 구분: **Digitonin**, **Digitogenin**, **Dioscin**은 모두 **스테로이드 사포닌** 계열(비강심배당체 또는 강심용 6원환 락톤 아님)이므로 Bufadienolide 조합에서 제외한다."
+      ],
+      "mnemonics": "오아바인 - 지 - 스트로판틴 (Ouabain = G-strophanthin)",
+      "questionIds": [
+        1411,
+        1412,
+        1413,
+        1414,
+        1415,
+        1416
+      ],
+      "summary": "강심배당체의 두 핵심 골격인 Cardenolide(C23, 5원환 락톤, 215~220 nm)와 Bufadienolide(C24, 6원환 락톤, 300 nm)를 구분하고, Digitoxin의 구조·확인반응(Keller-Killiani) 및 스테로이드 사포닌 함정 선지를 정리한다.",
+      "title": "강심배당체: Cardenolide와 Bufadienolide 비교"
+    },
+    {
+      "category": "천연물화학",
+      "keyPoints": [
+        "**Phenylpropanoid (C6-C3 골격)**: 대표 정유 성분은 **eugenol**, safrole, anethole이며 배당체로 **coniferin**이 있다(함정: warfarin은 쿠마린계, laminaran은 다당류, pyrethrin은 모노테르펜 에스터, geraniin은 엘라지탄닌).",
+        "**Lignan** 정의 및 대표 성분: **C6-C3 단위 2개**가 **C-8과 C-8'(β-β')** 위치에서 결합한 이량체(dimer)로, **schizandrin**(오미자), **sesamin**(참깨), **podophyllotoxin**, **gomisin**, lappaol A가 속한다.",
+        "**Lignan vs Lignin 함정**: '목화된 조직의 세포벽 침착', 'coniferyl alcohol·sinapyl alcohol·p-coumaric acid 공중합'은 고분자 중합체인 **lignin(리그닌)** 설명이므로 lignan과 혼동하지 않는다.",
+        "**Neolignan** 정의 및 대표 성분: C6-C3 단위 2개가 C-8-C-8' 이외의 위치에서 결합한 화합물로, **magnolol**(목련과/후박), **asatone**(세신), **futoenone**, **lithospermic acid**(자초, **항성선자극 hormone 작용**)가 대표적이다."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        1418,
+        1419,
+        1420,
+        1421,
+        1422,
+        1423,
+        1424
+      ],
+      "summary": "C6-C3 골격의 페닐프로파노이드 단량체와 C-8-C-8' 결합 이량체인 Lignan, 그 외 결합 방식의 Neolignan 및 세포벽 고분자인 Lignin의 차이점과 대표 성분을 구분한다.",
+      "title": "페닐프로파노이드(C6-C3), 리그난 및 네오리그난"
+    },
+    {
+      "category": "천연물화학",
+      "keyPoints": [
+        "**Emodin**: 대황, 결명자 등에 함유된 **anthraquinone** 계열 성분이다(함정 비교: ubiquinone=benzoquinone, shikonin=naphthoquinone, aesculin·coumarin=coumarin).",
+        "**Anthraquinone 이량체(dimer)**: **skyrin**과 **luteoskyrin**은 **emodin의 이량체**이며, **sennoside**는 rheinanthrone의 이량체다(tectoquinone, rhein, emodic acid, islandicin은 단량체).",
+        "**Dicumarol**: 콩과 **자주개자리** 등의 목초가 부패할 때 생성되는 비스쿠마린(bis-coumarin) 성분으로, **비타민 K의 작용을 저해**해 혈전증 예방·치료에 활용되며 **warfarin의 선도화합물**이다(bergapten·nodakenetin은 furanocoumarin, capillarin·cnidilide는 정유·phthalide)."
+      ],
+      "mnemonics": "이량체 정리: rheinanthrone 이량체 = 센노사이드, emodin 이량체 = 스카이린·로테오스카이린",
+      "questionIds": [
+        1425,
+        1426,
+        1427
+      ],
+      "summary": "대황·결명자의 안트라퀴논 단량체(Emodin) 및 이량체(Skyrin)와, 자주개자리 부패 시 생성되어 비타민 K를 길항하는 항응고 선도화합물 Dicumarol의 핵심 특징을 정리한다.",
+      "title": "안트라퀴논(단량체·이량체) 및 비스쿠마린(Dicumarol)"
+    },
+    {
+      "category": "천연물화학",
+      "keyPoints": [
+        "**Flavonoid (C6-C3-C6) 생합성**: A-ring은 **polyketide 경로**, B-ring과 C3 연결부는 **shikimate 경로**가 결합된 **혼합 생합성**으로 생성된다(**Daidzein** 등). 단, 혼합 경로 선지가 없는 단독 문항에서 flavone의 주된 생합성 경로를 물을 때는 **shikimic acid pathway**가 정답이다(함정: berberine=알칼로이드, geraniin=엘라지탄닌, plumieride=이리도이드, resveratrol=C6-C2-C6 스틸벤).",
+        "**골격 분류 (B-ring 결합 위치)**: **Flavone**(C-2 결합)은 **vitexin, apigenin, wogonin, genkwanin, baicalein**; **Flavonol**(C-2 결합, 3-OH)은 **kaempferol, quercetin, myricetin, rutin**; **Flavanone**은 **hesperidin, naringin**; **Isoflavone**(C-3 결합)은 **formononetin, daidzein, daidzin, puerarin**이다.",
+        "**Kaempferol**: 이질풀·찔레꽃의 위과·칡 잎 등에 널리 배당체로 함유된 **flavonol** 골격(quercetin보다 B-ring OH가 1개 적음)이며 **Multiflorin A의 aglycone**이다.",
+        "**Formononetin**: 콩과 **황기, 감초(Glycyrrhiza속) 뿌리**에 함유되며 **이뇨작용**을 나타내는 **isoflavone(isoflavonoid)**계 식물성 에스트로겐이다(daidzin·puerarin은 칡·대두의 진정·진경 작용 배당체)."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        1428,
+        1429,
+        1430,
+        1431,
+        1432,
+        1433,
+        1434
+      ],
+      "summary": "플라보노이드와 이소플라보노이드의 C6-C3-C6 혼합 생합성 경로(Polyketide + Shikimate), 세부 골격(Flavone·Flavonol·Flavanone·Isoflavone) 분류, Kaempferol 및 Formononetin의 기원·효능을 정리한다.",
+      "title": "플라보노이드와 이소플라보노이드(골격·생합성·대표 성분)"
+    },
+    {
+      "category": "천연물화학",
+      "keyPoints": [
+        "**Gallotannin (가수분해형)**: 가수분해 시 당 또는 **polyalcohol**과 **gallic acid**를 생성하며, **acerotannin**, **hamamellitannin**, **오배자 tannin**, 몰식자 tannin이 속한다.",
+        "**Ellagitannin (가수분해형)**: **geraniin**, **chebulagic acid**, **corilagin**(인도산 **가자**에서 얻는 백색 분말, 수렴약·피혁제조), **isoterchebin**, **agrimonin**(가수분해형 tannin **oligomer/dimer**)이 해당한다.",
+        "**축합형 탄닌 (Condensed tannin)**: **(+)-catechin, (-)-epicatechin** 등 **flavan-3-ol**을 기본 골격으로 하며, **rhatannin**과 홍차의 홍색소인 **theaflavin**, **thearubigin**이 속한다.",
+        "함정 구분: **chlorogenic acid**는 사과 과실의 껍질을 벗겨 방치할 때 산화 갈변하는 성분(caffeic acid + quinic acid)으로 ellagitannin이 아니다."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        1435,
+        1436,
+        1437,
+        1438,
+        1439,
+        1440,
+        1441
+      ],
+      "summary": "탄닌을 가수분해형(Gallotannin·Ellagitannin)과 축합형(Flavan-3-ol 골격)으로 나누어 대표 성분(Acerotannin, Hamamellitannin, Corilagin, Geraniin, Agrimonin, Catechin)과 오답 함정을 구별한다.",
+      "title": "탄닌의 분류: 가수분해형(Gallotannin·Ellagitannin)과 축합형"
+    },
+    {
+      "category": "천연물화학",
+      "keyPoints": [
+        "**Tomatidine**: **spirosolane**형 steroid alkaloid이다(함정 비교: solanine=solanidane계 배당체, jervine=C-nor-D-homosteroid형 veratrum alkaloid, kurchiline=pregnane계 steroid alkaloid, shinonomenine=morphinan형).",
+        "**Papaverine**: **아편**에 함유된 **isoquinoline** 구조를 지니는 성분이다(주의: berberine은 황련·황백, higenamine은 부자 등의 isoquinoline 알칼로이드로 아편 성분이 아니며, aconitine은 부자의 diterpene alkaloid이다).",
+        "**Reserpine**: **인도사목**(*Rauwolfia*)에서 분리된 **indole alkaloid**로, 시냅스 과립에서 **catecholamine 신경전달물질 고갈**(저장 감소)을 통해 정신병 치료 및 혈압강하 작용을 나타내며 **α-methyl DOPA** 개발의 모태가 되었다."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        1417,
+        1442,
+        1443
+      ],
+      "summary": "스테로이드 알칼로이드(Spirosolane형 Tomatidine), 아편의 이소퀴놀린 알칼로이드(Papaverine), 인도사목의 인돌 알칼로이드(Reserpine)의 구조 분류·기원 생약·작용기전을 정리한다.",
+      "title": "주요 알칼로이드: Steroid·Isoquinoline·Indole 계열"
+    },
+    {
+      "category": "천연물화학",
+      "keyPoints": [
+        "**6-Shogaol**: **건강**(말린 생강)에서 발견되는 **diarylheptanoid** 계통 성분으로, 생강의 gingerol이 **탈수 반응**을 거치며 생성되어 함량이 증가한다(함정: juglone·shikonin은 naphthoquinone, morusin·wogonin은 flavone).",
+        "**Eicosapentaenoic acid (EPA)**: ω-3 계열 C20:5 불포화지방산으로 **5원환을 가지지 않고**, **arachidonic acid(AA)가 TXA2로 생성되는 과정을 저해**하여 혈전증 예방과 관련된다(함정: prostaglandin·prostacyclin은 5원환 보유, thromboxane은 6원환 보유, leukotriene은 염증 매개체)."
+      ],
+      "mnemonics": "슈가(shogaol) - 탈수되면(물이 증발하면) 슈가만 남겠지, 건강에서 나오기도 하고",
+      "questionIds": [
+        1444,
+        1445
+      ],
+      "summary": "생강(건강)의 탈수 생성 디아릴헵타노이드인 6-Shogaol과, 아라키돈산의 TXA2 전환을 억제하여 혈전증을 예방하는 비고리형 ω-3 지방산 EPA의 핵심 특징을 정리한다.",
+      "title": "생강 디아릴헵타노이드(6-Shogaol) 및 오메가-3 지방산(EPA)"
+    }
+  ]
+}

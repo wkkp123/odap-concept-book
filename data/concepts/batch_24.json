@@ -1,0 +1,189 @@
+{
+  "batchId": "batch_24",
+  "subject": "생화학",
+  "part": 3,
+  "totalParts": 3,
+  "concepts": [
+    {
+      "category": "생화학",
+      "keyPoints": [
+        "호기성 생물에서 1분자당 생성되는 에너지(ATP) 크기 순서: **palmitate (16:0)**(약 106 ATP) > **glucose**(약 30~32 ATP) > **alanine**(탄소 3개 아미노산, 약 15 ATP). 포화지방산은 탄소당 환원 상태가 가장 높아 에너지 수율이 가장 크다.",
+        "**지방산 생합성 속도 결정 단계(rate-limiting step)**: **Acetyl-CoA carboxylase (ACC)**가 촉매하여 `Acetyl-CoA (2C) + HCO₃⁻(CO₂) + ATP → **Malonyl-CoA (3C)** + ADP + Pi` 반응을 수행한다.",
+        "**비오틴(Biotin, 비타민 B₇)**은 CO₂를 운반하는 **카르복실화효소(ACC 등)의 필수 조효소**이므로, 비오틴 결핍 시 **지방산 생합성에 결함**이 발생한다(β-산화나 해당과정 저해가 아님).",
+        "지방산 생합성에서 탄소 사슬 연장을 위해 반복되는 핵심 2탄소 공여 중간체는 **Malonyl-CoA**이다(탈탄산 반응이 C-C 결합 형성의 추진력 제공, 7회 반복 시 팔미트산 16:0 합성).",
+        "혼동 대사체 구분: **Acyl-CoA**(지방산 β-산화 활성화 형태), **HMG-CoA**(콜레스테롤·케톤체 합성 중간체), **Succinyl-CoA**(TCA 회로·헴 합성 전구체), **Propionyl-CoA**(홀수 탄소 지방산 및 Val·Ile·Met·Thr 분해 산물).",
+        "**퍼옥시좀(Peroxisome)**의 **초장쇄 지방산(VLCFA, C22 이상) 분해 효소** 또는 막 수송 단백질(**ABCD1**) 결핍 시 **부신백질이영양증(Adrenoleukodystrophy, ALD)**이 발생한다(X-연관 열성 유전, 뇌 백질 수초 및 부신 피질 파괴)."
+      ],
+      "mnemonics": "지방산 합성 시동 = ACC(아세틸-CoA 카르복실화효소) + 비오틴 → 말로닐-CoA(Malonyl-CoA) 생성",
+      "questionIds": [
+        477,
+        478,
+        479,
+        480,
+        520
+      ],
+      "summary": "지방산의 에너지 수율(팔미트산 > 포도당 > 알라닌), Acetyl-CoA carboxylase와 비오틴을 통한 Malonyl-CoA 기반 지방산 생합성 및 퍼옥시좀 지방산 분해 결함 질환(ALD)을 정리합니다.",
+      "title": "지방산 생합성·에너지 수율 및 퍼옥시좀 대사 이상"
+    },
+    {
+      "category": "생화학",
+      "keyPoints": [
+        "**콜레스테롤 생합성 속도 결정 효소**: **HMG-CoA reductase**로, `HMG-CoA + 2 NADPH + 2 H⁺ → **Mevalonate(메발론산)** + CoA-SH + 2 NADP⁺` 반응을 촉매한다.",
+        "**스타틴(Statin)** 계열 고지혈증 치료제의 경쟁적 저해 표적이 **HMG-CoA reductase**이며, **인슐린**은 탈인산화로 효소를 활성화하고 **글루카곤** 및 세포 내 콜레스테롤 증가는 활성을 억제한다.",
+        "**LDL (저밀도 지단백)**: 혈중에서 IDL 대사로 형성되어 **간 → 말초 조직으로 콜레스테롤을 운반**하며, 혈중 농도 상승 시 대식세포를 **거품세포(foam cell)**로 만들어 **죽상동맥경화증**을 유발한다.",
+        "기타 지단백질 기능: **Chylomicron**(소장 합성, 외인성 중성지방 운반), **VLDL**(간 합성, 내인성 중성지방 운반), **IDL**(VLDL 분해 중간산물, 간 재흡수 또는 LDL 전환), **HDL**(간·소장 합성, 말초 잉여 콜레스테롤을 간으로 역수송하여 동맥경화 예방).",
+        "**지단백질 밀도 높은 순서**(단백질 비율↑, 지질 비율↓): **HDL > LDL > (IDL) > VLDL > Chylomicron** (입자 **크기·직경 순서는 정반대**: Chylomicron > VLDL > IDL > LDL > HDL)."
+      ],
+      "mnemonics": "밀도 순서 = H(High) > L(Low) > V(Very Low) > Chylomicron (이름 그대로 밀도가 높은 것부터 배열)",
+      "questionIds": [
+        481,
+        482,
+        483
+      ],
+      "summary": "콜레스테롤 합성의 핵심 효소인 HMG-CoA reductase 기전과 지단백질(Chylomicron, VLDL, IDL, LDL, HDL)의 운반 지질·밀도 순서를 정리합니다.",
+      "title": "콜레스테롤 생합성과 지단백질(Lipoprotein) 분류"
+    },
+    {
+      "category": "생화학",
+      "keyPoints": [
+        "핵산의 기본 단위 비교: **Nucleoside(뉴클레오사이드)** = 염기 + 오탄당 (예: Adenosine), **Nucleotide(뉴클레오타이드)** = 염기 + 오탄당 + **인산기(Phosphate group)** → 양자의 차이는 **인산기의 존재 유무**이다.",
+        "핵산(DNA/RNA)을 완전히 가수분해하면 **인산(Phosphoric acid)**, **오탄당(5-Carbon sugar)**, **질소 염기(Purines: Adenine/Guanine, Pyrimidines)**가 생성되며, 염기+오탄당 결합체인 **Adenosine(뉴클레오사이드)**은 완전 가수분해 산물이 아니다.",
+        "**PRPP (5-phosphoribosyl-1-pyrophosphate)**: 오탄당 인산 경로의 Ribose-5-phosphate와 ATP로부터 생성되며, **퓨린(Purine)과 피리미딘(Pyrimidine) 뉴클레오타이드 생합성(신생합성 및 회수 경로) 모두의 공통 핵심 중간체**이다.",
+        "**피리미딘(Pyrimidine) 생합성**: 고리를 먼저 만든 뒤 PRPP와 결합하여 핵심 중간체인 **OMP (Orotidine 5'-monophosphate)**를 생성하고, 탈탄산을 거쳐 UMP → CTP/dTMP로 전환된다(Uric acid, Hypoxanthine, IMP, AMP는 퓨린 대사 물질).",
+        "**피리미딘 고리 원자 기원**: **Carbamoyl phosphate**가 **N3 질소와 C2 탄소**를 제공하고(N3의 궁극적 기원은 글루타민), **Aspartate(아스파르트산)**가 나머지 **N1·C4·C5·C6**를 제공한다(UTP→CTP 전환 시 아미노기는 Glutamine 제공).",
+        "**퓨린(Purine) 생합성 분기점(IMP)**: **IMP → AMP** 합성에는 아미노기 공여체로 **Aspartate**(에너지원 **GTP**)가 필요하고, **IMP → XMP → GMP** 합성에는 아미노기 공여체로 **Glutamine**(에너지원 **ATP**)이 필요하다."
+      ],
+      "mnemonics": "A-A / G-G 법칙: AMP는 Aspartate(에너지 GTP), GMP는 Glutamine(에너지 ATP) — 아미노산은 앞글자 일치, 고에너지 뉴클레오타이드는 서로 반대",
+      "questionIds": [
+        484,
+        485,
+        486,
+        487,
+        488,
+        489,
+        490
+      ],
+      "summary": "뉴클레오사이드·뉴클레오타이드의 구조 차이, 완전 가수분해 산물, 공통 전구체 PRPP, 그리고 피리미딘(OMP, carbamoyl phosphate)과 퓨린(AMP/GMP) 신생합성 경로를 정리합니다.",
+      "title": "핵산의 기본 구조와 퓨린·피리미딘 뉴클레오타이드 생합성"
+    },
+    {
+      "category": "생화학",
+      "keyPoints": [
+        "**Adenosine deaminase (ADA)** 결핍 시 분해되지 못한 **dATP**가 축적되어 DNA 합성의 핵심 효소인 **Ribonucleotide reductase**를 강력히 억제 → T·B 림프구가 사멸하여 **중증복합면역결핍증(SCID)**이 발생한다.",
+        "퓨린 분해 최종 단계(`Hypoxanthine → Xanthine → Uric acid`)를 촉매하는 효소는 **Xanthine oxidase(잔틴 산화효소)**이다.",
+        "혈중 요산 과다 및 관절 내 **sodium urate 결정** 침착으로 인한 **통풍(gout)** 치료제(**Allopurinol**, **Febuxostat**)는 **Xanthine oxidase 억제**를 통해 요산 생성을 차단한다(ADA 억제=SCID 유발, Thymidylate synthase 억제=항암 기전).",
+        "**HGPRT (Hypoxanthine-guanine phosphoribosyltransferase)** 결핍에 의한 **X-연관 열성 유전 질환**은 **레쉬-니한 증후군(Lesch-Nyhan syndrome)**이며, 퓨린 회수 경로 장애로 요산이 과다 축적되어 **통풍(gout)** 및 신경학적 증상(자해 행동 등)이 나타난다.",
+        "문제 구분: 'HGPRT 효소 결핍으로 요산이 축적되는 질환'을 직접 묻는 경우 **레쉬-니한 증후군**이 정답이며, '레쉬-니한 증후군과 관련 있는 질환'을 묻는 경우 **gout(통풍)**이 정답이다."
+      ],
+      "mnemonics": "ADA 결핍 → dATP 축적 → SCID / HGPRT 결핍 → 레쉬-니한(통풍 동반) / 통풍약 = Xanthine oxidase 억제",
+      "questionIds": [
+        491,
+        492,
+        493,
+        494,
+        495
+      ],
+      "summary": "퓨린 분해 및 회수 경로의 핵심 효소(ADA, Xanthine oxidase, HGPRT)와 관련된 유전 질환(SCID, 레쉬-니한 증후군) 및 통풍 치료 기전을 정리합니다.",
+      "title": "퓨린 대사 이상 질환(SCID·통풍·Lesch-Nyhan) 및 치료 기전"
+    },
+    {
+      "category": "생화학",
+      "keyPoints": [
+        "**DNA 이중나선 구조**: ① **소수성 염기**는 나선 **내부**에서 염기 겹침(base-stacking)으로 안정화, ② 친수성 **인산기(당-인산 골격)**는 **바깥쪽**에서 **음전하(-)**를 띠어 양전하 히스톤과 결합, ③ B-DNA **1회전당 거리 3.4 nm**(약 10~10.5 bp), ④ 두 가닥은 **상보적**·역평행 결합.",
+        "**Primase**: DNA 중합효소는 기존 사슬의 자유 3'-OH 말단에만 뉴클레오타이드를 붙일 수 있으므로, 복제 개시 시 주형에 상보적인 **짧은 RNA 프라이머**를 먼저 합성해 주는 RNA 중합효소이다.",
+        "**Telomerase (텔로머라아제)**: 진핵생물 선형 염색체 말단의 반복 서열(인간 `5′-TTAGGG-3′`)을 연장하는 **역전사효소(TERT)**로, 내부에 **주형 RNA(TERC)**를 자체 보유하여 말단 복제 문제(end-replication problem)를 해결한다.",
+        "**DNA gyrase (원핵생물 Type II topoisomerase)**: 복제 시 이중나선 풀림으로 발생하는 양의 **초나선(supercoiling)**을 해소하기 위해 **DNA 이중가닥을 일시적으로 절단한 뒤 재연결**한다(퀴놀론계 항생제 표적). 구분: **DNA helicase**(ATP 소모해 수소결합 절단), **DNA ligase**(절편 인산다이에스터 결합 연결).",
+        "자외선(UV) 노출로 생성된 **피리미딘(티민) 이합체**를 잘라내고 복구하는 **뉴클레오타이드 절제 복구(Nucleotide Excision Repair, NER)** 경로의 유전적 결함·불활성화로 발생하는 상염색체 열성 질환은 **색소성 건피증(Xeroderma pigmentosum, XP)**이다."
+      ],
+      "mnemonics": "Gyrase = 이중가닥 절단·재연결로 초나선 해소 / NER 결함 = 색소성 건피증(XP)",
+      "questionIds": [
+        496,
+        500,
+        501,
+        502,
+        503,
+        504
+      ],
+      "summary": "DNA 이중나선의 물리화학적 특성, DNA 복제 핵심 효소(Primase, Telomerase, DNA gyrase) 및 자외선 손상 수복(NER) 결함 질환인 색소성 건피증을 정리합니다.",
+      "title": "DNA 이중나선 구조, 복제 효소 및 DNA 수복 결함(색소성 건피증)"
+    },
+    {
+      "category": "생화학",
+      "keyPoints": [
+        "**오페론(Operon)**: **원핵생물에만 존재**하는 유전자 발현 조절 단위로, **프로모터(Promoter) + 작동유전자(Operator) + 구조유전자(Structural genes)**로 구성된다(예: *lac* 오페론, *trp* 오페론).",
+        "**대장균(*E. coli*)의 포도당(glucose) 고갈 시**: 세포 내 **cAMP 농도 상승** → **CAP-cAMP 복합체**가 *lac* 오페론의 CAP 부위에 결합 → **RNA 중합효소가 프로모터에 잘 결합하도록 촉진**(양성 조절).",
+        "원핵생물의 **전사(transcription) 종결**에 관여하는 인자는 **로우(ρ, Rho) 단백질**이다(참고: Pribnow box = 원핵생물 프로모터 `-10` 부위, 대체 σ 인자 = 프로모터 인식 개시 인자).",
+        "**히스톤(Histone)**: 진핵생물에서 음전하 DNA와 결합하는 **염기성 단백질**로, **아세틸화(전사 활성화)** 또는 **메틸화** 등의 변형을 통해 전사 조절에 핵심 역할을 한다(Ferritin·Keratin·Albumin·Globulin은 비관련 단백질).",
+        "**TATA box**: 핵막을 가진 **진핵생물**의 DNA 프로모터에 존재하는 핵심 요소이다(함정 선지 구분: **샤인-달가르노 서열** = 원핵생물 mRNA의 리보솜 결합 부위, **RISC** = RNA 간섭 복합체, **CREB** = 전사인자).",
+        "**snRNA (소핵 RNA)**: **진핵세포의 핵에서만** 발견되며, snRNP·스플라이소좀을 형성하여 **pre-mRNA의 인트론을 제거하고 엑손을 잇는 스플라이싱**을 통해 **mature mRNA**로 가공한다.",
+        "**miRNA vs siRNA**: 둘 다 **Dicer**에 의해 절단된 후 RISC와 결합하지만, **miRNA**는 표적 mRNA와 **불완전 상보 결합(hairpin 구조 등)**을 하여 주로 **번역을 억제**하고, **siRNA**는 완전 상보 결합으로 표적 mRNA를 직접 절단·분해한다."
+      ],
+      "mnemonics": "원핵 O-peron / 진핵 프로모터 = TATA box / miRNA = 미(mi)완전 결합·번역 억제, siRNA = 씨(si)원하게 절단",
+      "questionIds": [
+        498,
+        499,
+        505,
+        506,
+        507,
+        508,
+        509
+      ],
+      "summary": "원핵생물 오페론(lac 오페론, ρ 종결인자)과 진핵생물 전사·전사 후 조절 인자(히스톤, TATA box, snRNA, miRNA/siRNA)를 비교 정리합니다.",
+      "title": "원핵·진핵생물의 전사 조절, 오페론 및 비암호화 RNA"
+    },
+    {
+      "category": "생화학",
+      "keyPoints": [
+        "**mRNA 번역 아미노산 개수 계산 규칙**: 5′ → 3′ 방향으로 읽으며 **첫 번째 개시코돈(AUG) 앞부분은 모두 버린다**. 첫 **AUG를 1번**으로 하여 3염기씩 끊어 읽다가 **종결코돈(UAA, UAG, UGA)**을 만나면 즉시 멈추며 **종결코돈은 개수에 포함하지 않는다**(예: `5′-ACCGAC-AUG-UCA-GGG-AGA-UAA-...` → `AUG, UCA, GGG, AGA` 총 **4개**).",
+        "**종결소실 돌연변이(Nonstop / Read-through mutation)**: 정상 종결코돈이 아미노산 지정 코돈으로 바뀌는 점돌연변이로, 단백질 길이가 정상보다 길어진다(예: β-globin 141개 → 172개 아미노산 = **`UAA → CAA`**; 참고: `UAA → UAG`는 동일 종결코돈, `CGA → UGA`는 조기 종결로 짧아짐).",
+        "**Thymidylate synthase inhibitor**: `dUMP → dTMP` 합성을 차단하여 DNA 복제에 필요한 티미딜산 고갈(**thymineless death**)을 유도해 암세포 성장을 억제한다(대표 약물: **5-FU**, pemetrexed).",
+        "**Etoposide(에토포사이드)**: **Topoisomerase II 억제제**로 DNA 절단 후 재결합(religation)을 방해하여 DNA 이중가닥 절단을 축적시킴으로써 **DNA 복제(replication)를 억제**하는 항암제이다.",
+        "**Ricin(리신), Diphtheria toxin(디프테리아 독소), Puromycin(퓨로마이신)**이 공통적으로 저해하는 과정은 **번역(Translation, 단백질 합성)**이다."
+      ],
+      "mnemonics": "종결코돈 3총사 = UAA, UAG, UGA (첫 AUG부터 세고 종결코돈 직전에서 스톱!)",
+      "questionIds": [
+        497,
+        510,
+        511,
+        512,
+        513
+      ],
+      "summary": "mRNA 코돈 번역 개수 계산법, 종결소실 돌연변이, 그리고 뉴클레오타이드 합성·DNA 복제·단백질 번역을 표적하는 항암제 및 독소 기전을 정리합니다.",
+      "title": "번역·돌연변이 및 핵산·단백질 합성 저해 약물·독소"
+    },
+    {
+      "category": "생화학",
+      "keyPoints": [
+        "**제한효소(Restriction enzyme)**: 재조합 인슐린, 인간 성장호르몬, erythropoietin 등 재조합 단백질 생산 시 **특정 회문 염기서열을 인식하여 원하는 DNA 및 벡터를 절단**하는 효소이다(절단된 조각을 연결하는 효소는 **DNA ligase**).",
+        "**중합효소연쇄반응(PCR, Polymerase Chain Reaction)**: ① **변성(Denaturation)**: 주형 dsDNA를 가열해 단일가닥으로 분리 → ② **결합(Annealing)**: primer가 단일가닥 주형에 결합 → ③ **신장(Extension)**: 내열성 **DNA polymerase(Taq 등)**로 DNA 증폭을 반복하는 기술이다(진단, 법의학, 진화 연구 활용).",
+        "**플라스미드(Plasmid)**: 박테리아의 **주 DNA(염색체)와는 별개로 존재하는 환형 DNA 분자**로, 유전자 재조합에서 **유전자 전달체(벡터)**로 사용되며 단백질 외피가 없는 순수 핵산으로 세포 내에 머물러도 질환을 일으키지 않는다."
+      ],
+      "mnemonics": "PCR 3단계 = 변성(95℃) → 결합(55℃) → 신장(72℃)",
+      "questionIds": [
+        514,
+        515,
+        516
+      ],
+      "summary": "유전자 재조합의 핵심 도구인 제한효소와 플라스미드 벡터, 그리고 DNA 증폭 기술인 PCR의 3단계 원리를 정리합니다.",
+      "title": "유전자 재조합 효소, PCR 및 플라스미드 벡터"
+    },
+    {
+      "category": "생화학",
+      "keyPoints": [
+        "**조효소와 비타민 전구체**: **NAD⁺ / NADP⁺**는 **Niacin(나이아신, 비타민 B₃)**으로부터, **FAD / FMN**은 **Riboflavin(리보플라빈, 비타민 B₂)**으로부터 합성된다(참고: Thiamine B₁→TPP, Pantothenic acid B₅→CoA, Biotin B₇→카르복실화효소, Folic acid B₉→THF).",
+        "**미토콘드리아 전자전달계(ETC) 전자 운반체**: **Coenzyme Q(유비퀴논)**와 **Cytochrome(시토크롬)**이 전자 운반체로 작용한다(**Acetyl-CoA**는 아세틸기 운반체, **NADPH**는 생합성 환원력 공여체로 ETC 직접 운반체가 아님).",
+        "**글리코겐 분해 칼슘 신호전달**: 혈당 상승 호르몬(에피네프린 α₁ 수용체 등 → Gq → PLC → IP₃) 자극 시 간세포의 **소포체(endoplasmic reticulum, ER)**에서 **Calcium (Ca²⁺)**이 방출되어 칼모듈린·phosphorylase kinase를 거쳐 **글리코겐 분해**를 유도한다.",
+        "**이당류 구조와 소화**: **Maltose(엿당)**는 2개의 **D-glucose가 α-1,4-glycosidic bond**로 결합해 포유류가 소화할 수 있다. 비교: **Cellobiose**(D-glucose 2개 **β-1,4 결합**, 포유류 소화 불가), **Sucrose**(Glu+Fru α,β-1,2 결합), **Lactose**(Gal+Glu β-1,4 결합), **Sucralose**(설탕의 -OH 3개를 Cl로 치환한 인공감미료)."
+      ],
+      "mnemonics": "N은 N(NAD⁺ ← Niacin), F는 R(FAD ← Riboflavin) / 엿당(Maltose) = 포유류 소화 가능한 α-1,4 포도당 이당류",
+      "questionIds": [
+        517,
+        518,
+        519,
+        521
+      ],
+      "summary": "NAD⁺/FAD의 비타민 전구체, 전자전달계 운반체(CoQ·Cytochrome), 간세포 ER의 Ca²⁺ 매개 글리코겐 분해 신호전달 및 이당류(Maltose vs Cellobiose) 특성을 정리합니다.",
+      "title": "탄수화물(이당류), 조효소·전자전달계 및 글리코겐 분해 신호전달"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "batchId": "batch_22",
+  "subject": "생화학",
+  "part": 1,
+  "totalParts": 3,
+  "concepts": [
+    {
+      "category": "탄수화물 대사",
+      "keyPoints": [
+        "**Embden-Meyerhof pathway**: **혐기적 조건**에서 포도당(glucose)이 분해되는 **해당과정(glycolysis)**의 동의어이다. (구분: HMP shunt는 오탄당 인산 경로, glycogenesis는 글리코겐 합성, glycogenolysis는 분해, citric acid cycle은 호기적 대사)",
+        "**해당과정 ATP 수지(Kinase 4형제)**: 앞 2단계 효소(**hexokinase**, **phosphofructokinase**)는 ATP를 소비(-2 ATP)하고, 뒤 2단계 효소(**phosphoglycerate kinase**, **pyruvate kinase**)는 **기질수준 인산화(substrate-level phosphorylation)**로 ATP를 직접 생성(+4 ATP)한다. (enolase, glucokinase, aldolase, mutase, isomerase는 ATP 생성 안 함)",
+        "**PFK-1 조절**: fructose 6-phosphate → fructose 1,6-bisphosphate 비가역 단계를 촉매하는 **phosphofructokinase-1(PFK-1)**의 가장 강력한 알로스테릭 활성인자는 **fructose 2,6-bisphosphate (F2,6BP)**이다. (식후 인슐린 분비 → PFK-2 활성 → F2,6BP 증가 → ATP 억제 해제 및 PFK-1 촉진, 동시에 FBPase-1 억제). 반면 **ATP**, **NADH**, **citrate**는 PFK-1을 **억제**한다.",
+        "**탈수 반응 효소**: 해당과정에서 2-phosphoglycerate로부터 **물 한 분자(H2O)가 빠져나가며(탈수)** phosphoenolpyruvate(PEP)를 생성하는 효소는 **enolase**이다.",
+        "**Pyruvate kinase 조절**: 해당과정의 마지막 비가역 단계 효소로, **acetyl-CoA**, 긴사슬 지방산, **ATP**, **alanine**, 간에서의 **글루카곤**(인산화)은 활성을 **억제**한다. 반면 앞단계 산물인 **fructose 1,6-bisphosphate (F1,6BP)**(피드포워드 활성화)와 **AMP**는 활성을 **촉진**한다.",
+        "**혐기적 발효 효소**: 효모(yeast) 등에서 **pyruvate가 에탄올로 분해**되는 알코올 발효 첫 단계(pyruvate → acetaldehyde + CO2)에 관여하는 효소는 **pyruvate decarboxylase**(조효소: 비타민 B1 유도체 **TPP**)이며, 이후 alcohol dehydrogenase가 NADH를 산화시켜 에탄올을 만든다. 반면 인체 근육·적혈구의 젖산 발효에는 **lactate dehydrogenase(LDH)**가 관여한다."
+      ],
+      "mnemonics": "해당과정 ATP kinase 4형제: 앞 2명(Hexokinase, PFK)은 ATP 씀(-2 ATP), 뒤 2명(Phosphoglycerate kinase, Pyruvate kinase)은 ATP 범(+4 ATP)",
+      "questionIds": [
+        389,
+        390,
+        391,
+        392,
+        393,
+        399
+      ],
+      "summary": "해당과정(Embden-Meyerhof pathway)의 전체 흐름, 기질수준 인산화 ATP 생성 효소, 탈수 효소(enolase), 핵심 조절(PFK-1, Pyruvate kinase) 및 혐기성 발효 효소를 정리한 개념 카드이다.",
+      "title": "해당과정(Glycolysis) 경로·조절 효소 및 혐기적 발효"
+    },
+    {
+      "category": "탄수화물 대사",
+      "keyPoints": [
+        "**적혈구의 포도당 수송**: 적혈구 막의 **glucose 투과효소(GLUT1)**를 통해 포도당이 세포 내로 이동하는 수송 방식은 ATP를 소모하지 않고 수송체 매개로 농도 기울기를 따라 이동하는 **촉진확산(facilitated diffusion)**이다. (단순확산·1차/2차 능동수송·삼투현상 아님)",
+        "**Pyruvate kinase(PK) 결핍성 용혈성 빈혈**: 성숙한 **적혈구(RBC)**는 미토콘드리아가 없어 산화적 인산화가 불가능하며, 오직 **해당과정의 기질수준 인산화**로만 세포막 **Na+/K+-ATPase** 유지용 ATP를 생산한다. 따라서 **pyruvate kinase**가 결핍되면 기질수준 인산화 ATP 생산이 급감해 이온 펌프 장애와 적혈구 파괴가 일어나 **만성 용혈성 빈혈**이 발생한다(해당과정 효소 결핍성 용혈성 빈혈의 90~95%).",
+        "**Warburg effect(바르부르크 효과, 호기성 해당작용)**: **암세포**가 산소가 충분한 호기성 조건에서도 미토콘드리아 산화적 인산화 대신 **포도당 흡수율과 해당과정(glycolysis)을 비정상적으로 크게 증가**시켜 젖산(lactate)을 다량 생성하는 현상이다. (오답 구분: Bohr effect는 H+/CO2 증가 시 헤모글로빈 산소 친화도 감소, Wernicke-Korsakoff 증후군은 티아민 결핍, ketogenesis는 케톤체 생성)"
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        395,
+        396,
+        422
+      ],
+      "summary": "적혈구의 포도당 촉진확산, 미토콘드리아 부재로 인한 Pyruvate kinase 결핍성 용혈성 빈혈 기전, 그리고 암세포의 바르부르크 효과를 정리한 개념 카드이다.",
+      "title": "적혈구 포도당 수송·용혈성 빈혈 및 암세포 바르부르크 효과"
+    },
+    {
+      "category": "탄수화물 대사",
+      "keyPoints": [
+        "**오탄당 인산 경로(Pentose Phosphate Pathway, HMP shunt)**: 세포질에서 진행되며, 산화적 단계(G6PD 및 6-phosphogluconate dehydrogenase)에서 조효소로 **NADP+**를 전자 수용체로 이용하여 환원형 분자인 **NADPH**를 생산한다. (CoA, FAD+, NAD+, Biotin, PLP, TPP 아님)",
+        "**NADPH의 4대 필수 사용처**: ① **지방산 생합성**(세포질에서 아세틸-CoA로부터 팔미트산 합성 시 환원제), ② **콜레스테롤 및 스테로이드 호르몬 합성**, ③ 간 마이크로솜 **시토크롬 P450(CYP450) 약물 대사**, ④ 산화된 글루타티온(GSSG)을 환원형 **글루타티온(GSH)으로 환원**(항산화 방어). (함정: TCA 회로, 요소 회로, 글리코겐 합성/분해에는 직접 관여하지 않음)",
+        "**G6PD 결핍증(Glucose-6-phosphate dehydrogenase 결핍)**: HMP shunt 첫 단계 속도조절 효소인 **G6PD**가 결핍된 환자는 적혈구 내 **NADPH**와 환원형 글루타티온(GSH)이 부족하다. 이 상태에서 항균제 **chloramphenicol**, 항말라리아제 **primaquine** 등 산화 스트레스를 유발하는 약물을 복용하면 적혈구가 파괴되어 **용혈성 빈혈(hemolytic anemia)**이 발생한다."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        394,
+        412,
+        413,
+        414,
+        415
+      ],
+      "summary": "오탄당 인산 경로(HMP shunt)의 조효소(NADP+ → NADPH), NADPH가 필수적으로 쓰이는 환원적 생합성·해독·항산화 반응, 그리고 G6PD 결핍에 의한 약물 유발성 용혈성 빈혈을 정리한 개념 카드이다.",
+      "title": "오탄당 인산 경로(HMP shunt)와 NADPH·G6PD 결핍증"
+    },
+    {
+      "category": "탄수화물 대사",
+      "keyPoints": [
+        "**Cori cycle(코리 회로)**: 격렬한 운동 중 골격근의 혐기성 해당으로 생성된 **젖산(lactate)**이 혈액을 통해 **간**으로 이동하여 **포도당 신생합성(gluconeogenesis)**을 거쳐 포도당으로 전환된 뒤 다시 근육으로 공급되는 순환 회로이다. (구분: glucose-alanine cycle은 근육 질소(알라닌)를 간으로 운반, urea cycle은 암모니아 해독)",
+        "**해당과정 vs 당신생합성 공통·우회 효소**: 해당과정의 **7개 가역 반응 효소**(**enolase**, phosphoglycerate mutase, PGK 등)는 당신생합성에 공통으로 관여한다. 반면 **3대 비가역 효소**는 우회 효소로 대체된다: ① Hexokinase/Glucokinase ↔ **Glucose-6-phosphatase**, ② PFK-1 ↔ **Fructose-1,6-bisphosphatase**, ③ Pyruvate kinase ↔ **Pyruvate carboxylase + PEPCK**.",
+        "**당신생합성 반응 장소**: 첫 단계인 **pyruvate → oxaloacetate**(촉매: pyruvate carboxylase, 조효소 **biotin**)만 **미토콘드리아 기질**에서 일어나며, malate 셔틀로 나온 뒤 malate → OAA → PEP → F1,6BP → F6P → G6P는 모두 **세포질**에서 진행된다. (마지막 G6P → 포도당은 **소포체 ER**)",
+        "**지방산 산화와 당신생 촉진 기전**: 간에서 지방산 β-산화로 생성된 **Acetyl-CoA**는 **pyruvate carboxylase를 알로스테릭 활성화**시켜(동시에 PDH는 억제) 당신생합성을 증가시킨다. (주의: 동물에서 Acetyl-CoA 자체는 포도당의 탄소 전구체가 될 수 없음)",
+        "**미치료 당뇨병에서의 Acetyl-CoA 축적 기전**: 인슐린 결핍으로 **간에서 포도당 신생성(gluconeogenesis)이 과도하게 증가**하면, TCA 회로 중간체인 **oxaloacetate(OAA)**가 포도당 합성에 고갈된다. 이로 인해 지방산 산화로 생성된 다량의 **Acetyl-CoA**가 TCA 회로로 진입하지 못하고 간에 축적되어 케톤체로 전환된다."
+      ],
+      "mnemonics": "미토콘드리아 + 세포질 양다리 대사 3형제: 요소회로(앞 2단계 미토콘드리아, 뒤 3단계 세포질), 당신생합성(첫 1단계 미토콘드리아, 나머지 세포질, 마지막 ER), 헴 합성(처음과 끝 미토콘드리아, 중간 세포질)",
+      "questionIds": [
+        45,
+        411,
+        416,
+        417,
+        418
+      ],
+      "summary": "코리 회로, 해당과정과 당신생합성의 공통·우회 효소, 당신생합성의 세포 내 반응 구획, Acetyl-CoA에 의한 Pyruvate carboxylase 활성화 및 당뇨병에서의 케톤체 축적 기전을 정리한 개념 카드이다.",
+      "title": "포도당 신생합성(Gluconeogenesis), 코리 회로 및 당뇨성 케톤산증"
+    },
+    {
+      "category": "에너지·TCA 대사",
+      "keyPoints": [
+        "**TCA 회로(Citric acid cycle) 9단계 중간 생성물 순서**: **Citrate** → **cis-Aconitate** → **Isocitrate** → **α-Ketoglutarate** → **Succinyl-CoA** → **Succinate(succinic acid)** → **Fumarate** → **Malate** → **Oxaloacetate**. (함정 구분: pyruvic acid, PEP, G3P는 해당과정 물질; ribulose-5-P는 HMP shunt 물질)",
+        "**TCA 회로 주요 효소와 반응 함정**: **Aconitase**는 citrate를 **탈수**(→ cis-aconitate) 후 **수화**(→ isocitrate)하는 이성질화 효소이며, **citrate의 oxalosuccinate로의 탈카르복실화는 틀린 설명**이다(oxalosuccinate는 isocitrate 산화 시 일시 형성되는 효소 결합 중간체). 또한 **fumarase**는 fumarate를 **수화**해 malate를 만들고, **succinate dehydrogenase**는 숙신산과 구조가 유사한 **malonate**에 의해 경쟁적 저해를 받는다. (함정: **pyruvate dehydrogenase**는 연결 효소, **cyclooxygenase**는 프로스타글란딘 합성, hexokinase/aldolase/PFK는 해당과정 효소)",
+        "**TCA 회로 촉진·억제 조절**: 회로를 **촉진**하는 조건은 **ADP**(고갈 신호, isocitrate DH 활성화), **NADH/NAD+ 비율 감소**(전자전달계 산화 활발·피드백 억제 해제), **Ca2+ 농도 증가**(PDH phosphatase, isocitrate DH, α-KG DH 활성화), **succinate** 증가이다. 반대로 **ATP**(ATP/ADP 비율 증가), **NADH**, **citrate**, **malonate**, **Ca2+ 감소**, **acetyl CoA/CoA 비율 감소**는 진행을 **억제**한다.",
+        "**아미노산 탄소골격이 진입하는 TCA 중간물질 4종**: ① **α-Ketoglutarate**(Glu, Gln, Pro, Arg, His), ② **Succinyl-CoA**(Ile, Val, Met, Thr), ③ **Fumarate**(방향족 아미노산 **Phe, Tyr** 분해 시 직접 생성), ④ **Oxaloacetate**(Asp, Asn). (citrate, isocitrate, malate, succinate는 아미노산 분해로 직접 생성되는 4대 진입 중간체가 아님)"
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        397,
+        398,
+        400,
+        401,
+        402,
+        403
+      ],
+      "summary": "TCA 회로의 9단계 중간 생성물 순서, 주요 효소 반응(aconitase·succinate dehydrogenase·fumarase 등)과 함정, 에너지/이온 조절 인자, 그리고 아미노산 탄소골격의 4대 유입 경로를 정리한 개념 카드이다.",
+      "title": "TCA 회로(Citric Acid Cycle) 반응·효소·조절 및 아미노산 유입"
+    },
+    {
+      "category": "탄수화물 대사",
+      "keyPoints": [
+        "**글리코겐 합성(Glycogenesis) 경로 및 필수 물질**: Glucose → G6P(hexokinase/glucokinase) ↔ **G1P**(phosphoglucomutase, 양방향 가역 효소) 과정을 거친 뒤, **UDP-glucose pyrophosphorylase**가 고에너지 뉴클레오타이드인 **UTP(Uridine triphosphate)**를 소모해 **UDP-glucose**(+ PPi)를 생성하고, 이를 glycogen synthase가 사슬에 연결한다.",
+        "**글리코겐 합성 전구체 전환의 무기질 보조인자**: 포도당이 G6P를 거쳐 G1P로 전환될 때 작용하는 효소인 **hexokinase/glucokinase**와 **phosphoglucomutase**는 모두 인산기를 전달·이동시키므로 공통적으로 **마그네슘(Mg2+)**을 필수 보조인자(cofactor)로 요구한다.",
+        "**글리코겐 분해(Glycogenolysis)와 호르몬 조절**: 핵심 속도결정 효소는 **glycogen phosphorylase**이다. **금식 초기**에는 혈당 유지 위해 **글루카곤(glucagon)**이 증가하여 간 **glycogen phosphorylase 활성이 증가**한다. **Glucagon**과 **Epinephrine**은 간(에피네프린은 근육 포함)에서 **adenylate cyclase → cAMP → PKA → phosphorylase kinase** 경로를 통해 불활성형 **phosphorylase b**를 인산화하여 활성형 **phosphorylase a**로 전환한다. (반면 **insulin**은 합성을 촉진하고 분해를 억제; ACTH·estrogen·ADH·비타민 D3는 직접 관여 안 함)",
+        "**비활성화(결핍) 시 저혈당을 유발하는 신호전달 효소**: **adenylate cyclase**가 비활성화되면 글루카곤·에피네프린에 의한 cAMP 생성이 차단되어 간 글리코겐 분해가 일어나지 못하므로 **저혈당**을 일으킨다. 반면 **glucokinase**, **glycogen synthetase**, **UDPG pyrophosphorylase**의 비활성화는 식후 포도당 처리·저장 장애로 고혈당 경향을 유발한다."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410
+      ],
+      "summary": "글리코겐 합성의 핵심 효소(UDP-glucose pyrophosphorylase), UTP 및 Mg2+ 요구성, 금식 초기·호르몬(글루카곤, 에피네프린)에 의한 phosphorylase 활성화 및 adenylate cyclase 결핍 시 저혈당 기전을 정리한 개념 카드이다.",
+      "title": "글리코겐 합성·분해 대사와 호르몬 조절"
+    },
+    {
+      "category": "선천성 대사 이상",
+      "keyPoints": [
+        "**제1형 당원병(von Gierke disease)**: 간·신장의 **glucose-6-phosphatase** 결핍으로 글리코겐이 체내에 과다 축적(간 비대)되고 포도당 방출이 차단되어 심각한 **공복 저혈당**, 젖산산증, 고요산혈증이 나타난다.",
+        "**제5형 당원병(McArdle disease, 맥카들 증후군)**: **근육 glycogen phosphorylase** 결핍으로 운동 시 에너지원 공급이 안 되어 **근육통·근경련**이 나타나며, **운동 후 혈중 젖산(lactate)이 상승하지 않는** 특징을 보인다.",
+        "**기타 주요 당원병 vs 고셰병 함정 구분**: 글리코겐 분해 저해 질환인 당원병에는 제1형 **von Gierke**(G6Pase), 제2형 **Pompe**(리소좀 α-1,4-glucosidase), 제3형 **Cori/Forbes**(가지분해효소, debranching enzyme), 제4형 **Andersen**(가지치기효소), 제5형 **McArdle**(근육 phosphorylase), 제6형 **Hers**(간 phosphorylase), 제7형 **Tarui**(근육 PFK)가 있다. 반면 **고셰병(Gaucher disease)**은 glucocerebrosidase 결핍에 의한 **스핑고지질(지질) 축적 질환**으로 탄수화물 대사 질환이 아니다.",
+        "**고전적 갈락토스혈증(Galactosemia)**: **galactose 1-phosphate uridyltransferase (GALT)** 결핍으로 세포 내에 갈락토스와 galactose-1-phosphate가 비정상적으로 축적되어 유아에게 **간 비대, 황달, 설사**, 구토, 백내장 등을 일으키는 유전 질환이다. (함정: **galactosidase = lactase** 결핍은 소장 젖당 소화 장애로 **유당불내증**을 일으킴)"
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        46,
+        419,
+        421,
+        423
+      ],
+      "summary": "제1형(von Gierke)·제5형(McArdle) 등 주요 당원병의 결핍 효소와 임상 특징, 지질 대사 이상인 고셰병과의 감별, 그리고 GALT 결핍에 의한 갈락토스혈증을 정리한 개념 카드이다.",
+      "title": "선천성 탄수화물 대사 이상 질환 (당원병 및 갈락토스혈증)"
+    },
+    {
+      "category": "아미노산·단백질·비타민",
+      "keyPoints": [
+        "**Cysteine vs Cystine (이황화 결합 함정)**: **Cysteine(시스테인)**은 곁사슬에 티올기(**-SH**)를 가진 단일 아미노산이고, **Cystine(시스틴)**은 시스테인 2분자가 산화되어 **이황화 결합(disulfide bond, -S-S-)**으로 연결된 **이량체(dimer)** 아미노산이다. (methionine은 -S-CH3, glutathione은 트리펩타이드)",
+        "**극성·무전하(중성) 곁사슬 아미노산 6종**: 생리적 pH에서 전기적으로 중성이면서 극성(친수성) 곁사슬을 가지는 아미노산은 **Serine(Ser)**, **Threonine(Thr)**, **Cysteine(Cys)**, **Tyrosine(Tyr)**, **Asparagine(Asn)**, **Glutamine(Gln)**이다. (함정: histidine은 염기성, glutamic acid는 산성, alanine·proline은 비극성)",
+        "**산성 아미노산의 공통 작용기**: **aspartic acid(Asp)**와 **glutamic acid(Glu)**는 곁사슬에 공통적으로 **-COOH(카복실기)**를 가져 생리적 pH에서 음전하(-COO-)를 띤다.",
+        "**단백질 합성 개시 아미노산**: 모든 단백질 합성이 개시될 때 선두(N-말단)에 필요한 아미노산은 개시 코돈(AUG)에 대응하는 **Methionine(Met)**이다. (원핵생물은 fMet, 진핵생물은 Met)",
+        "**pH 10에서 Histidine의 알짜 전하(Net charge)**: Histidine의 3개 해리기 pKa는 **α-COOH(≈1.8)**, **곁사슬 이미다졸기(≈6.0)**, **α-NH3+(≈9.2)**(pI ≈ 7.6)이다. **pH 10**(>9.2)에서는 세 작용기가 모두 탈양성자화되어 α-COO⁻(**-1**), 곁사슬 R(**0**), α-NH₂(**0**)가 되므로 알짜 전하는 **-1**이다. (구간별: pH < 1.8 → +2 / 1.8~6.0 → +1 / 6.0~9.2 → 0 / pH > 9.2 → -1)"
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        425,
+        426,
+        427,
+        428,
+        429
+      ],
+      "summary": "아미노산의 구조적 함정(cystine의 이황화 결합, 산성 아미노산의 -COOH, 극성 중성 아미노산 분류), 단백질 개시 아미노산(Met), 그리고 pH 10에서의 히스티딘 알짜 전하 계산법을 정리한 개념 카드이다.",
+      "title": "아미노산 구조·분류·전하 계산 및 단백질 합성 개시"
+    },
+    {
+      "category": "아미노산·단백질·비타민",
+      "keyPoints": [
+        "**단풍시럽뇨병(Maple Syrup Urine Disease, MSUD)과 티아민**: 분지쇄 아미노산(BCAA: Leu, Ile, Val) 분해 효소인 **branched-chain α-keto acid dehydrogenase(BCKDH) 복합체** 결핍으로 신생아 혈중·요중에 **branched-chain α-keto acid**가 증가한다. BCKDH는 조효소로 **TPP**를 필요로 하므로, 비타민 B1인 **thiamin**을 공급하면 증상 및 효소 활성 개선에 도움이 된다. (niacin, biotin, folic acid, cyanocobalamin 아님)",
+        "**DOPA의 생합성 전구물질**: 카테콜아민 생합성 경로는 **Tyrosine** →(tyrosine hydroxylase)→ **DOPA** → **Dopamine** → **Norepinephrine** → **Epinephrine** 순이므로 DOPA의 직접 생합성 전구물질은 **tyrosine**이다. (함정: **tryptophan**은 세로토닌·멜라토닌·니아신 전구체, arachidonic acid는 에이코사노이드 전구체)"
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        420,
+        424
+      ],
+      "summary": "단풍시럽뇨병(MSUD)의 축적 물질과 티아민(비타민 B1) 치료 원리, 그리고 티로신으로부터 시작되는 DOPA·카테콜아민 생합성 전구체를 정리한 개념 카드이다.",
+      "title": "아미노산 특수 대사 이상(MSUD) 및 DOPA 생합성 전구체"
+    },
+    {
+      "category": "아미노산·단백질·비타민",
+      "keyPoints": [
+        "**괴혈병(Scurvy)과 비타민 C(Ascorbic acid)**: **Ascorbic acid(비타민 C)**는 대표적인 **항괴혈병인자**로, 결핍 시 모세혈관 취약화로 잇몸·피하 출혈 및 상처 치유 지연이 나타나는 괴혈병이 발생한다. (thiamin은 각기병, cobalamin은 악성빈혈)",
+        "**콜라겐(Collagen) 합성 기전**: 괴혈병과 직접 관련 있는 단백질은 세포 외 기질 단백질인 **Collagen(콜라겐)**이다. 비타민 C는 콜라겐 사슬의 프롤린과 라이신 잔기를 수산화하는 **prolyl hydroxylase** 및 **lysyl hydroxylase**의 보조인자인 **Fe2+를 환원 상태로 유지**하여 안정적인 콜라겐 삼중나선 형성을 돕는다. (hemoglobin, myoglobin, proteoglycan, fibronectin 아님)"
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        430,
+        431
+      ],
+      "summary": "항괴혈병인자인 비타민 C(ascorbic acid)가 콜라겐 수산화 효소의 Fe2+를 환원 상태로 유지하는 기전과 괴혈병의 직접적 원인 단백질(collagen)을 정리한 개념 카드이다.",
+      "title": "콜라겐(Collagen) 생합성과 비타민 C(Ascorbic acid)·괴혈병"
+    }
+  ]
+}

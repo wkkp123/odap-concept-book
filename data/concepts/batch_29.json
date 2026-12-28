@@ -1,0 +1,156 @@
+{
+  "batchId": "batch_29",
+  "subject": "천연물화학",
+  "part": 2,
+  "totalParts": 3,
+  "concepts": [
+    {
+      "category": "천연물화학",
+      "keyPoints": [
+        "**Monoterpene**은 **C10 골격**으로 **GPP(geranyl pyrophosphate)**에서 유래하며, **pyrethrin**, **cinerin**, **jasmolin**(제충국 살충 성분 등)이 대표적인 monoterpene 계열 화합물이다.",
+        "**Geniposide**는 **치자나무 과실**에 함유된 대표적인 **iridoid 배당체**로, **사하작용** 및 **이담작용**을 나타낸다.",
+        "**Secoiridoid**는 iridoid 고리의 절단에서 유래한 계열로 **secologanin**이 대표적인 생합성 연결점이며, **sweroside**, **amarogentin**, **gentiopicroside**가 이에 속한다.",
+        "오답 함정 대비: **pyrethrin**은 monoterpene, **sweroside**는 secoiridoid, **faranal**은 개미 페로몬(비테르펜계/호르몬성 물질), **iridodial**은 이리도이드 전구체이므로 치자의 사하·이담 배당체인 **geniposide**와 구별한다."
+      ],
+      "mnemonics": "secoiridoid: 세 골 넣은 선수(secologanin) / 땀나서(sweroside) / 아 말리로 갔나(amarogentin) / 걘 튀어 피크로(gentiopicroside)",
+      "questionIds": [
+        1376,
+        1377,
+        1378
+      ],
+      "summary": "C10 모노테르펜의 대표 성분과 치자 유래 이리도이드 배당체 및 고리 절단형 세코이리도이드 계열 성분을 정리한다.",
+      "title": "모노테르펜·이리도이드·세코이리도이드"
+    },
+    {
+      "category": "천연물화학",
+      "keyPoints": [
+        "**Sesquiterpene**은 **C15 골격**으로 **FPP(farnesyl pyrophosphate)**에서 유래한다.",
+        "**Illudin-M**은 **발광성 유독버섯류**에 함유되어 있으며 **항균·항종양성**을 나타내고, **spiro형 3원환**의 특징적인 구조를 지닌 sesquiterpene 화합물이다.",
+        "**Vernolepin**(기출 표기: Vernoplein)은 FPP를 전구체로 생합성되는 **elemane형** sesquiterpene lactone으로 **항종양 활성**과 연결된다.",
+        "**β-Eudesmol**은 **eudesmane 계열** sesquiterpene alcohol로, 양이온이 더 안정한 탄소 쪽으로 붙어 고리가 닫히는 **Markovnikov형 폐환반응**을 거쳐 생성된다(vs **humulane**, **germacrene** 계열 및 hedycaryol 등은 10원 거대고리/anti-Markovnikov 경로와 연관).",
+        "**Bisabolane 골격** 대표 성분 2종 감별: **juvabione**은 *Abies balsamea*의 재부에서 분리된 **유약(유충) 호르몬 활성** 성분이고, **sirenin**은 **물곰팡이류 암컷 생식자**에서 분비되는 **diol체의 정자유인 호르몬**이다.",
+        "**Trichothecenes**는 **cuparane형 골격**을 가지며, **벼·옥수수·보리** 등의 곡류에 기생하는 진균류가 생산하는 **sesquiterpene toxin**이다."
+      ],
+      "mnemonics": "비사볼란 골격 2대 호르몬: 시레닌(sirenin, 정자유인) vs 주바비온(juvabione, 유충/유약호르몬)",
+      "questionIds": [
+        1379,
+        1382,
+        1383,
+        1387,
+        1388,
+        1389
+      ],
+      "summary": "FPP 유래 세스퀴테르펜의 Markovnikov 폐환반응과 Elemane·Eudesmane·Bisabolane·Cuparane·Spiro 3원환 등 주요 골격별 대표 성분을 정리한다.",
+      "title": "세스퀴테르펜 I: 골격·폐환반응과 특수 활성 성분"
+    },
+    {
+      "category": "천연물화학",
+      "keyPoints": [
+        "**Heliangine**은 **뚱딴지(돼지감자)**의 잎에서 분리된 **germacrane 골격**의 sesquiterpene lactone으로, **식물의 생장억제작용** 및 **콩의 부정근 수 증가** 작용을 나타낸다.",
+        "**α-Santonin**은 **시나화 꽃봉오리**에 함유된 **eudesmane형** sesquiterpene으로, **1,4-dien-3-one** 부분구조를 가지며 **회충을 구제**하는 효능이 있다.",
+        "**Gossypol**은 **목화(*Gossypium* 속) 종자·뿌리**의 **황색 색소**로, 2개의 cadinane 단위가 결합한 **sesquiterpene dimer**이며 **2개의 naphthalene환**(binaphthalene)을 가진다. 입체적 회전 장애에 의해 **axial chirality(축성 키랄성)**를 나타내며 **남성용 피임약**, **항균성 및 살충성** 활성과 연결된다.",
+        "주요 혼동 선지 감별: **helenalin**은 pseudoguaianolide형(항균·항암), **humulene**은 홉 정유 성분, **ambrosic acid**는 돼지풀 성분(알레르기성 염증 억제), **tocopherol**은 acyclic diterpene, **quercetin**은 flavonol, **geraniin**은 ellagitannin이다."
+      ],
+      "mnemonics": "gossypol: 목화 종자 황색 색소 = 남성 피임약 / α-santonin: 시나화·1,4-dien-3-one·회충 구제",
+      "questionIds": [
+        1380,
+        1381,
+        1384,
+        1385,
+        1386
+      ],
+      "summary": "돼지감자·시나화·목화 종자에서 분리되는 대표 생리활성 세스퀴테르펜(heliangine, α-santonin, gossypol)의 기원·구조·효능을 정리한다.",
+      "title": "세스퀴테르펜 II: 생장억제·구충·남성피임 성분"
+    },
+    {
+      "category": "천연물화학",
+      "keyPoints": [
+        "**Diterpene**은 **C20 골격**으로 **GGPP(geranylgeranyl pyrophosphate)**를 전구체로 생합성된다. (acyclic diterpene 대표: **phytol**, **tocopherol**, **phylloquinone**)",
+        "**Diterpene 기본골격**: **cembrane**, **labdane**, abietane 등. 반면 **cadinane**, **humulane**, **laurane**, **elemane**은 모두 **sesquiterpene(C15)**의 기본골격이므로 함정 선지로 주의한다.",
+        "**Tanshinone**은 **diterpene** 계열에 속하며 **GGPP**를 전구체로 생합성된다. (선지 비교: **limonin**=triterpene, **ophiobolin**=sesterterpene(C25), **dioscin·scillaren A**=steroid 배당체)",
+        "**Gibberellin**은 **죽순, 오이 및 나팔꽃 종자** 등에 분포하는 diterpene계 **식물 호르몬**으로 식물의 신장 생장을 촉진한다.",
+        "**Forskolin**은 **인도 전통식물 뿌리**에서 분리한 **labdane diterpenoid** 성분으로, **adenylate cyclase를 자극**하며 **녹내장, 울혈성 심부전 및 기관지 천식 치료제**로 개발 중이다."
+      ],
+      "mnemonics": "diterpene(C20): \"아비 애 탄다 20살 재수생 자식 때문에\"(abietic acid, tanshinone) / Gibberellin: \"오이 죽순 시장에서 집어가\"",
+      "questionIds": [
+        1390,
+        1391,
+        1392,
+        1393,
+        1394,
+        1395
+      ],
+      "summary": "GGPP에서 유래하는 C20 디테르펜의 기본골격(cembrane, labdane)을 세스퀴테르펜 골격과 구별하고, tanshinone·gibberellin·forskolin의 특성을 정리한다.",
+      "title": "디테르펜: GGPP 전구체·기본골격과 대표 성분"
+    },
+    {
+      "category": "천연물화학",
+      "keyPoints": [
+        "**Triterpene**은 **C30 골격**으로, **FPP 2개**가 결합한 **squalene → 2,3-oxidosqualene**을 전구체로 하며 **S-W-S-W 배좌**로 폐환하여 생성된다.",
+        "**Protopanaxadiol**은 **환이 4개**인 triterpenoid로 **dammarane 골격**을 지니며, 인삼 ginsenoside의 대표적 aglycone이다. (vs 4환성 **cucurbitacin D**=cucurbitane 골격)",
+        "**Limonin**은 **감귤**에서 발견되는 **triterpene 골격**의 **고미성분**(tetranortriterpenoid)이다.",
+        "**Oleanane형** 5환성 triterpenoid 대표 성분: 감초 saponin인 **glycyrrhizin**(aglycone: **glycyrrhetic acid**), **hederagenin**. 반면 **α-amyrin**과 **ursolic acid**는 **ursane형**, **nigakilactone A**는 quassinoid계로 oleanane형과 구별한다."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        1396,
+        1397,
+        1398,
+        1399,
+        1405
+      ],
+      "summary": "2,3-oxidosqualene의 S-W-S-W 배좌 폐환으로 생성되는 트리테르펜의 생합성과 dammarane·oleanane·limonoid 계열 대표 성분을 정리한다.",
+      "title": "트리테르펜: 생합성 배좌와 주요 골격(Dammarane·Oleanane·Limonoid)"
+    },
+    {
+      "category": "천연물화학",
+      "keyPoints": [
+        "**Glycyrrhizin**은 감초의 대표적인 **triterpene saponin**으로, **배당체**, **감미 성분**, **monodesmoside**에 해당하며 aglycone(glycyrrhetic acid)은 **oleanane type**이다(**ursane type이 아님**에 주의).",
+        "**Ginsenoside**는 인삼의 **triterpene계 saponin**(주로 dammarane 계열)이며, acetyl-CoA → HMG-CoA → IPP/DMAPP로 이어지는 **mevalonic acid 경로**를 통해 생합성된다. (vs **emetine·tropane**=alkaloid, **eugenol**=phenylpropanoid, **emodin**=anthraquinone/acetate-malonate 경로)",
+        "**Triterpene saponin vs Steroid saponin 감별**: **triterpene saponin**에는 **ginsenoside**, **glycyrrhizin**, **senegin**, **akeboside**, **onjisaponin**, **saikosaponin**이 속하고, **steroid saponin**에는 **timosaponin**, **digitonin**, **dioscin**, **parillin**이 속한다.",
+        "**Parillin**은 **spirostane 골격**을 지니는 사포닌 성분이다(기출에서는 spirostane 골격의 triterpene 성분으로 출제되기도 하며, 강심배당체 **ouabain·lanatoside A·adonilide** 및 **withanolide**와 구별한다)."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        1400,
+        1401,
+        1402,
+        1407,
+        1408
+      ],
+      "summary": "감초·인삼의 트리테르펜 사포닌(glycyrrhizin, ginsenoside)의 특성과 생합성 경로를 정리하고, 스테로이드 사포닌(timosaponin, parillin 등)과의 감별 포인트를 다룬다.",
+      "title": "사포닌 감별: 트리테르펜 사포닌 vs 스테로이드 사포닌"
+    },
+    {
+      "category": "천연물화학",
+      "keyPoints": [
+        "**Carotenoids**는 **C40 tetraterpene**으로, **황색 또는 적색**의 천연색소이며 **물에 녹지 않고**, 천연에서 주로 **trans-type**으로 존재한다.",
+        "Carotenoids는 산소 함유 여부에 따라 **탄화수소류(carotene)**와 **산화유도체(xanthophyll)**로 구분된다(**환원유도체로 구분된다는 선지는 오답**).",
+        "**Xanthophyll(산소 함유 carotenoid)** 기원별 감별: **zeaxanthin**은 **옥수수 종자, 고추, 감나무 과실**에 존재한다. (비교: **lutein**=녹색 잎, **crocin**=치자나무·사프란 주두, **capsanthin**=고추 적색 색소, **bixin**=과실 홍색 색소, **lycopene**=탄화수소형 carotene)"
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        1403,
+        1404
+      ],
+      "summary": "C40 테트라테르펜인 카로티노이드의 물성·분류(탄화수소류와 산화유도체) 및 대표 크산토필 성분(zeaxanthin 등)의 기원을 정리한다.",
+      "title": "테트라테르펜: 카로티노이드와 크산토필"
+    },
+    {
+      "category": "천연물화학",
+      "keyPoints": [
+        "**β-Sitosterol**은 식물 스테롤(**phytosterol**)로 cholesterol과 유사한 steroid 핵을 가지며 **cholesterol의 흡수를 저해**한다. (비교: **ergosterol**=진균 스테롤/비타민 D2 전구체, **fucosterol**=갈조류 스테롤, **tachysterol·ergocalciferol**=비타민 D2 관련 물질)",
+        "**강심배당체 2대 골격 분광학적·구조적 감별**: **cardenolide**(5원환 α,β-unsaturated butenolide)는 **UV 220 nm**에서 흡수 극대를 나타내고, **IR 1800–1780 cm⁻¹, 1765–1755 cm⁻¹, 1650–1640 cm⁻¹**에서 흡수를 나타낸다. 반면 **bufadienolide**(6원환 α-pyrone)는 **UV 약 300 nm**에서 흡수 극대를 나타낸다.",
+        "**Cardenolide 골격** 강심배당체 대표 성분은 **digitoxin**(및 ouabain, lanatoside A)이다. 반면 **scillaren A**, **proscillaridin A**, **glucoscillaren A**, **bufalin**, **bufotoxin**은 **bufadienolide** 계열이며, **euphol**은 triterpene이다."
+      ],
+      "mnemonics": "카데놀라이드(cardenolide) vs 부파디에놀라이드(bufadienolide): 카데놀라이드가 먼저 나오니까 UV 220 vs 300 중 먼저인 220 nm!",
+      "questionIds": [
+        1406,
+        1409,
+        1410
+      ],
+      "summary": "콜레스테롤 흡수 저해 식물 스테롤(β-sitosterol)과 강심배당체 cardenolide(digitoxin, UV 220 nm) 및 bufadienolide의 감별 포인트를 정리한다.",
+      "title": "식물 스테롤과 강심배당체(Cardenolide vs Bufadienolide)"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "batchId": "batch_05",
+  "subject": "약물학",
+  "part": 5,
+  "totalParts": 5,
+  "concepts": [
+    {
+      "category": "내분비 약물학",
+      "keyPoints": [
+        "**그레이브스병(갑상샘 기능 항진증)** 임상 양상: **식욕 증가**(체중 감소), 심박동수·심박출량 증가(빈맥), 혈중 **TSH 감소**(정상 0.4~4.7 mIU/L 미만), 특징적인 **안구돌출** → 1차 치료 약물은 항갑상샘약인 **Methimazole** 또는 **Propylthiouracil(PTU)**",
+        "**갑상샘 기능 저하증(하시모토병 등)** 임상 양상: **식욕 저하**, 월경 과다, 만성피로, 손톱 부서짐, 눈꺼풀 처짐, 혈중 **TSH 상승**(예: 13.4 mIU/L) → 치료 약물은 갑상샘 호르몬 보충제인 **Levothyroxine**",
+        "함정 선지 감별 ①: **항진증 환자에게 Levothyroxine** 투여 시 증상이 급격히 악화되며, **저하증 환자에게 Methimazole·PTU** 사용 금기(Propranolol은 교감신경 항진 증상 완화용 β차단제)",
+        "함정 선지 감별 ②(질환-약물 짝짓기): **Hydrocortisone**은 **애디슨병(Addison's disease, 부신피질 기능 저하증)** 보충제(쿠싱증후군 X), **Tamoxifen**은 **유방암(Breast cancer)** 치료제(하시모토병 X), **Aminoglutethimide**는 부신 스테로이드 합성 억제제(쿠싱증후군 등, 애디슨병 X)"
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        711,
+        712,
+        713
+      ],
+      "summary": "TSH 수치와 임상 증상(안구돌출·빈맥 vs 피로·월경과다)으로 갑상샘 기능 항진증(Methimazole)과 저하증(Levothyroxine)을 감별하고 주요 내분비 질환-약물 조합을 구분하는 핵심 카드입니다.",
+      "title": "갑상샘 질환(항진증·저하증) 감별 및 치료 약물"
+    },
+    {
+      "category": "내분비 약물학",
+      "keyPoints": [
+        "**Aldosterone** 작용: 신장 집합관에서 **ENaC(상피 나트륨 통로) 발현 증가** → **Na⁺ 재흡수 증가**, **K⁺ 및 H⁺ 배설 증가** → **체액량 증가 및 혈압 상승** (함정: Na⁺ 배설 증가 X, K⁺ 재흡수 증가 X, 혈중 Ca²⁺ 증가 X)",
+        "알도스테론 수용체 길항제: **Spironolactone** (비선택적), **Eplerenone** (선택적)",
+        "**쿠싱증후군(Cushing syndrome)** 원인·증상·진단: **Glucocorticoid(코르티솔) 과다분비** → **둥글고 붉은 얼굴(Moon face)**, **몸통 비만(중심성 비만)** 유발, **Dexamethasone 억제검사**로 진단(코르티솔 약 50% 감소 시 뇌하수체성 쿠싱병 등 감별)",
+        "**11β-hydroxylase 억제약(쿠싱증후군 스테로이드 합성 억제)**: **Metyrapone**, **Osilodrostat**, **Etomidate**가 부신 피질의 **11β-hydroxylase**를 억제해 코르티솔 합성을 차단(참고: **Ketoconazole**은 콜레스테롤 절단 효소 등 차단)",
+        "함정 선지 대비: Metyrapone 기전은 21-hydroxylase·17α-hydroxylase 억제나 GR 경쟁적 길항(Mifepristone)이 아니며, 쿠싱증후군 환자에게 **Prednisolone·Betamethasone**(glucocorticoid 자체) 투여 시 악화됨"
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        714,
+        715,
+        716,
+        717
+      ],
+      "summary": "알도스테론의 신장 나트륨·칼륨 조절 기전과 glucocorticoid 과다로 발생하는 쿠싱증후군의 Dexamethasone 억제검사 진단 및 11β-hydroxylase 억제 치료제(Metyrapone·Etomidate)를 정리합니다.",
+      "title": "부신피질 호르몬(Aldosterone·Cortisol)과 쿠싱증후군 진단·치료"
+    },
+    {
+      "category": "내분비·대사 약물학",
+      "keyPoints": [
+        "**Aromatase 억제약** 구분: **비가역적** 스테로이드성 억제약은 **Exemestane** / **가역적** 비스테로이드성 억제약은 **Anastrozole**, **Letrozole** (함정: Anastrozole은 억제제이지 활성화 약물이 아님; **Mifepristone**은 프로게스틴/GR 길항제)",
+        "**Raloxifene (SERM, 선택적 에스트로겐 수용체 조절제)**: 에스트로겐 수용체에 선택적으로 작용해 **뼈흡수를 억제**하는 골다공증 치료제(유방·자궁에는 길항)",
+        "**Risedronate (질소 함유 Bisphosphonate계 골다공증 치료제)**: **Farnesyl pyrophosphate(FPP) 합성을 차단**하여 파골세포의 활성을 억제하고 사멸 유도(비교: **Denosumab**=RANKL 항체, **Teriparatide**=PTH 유도체 골형성 촉진, **Calcitonin**=파골세포 직접 억제)",
+        "**Spironolactone**의 다중 기전: 알도스테론 길항(칼륨 보존성 이뇨) 외에 **Androgen 수용체에 대해 DHT(디하이드로테스토스테론)와 경쟁하여 억제**하는 항안드로겐 작용 → 여드름·다모증 사용, 부작용으로 남성 유방비대(gynecomastia)·고칼륨혈증 주의",
+        "함정 선지 기전 바로잡기: **Flutamide**는 **Androgen 수용체 직접 길항제**(5α-reductase 억제는 Finasteride), **Danazol**은 성선자극호르몬(LH/FSH) 분비 억제(aromatase 억제 X), **Clomifene**은 시상하부 에스트로겐 수용체 차단(길항)으로 배란 유도(단순 활성화 X)"
+      ],
+      "mnemonics": "랄록시펜 = '여자(에스트로겐 수용체)' 관련 + 골다공증 치료 / Spironolactone = 알도스테론 막아 물 빼고 칼륨 아끼는 약, 대신 가슴 커질 수 있음",
+      "questionIds": [
+        718,
+        719,
+        720,
+        729
+      ],
+      "summary": "Aromatase 억제제(비가역적 Exemestane vs 가역적 Anastrozole·Letrozole), 골다공증 치료제(Raloxifene·Risedronate), 그리고 Spironolactone 및 항호르몬제의 정확한 수용체·효소 기전을 구분합니다.",
+      "title": "성호르몬 조절 약물(Aromatase·SERM·항안드로겐)과 골다공증 치료제"
+    },
+    {
+      "category": "내분비·대사 약물학",
+      "keyPoints": [
+        "**Metformin (Biguanide계)**: **제2형 당뇨병 1차 선택 약물**로, 간세포 **AMPK 활성화**를 통해 **간에서 당신생성(gluconeogenesis) 억제** 및 **말초 조직(근육·지방)의 인슐린 감수성 증가**(포도당 이용 증가) 작용 (저혈당·체중증가 위험 낮으나 드물게 **젖산혈증** 주의)",
+        "**Sulfonylurea계** 약물(**Glimepiride**, Glyburide, Glipizide, **Tolbutamide**, **Chlorpropamide**): 췌장 **β세포 K_ATP 채널 차단** → **인슐린 유리 촉진** → 피로·다뇨·갈증(다음) 및 고혈당(250 mg/dL)·HbA1c 상승(8.5%)을 보이는 제2형 당뇨병에 처방",
+        "Sulfonylurea계 대표 부작용: 저혈당 및 **체중증가** (인슐린 분비 증가로 포도당 흡수·글리코겐 합성·지방 합성 증가 및 지방 분해 억제; 함정: 젖산혈증은 Metformin, 다모증·고혈당·우울증 X)",
+        "**신기능 장애 노인 당뇨병 환자의 경구약 선택**: 1세대 Sulfonylurea 중 **Tolbutamide**는 주로 **간에서 대사**되고 작용시간이 짧아 신기능 저하 시 사용 가능하나, **Chlorpropamide**는 **신장으로 배설**되고 반감기가 매우 길어 신장애·노인에서 심한 저혈당 위험이 커 금기(함정: **Pramlintide**=주사제, **Etidronate**=골다공증약, **Meperidine**=마약성 진통제)"
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        721,
+        722,
+        723,
+        724,
+        725,
+        726
+      ],
+      "summary": "제2형 당뇨병의 핵심 경구약인 Metformin(AMPK 활성·당신생성 억제·말초 인슐린 감수성 증가)과 Sulfonylurea계(β세포 인슐린 유리 촉진·체중증가 부작용·신장애 시 Tolbutamide vs Chlorpropamide 구분)를 정리합니다.",
+      "title": "제2형 당뇨병 약물 ①: Metformin과 Sulfonylurea계"
+    },
+    {
+      "category": "내분비·대사 약물학",
+      "keyPoints": [
+        "**α-Glucosidase 억제약 (Acarbose, Voglibose, Miglitol)**: 소장 솔가장자리의 **장내 α-glucosidase 효소 억제** → 다당류가 단당류(포도당)로 분해·흡수되는 속도를 지연시켜 **식후 혈당 상승 및 혈당 변동폭 감소** (제2형 당뇨병 치료)",
+        "**GLP-1 (Glucagon-like peptide-1)**의 생리 작용: ① **insulin 분비 촉진**(혈당 저하), ② **식후 glucagon 분비 억제** 및 **위 배출 속도 감소**, ③ 체내 **dipeptidyl peptidase-4 (DPP-4)에 의해 분해**되어 **반감기 1~2분**으로 매우 짧음, ④ **중추신경계 조절로 식욕 감소**",
+        "**GLP-1 수용체 효능제 (`-glutide`, `-natide`)**: **Liraglutide**, Semaglutide, Dulaglutide, Exenatide가 위 GLP-1 수용체에 직접 작용함",
+        "함정 선지 구분: **Vildagliptin**·Sitagliptin(`-gliptin`)은 DPP-4 효소 억제제(수용체 효능제 X), **Pramlintide**는 아밀린 유사체, **Repaglinide**는 메글리티나이드계 인슐린 분비 촉진제, **Dapagliflozin**은 SGLT-2 억제제"
+      ],
+      "mnemonics": "GLP-1 수용체 효능제 = 글루타이드(-glutide), 나타이드(-natide) / DPP-4 억제제 = 글립틴(-gliptin)",
+      "questionIds": [
+        727,
+        728
+      ],
+      "summary": "식후 혈당 변동폭을 줄이는 α-Glucosidase 억제약(Acarbose)과 GLP-1 호르몬의 특성 및 수용체 효능제(Liraglutide)를 DPP-4 억제제(Vildagliptin) 등과 구별합니다.",
+      "title": "제2형 당뇨병 약물 ②: α-Glucosidase 억제약과 GLP-1 수용체 효능제"
+    },
+    {
+      "category": "항생제·화학요법",
+      "keyPoints": [
+        "**세포벽 합성 억제 항생제(β-Lactam계)**: **Amoxicillin**, Ampicillin, Penicillin G, Piperacillin, Cephalosporin계 등 → **페니실린 결합 단백질(PBP, Transpeptidase)**을 아실화하여 펩티도글리칸 세포벽 교차결합을 막아 살균(vs Tetracycline·Doxycycline[30S], Erythromycin[50S], Ofloxacin[DNA gyrase])",
+        "**β-Lactamase 억제제**: **Clavulanic acid(Clavulanate)**, Tazobactam, Sulbactam → 세균의 **β-lactamase를 비가역적으로 불활성화**시켜 페니실린 내성균 치료 시 **병용 투여** (예: Amoxicillin + Clavulanate, Piperacillin + Tazobactam)",
+        "**Quinolone / Fluoroquinolone계 (`~floxacin`)**: **Ciprofloxacin**, Ofloxacin, Levofloxacin, Moxifloxacin 및 구세대 Nalidixic acid → 세균의 **DNA gyrase (Topoisomerase II)** 및 Topoisomerase IV를 억제해 DNA 초나선 풀림과 **DNA 복제를 막는 살균제**",
+        "**Ciprofloxacin** 핵심 적응증: **장티푸스** 치료에 효과적이며, **탄저병(Anthrax)의 예방 및 치료 1차 선택약**",
+        "함정 선지 기전 구분: RNA polymerase 억제=**Rifampin**, 30S 리보솜 억제=Aminoglycoside·Tetracycline, Peptidyl transferase 억제=**Chloramphenicol(50S)**, 엽산 합성 억제=Sulfonamide·Trimethoprim, 50S 억제=**Linezolid**"
+      ],
+      "mnemonics": "락타마제(β-lactamase) 막는 클라불라닉(Clavulanic acid) / ~floxacin은 DNA gyrase 억제",
+      "questionIds": [
+        730,
+        732,
+        733,
+        739,
+        740
+      ],
+      "summary": "β-Lactam계 항생제(Amoxicillin)와 β-Lactamase 억제제(Clavulanic acid)의 세포벽 저해 기전 및 Fluoroquinolone계(Ciprofloxacin 등)의 DNA gyrase 억제 기전과 적응증을 정리합니다.",
+      "title": "세포벽(β-Lactam)·DNA(Fluoroquinolone) 합성 억제 항생제"
+    },
+    {
+      "category": "항생제·화학요법",
+      "keyPoints": [
+        "**세균 리보솜 단백질 합성 억제 항생제 분류**: **30S 결합**=**Aminoglycosides**(**Streptomycin**, Kanamycin, Gentamicin) 및 **Tetracyclines**(Tetracycline, **Doxycycline**) / **50S 결합**=**Chloramphenicol**(Peptidyl transferase 억제), **Clindamycin**, **Macrolides**(**Erythromycin**, **Azithromycin**), Linezolid",
+        "기전 감별 포인트: Streptomycin·Tetracycline(30S)과 Chloramphenicol·Azithromycin(50S)은 모두 **단백질 합성 억제제**인 반면, **Fluoroquinolone**은 **DNA gyrase / Topoisomerase IV 억제제**로 작용기전이 다름 (참고: Rifampin=RNA polymerase, Penicillin=세포벽)",
+        "**Chloramphenicol** 핵심 정리: **정균작용** 광범위 항생제로 **장티푸스·파라티푸스**에 사용되나, ① **치명적 골수장애(재생불량성 빈혈)** 및 ② 신생아 간 **glucuronide 포합능력 저하**로 인한 **회색유아증후군(Gray baby syndrome)** 유발",
+        "**항생제 대표 부작용 짝짓기(함정 선지 총정리)**: ① **Clindamycin** – **Clostridium difficile 대장염**(위막성 대장염), ② **Vancomycin** – **레드맨 증후군**(급속 정주 시 히스타민 유리; *근육병증·횡문근융해증*은 Daptomycin·스타틴), ③ **Tetracycline** – **태아·소아 뼈·치아 변색 및 성장 억제**(Ca²⁺ 킬레이트, 임부·8세 미만 금기), ④ **Sulfamethoxazole** – **SJS**, **G6PD 결핍 시 용혈성 빈혈**, **신생아 핵황달**(빌리루빈 유리; *시력 상실·시신경염*은 항결핵제 **Ethambutol**)"
+      ],
+      "mnemonics": "50S: 50살에 클럽(Chloramphenicol) 간 애(Erythromycin·Azithromycin) 안 패니까 클린(Clindamycin)하게 골수 부숴서 아기 인성이 회색(Gray baby) 됐다 / 30S: 아미노(Streptomycin)·테트라(Tetracycline·Doxycycline)",
+      "questionIds": [
+        731,
+        734,
+        735,
+        736,
+        737
+      ],
+      "summary": "30S·50S 리보솜 결합 단백질 합성 억제 항생제를 구분해 DNA gyrase 억제제(Fluoroquinolone)와 감별하고, Chloramphenicol·Clindamycin·Vancomycin·Tetracycline·Sulfamethoxazole의 특이 부작용을 완벽히 매칭합니다.",
+      "title": "리보솜(30S·50S) 단백질 합성 억제 항생제 및 주요 부작용"
+    },
+    {
+      "category": "항생제·화학요법·항암제",
+      "keyPoints": [
+        "**Trimethoprim**: 세균의 **dihydrofolate reductase (DHFR, dihydrofolic acid reductase)**를 억제해 엽산(tetrahydrofolate) 생성을 차단하는 항균제 (비교: **Mafenide acetate**·Sulfonamide계는 **dihydropteroate synthase** 억제; ※ 일부 기출문항에 '항진균' 오타가 있더라도 핵심 표적 **dihydrofolic acid reductase 억제**로 **Trimethoprim** 선택)",
+        "**Methotrexate (MTX)**: **항대사제(folic acid antagonist)**로서 세포 내 **dihydrofolate reductase (DHFR)**를 억제하여 엽산 환원 및 핵산 합성을 차단 (고용량=항암제, 저용량 주 1회=AICAR 축적·아데노신 항염증으로 류마티스 관절염 치료)",
+        "기타 항암제 기전 비교: **Cisplatin**(백금계, DNA 가교결합), **6-Mercaptopurine**(퓨린 유사체 항대사제), **Vincristine**(빈카 알칼로이드, 미세소관 중합 억제), **Paclitaxel**(탁산계, 미세소관 분해 억제·안정화)"
+      ],
+      "mnemonics": "DHFR 억제 = 세균은 Trimethoprim, 인체/암세포는 Methotrexate",
+      "questionIds": [
+        738,
+        755
+      ],
+      "summary": "세균과 인체 세포 각각의 dihydrofolate reductase(DHFR)를 억제해 엽산 대사를 차단하는 Trimethoprim과 항대사제 Methotrexate의 기전 및 비교 약물을 정리합니다.",
+      "title": "엽산 대사(DHFR) 억제제: Trimethoprim과 Methotrexate"
+    },
+    {
+      "category": "항진균제·항결핵제",
+      "keyPoints": [
+        "**Amphotericin B (폴리엔계 항진균제)**: 진균 세포막의 **ergosterol에 선택적으로 결합**해 구멍(pore)을 형성하여 **세포투과성을 변화**시킴 → 같은 폴리엔계인 **Nystatin과 교차내성** 가능 (비교: **Ketoconazole** 등 아졸계는 **14α-demethylase(CYP)** 억제로 ergosterol 합성 차단, **Griseofulvin**은 미세소관 억제)",
+        "**Flucytosine (5-FC)**: 항암제 **5-fluorouracil (5-FU) 유사체**로 진균 세포 내에서 **RNA 및 DNA 합성을 억제**하며, 부작용으로 **백혈구감소증·혈소판감소증 등 골수독성** 유발",
+        "**Terbinafine (알릴아민계 항진균제)**: 진균 효소인 **squalene epoxidase를 억제**하여 ergosterol 합성을 차단 (함정: probenecid=요산배설촉진제, ketoconazole=14α-demethylase 억제)",
+        "**Isoniazid (INH, 항결핵제) + Pyridoxine**: Isoniazid 복용 시 비타민 B6 결핍으로 발생하는 **말초신경장애**를 예방·치료하기 위해 **Pyridoxine (비타민 B6)**을 **병용 투여** (비교: streptomycin·aminosalicylic acid·rifampin은 다른 항결핵제)"
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        741,
+        742,
+        743,
+        744
+      ],
+      "summary": "진균 세포막·핵산·효소를 표적하는 항진균제(Amphotericin B, Flucytosine, Terbinafine)의 작용기전·부작용과 Isoniazid 말초신경장애 예방을 위한 Pyridoxine 병용을 정리합니다.",
+      "title": "항진균제(Amphotericin B·Flucytosine·Terbinafine) 및 항결핵제(Isoniazid)"
+    },
+    {
+      "category": "소화기계 약물학",
+      "keyPoints": [
+        "**H2 수용체 길항약**(`~tidine`: **Cimetidine**, Ranitidine, **Famotidine**, Nizatidine): 위 벽세포 기저측 H2 수용체를 경쟁적 차단해 위산 분비 억제 → 이 중 **CYP 효소 상호작용이 가장 약한 약물은 Famotidine** (반대로 **Cimetidine**은 강력한 CYP 억제제)",
+        "**Cimetidine**의 특이 내분비 부작용: ① **혈중 prolactin 농도 증가**, ② **DHT의 androgen 수용체 결합 방해(항안드로겐 작용)** → 장기·고용량 복용 시 남성에서 **여성형 유방(gynecomastia) 및 발기부전** 초래",
+        "**양성자펌프 억제약 (PPIs; `~prazole`)**: **Omeprazole**, **Esomeprazole**, Rabeprazole, Lansoprazole, Pantoprazole → 위 벽세포의 **H⁺/K⁺-ATPase에 공유결합해 비가역적으로 차단**하는 가장 강력한 위산 분비 억제제",
+        "**PPI 핵심 적응증**: ① **NSAIDs / Aspirin 장기 복용으로 인한 위궤양** 및 **출혈(검은색 대변·복부 통증)** 치료, ② **Helicobacter pylori 감염** 제균 치료의 기본 약물 → **Omeprazole**, **Esomeprazole** (함정: `~tidine`은 H2 길항약, **Metoclopramide**=위장관운동촉진제, **Ondansetron**=항구토제, **Lubiprostone**=변비약, **Sulfasalazine**=염증성 장질환제)",
+        "**Misoprostol (Prostaglandin E1 유도체)**: **위산 분비 억제** + 점액·중탄산염 분비 촉진 등 **점막방어기능**을 하는 소화성 궤양약(NSAIDs 궤양 예방), 자궁 수축 유발로 **임산부 절대 금기** (비교: **Sucralfate**·**Bismuth chelate**=점막보호제)"
+      ],
+      "mnemonics": "PPI = ~prazole / H2 길항약 = ~tidine (Cimetidine은 CYP 억제·여성형 유방, Famotidine은 CYP 상호작용 약함) / Misoprostol = PGE1 유도체·임부 절대 금기",
+      "questionIds": [
+        745,
+        746,
+        747,
+        748,
+        749,
+        750
+      ],
+      "summary": "H2 수용체 길항약(Cimetidine 부작용 vs Famotidine CYP 안전성), PPI(Omeprazole·Esomeprazole의 NSAIDs 궤양·H. pylori 치료), 및 PGE1 유도체 Misoprostol을 정리합니다.",
+      "title": "소화성 궤양 치료제: H2 길항약·PPI·Misoprostol"
+    },
+    {
+      "category": "소화기계 약물학",
+      "keyPoints": [
+        "**Bisacodyl (자극성 완하제)**: **장 점막(신경총)에 직접 작용**하여 장의 연동운동을 항진시키는 완하제로, 국시 문항 기준 **전신작용이 거의 없고 장기간 사용해도 비교적 안전한 약물**로 출제됨",
+        "**Loperamide (지사제)**: 장관 **opioid 수용체(μ 수용체) 효능약**으로 아세틸콜린 유리를 억제해 **장관 내용물이 장을 통과하는 시간을 연장**시키는 지사제(BBB 거의 통과 안 함)",
+        "함정 선지 감별: **Senna**=자극성 완하제, **Magnesium hydroxide**=삼투성 완하제/제산제, **Lubiprostone**=Cl⁻ 채널 활성 변비약, **Ondansetron**=5-HT3 길항 항구토제, **Domperidone**=D2 길항 위장관 운동촉진제, **Papaverine**=진경(평활근 이완)제"
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        751,
+        752
+      ],
+      "summary": "장 점막 신경총을 자극해 연동운동을 항진시키는 완하제 Bisacodyl과 장관 opioid 수용체에 작용해 통과 시간을 연장하는 지사제 Loperamide를 구분합니다.",
+      "title": "위장관 운동 조절제: 완하제(Bisacodyl)와 지사제(Loperamide)"
+    },
+    {
+      "category": "약물유전학·특수독성",
+      "keyPoints": [
+        "**Abacavir (항HIV 약물, NRTI) 약물유전학**: **HLA-B*57:01** 대립유전자 보유 환자에서 **심각한 피부과민반응(과민성 증후군) 발생 위험이 급격히 증가**하므로 투여 전 유전자 검사 필요 (함정: CYP2C9, P-gp, SCN1A, UGT2B7 아님)",
+        "**Primaquine (항말라리아제) 혈액 독성**: 적혈구의 **glucose-6-phosphate dehydrogenase (G6PD) 결핍**을 악화·유발(G6PD 결핍 환자 투여 시 산화 스트레스로 적혈구 파괴)하여 **용혈성 빈혈**을 일으키는 대표 약물 (참고: Sulfamethoxazole 등 설폰아미드계·Dapsone도 주의; 함정: pyridoxine, salicylate, phenobarbital, dicoumarol 구분)"
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        753,
+        754
+      ],
+      "summary": "Abacavir의 HLA-B*57:01 연관 피부과민반응과 G6PD 결핍에서 용혈성 빈혈을 유발하는 Primaquine의 약물유전학적·유전성 이상반응을 정리합니다.",
+      "title": "약물유전학 및 유전성 이상반응: Abacavir와 Primaquine"
+    }
+  ]
+}

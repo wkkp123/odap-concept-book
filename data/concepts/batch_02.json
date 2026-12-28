@@ -1,0 +1,195 @@
+{
+  "batchId": "batch_02",
+  "subject": "약물학",
+  "part": 2,
+  "totalParts": 5,
+  "concepts": [
+    {
+      "category": "약물학",
+      "keyPoints": [
+        "**Norepinephrine(노르에피네프린)** 정맥 서서히 주사 시 혈역학적 변화: **α1·α2·β1** 수용체는 강하게 자극하나 혈관 확장성 **β2** 수용체에는 거의 작용하지 않음 → 전신 동·정맥 α1 수축으로 **말초혈관저항(TPR) 급증** → **수축기·이완기·평균동맥압(MAP) 모두 상승** → 대동맥궁·경동맥동 **압수용체 반사(Baroreceptor reflex)**로 미주신경(ACh→심장 M2)이 반사적으로 활성화되어 **심박동수(HR)는 감소**함.",
+        "**Phenylephrine(페닐에프린)**: 직접작용 교감신경 효능약으로 **α1 > α2 >>>>> β** 선택성을 가짐. **COMT에 의해 분해되지 않아** 카테콜아민보다 작용시간이 길며, **산동약(동공확대약)**, **코충혈 제거약**, 혈압 상승(**기립성 저혈압** 치료약)으로 사용됨. (비교: **Yohimbine** α2 차단, **Prazosin** α1 차단, **Epinephrine** α·β 비선택 효능)",
+        "**Brimonidine(브리모니딘)**: 선택적 **α2 수용체 효능약**으로 눈에 국소 투여 시 **방수 생성을 감소**시켜 안압을 저하시킴. (녹내장 치료약 비교: **Timolol** β 차단으로 방수 생성↓ / **Pilocarpine** 무스카린 수용체 자극으로 방수 유출↑ / **Latanoprost** PGF2α 유도체 / **Dorzolamide** 탄산탈수효소 억제)",
+        "**교감신경 효능약의 치료용도 vs 비적응증(함정)**: 치료용도로는 **ADHD**(메틸페니데이트, 암페타민, 구안파신, 클로니딘), **고혈압**(중추성 α2 효능제 클로니딘·메틸도파), **기립성 저혈압**(α1 효능제 페닐에프린·미도드린), **녹내장**(α2 효능제 브리모니딘 등)이 있음. 반면 **전립선비대증**은 교감신경 효능약이 아니라 **α1-차단제**(Tamsulosin, Alfuzosin, Doxazosin 등)를 사용해야 전립선·방광경부 평활근이 이완되어 배뇨가 원활해짐."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        565,
+        566,
+        567,
+        568,
+        573
+      ],
+      "summary": "α1·α2 선택적 교감신경 효능약(Phenylephrine, Brimonidine)과 Norepinephrine 정맥주사 시 압수용체 반사에 의한 혈압·심박수 변화 및 교감신경 효능약의 임상 적응증 구분을 정리한다.",
+      "title": "α-아드레날린 효능약과 내인성 카테콜아민의 혈역학 및 적응증"
+    },
+    {
+      "category": "약물학",
+      "keyPoints": [
+        "**Albuterol(Salbutamol)**: 선택적 **β2-아드레날린 수용체 효능약**으로 기관지 평활근 β2 수용체를 선택 자극해 **cAMP를 증가**시켜 3~5분 내 기도를 이완시키는 강력한 기관지 확장제(**천식** 치료). (비선택적 β 효능약 **Isoproterenol**, α·β 비선택 **Epinephrine**·**Ephedrine**, 항무스카린제 **Propantheline**·**Ipratropium**, β차단제 **Propranolol**, **Caffeine**과 구분)",
+        "**Dobutamine(도부타민)**: **β1-아드레날린 수용체**에 대한 작용이 가장 뚜렷한 선택적 효능약으로, 심근 수축력을 높여 **급성 심부전**이나 **심장성 쇼크**에 사용함.",
+        "**기관지 확장 여부 비교**: **Atropine**과 **Ipratropium**(항무스카린제), **Ephedrine**과 **Epinephrine**(β2 작용 포함), **Albuterol**(선택적 β2 효능약)은 모두 기관지를 확장시키지만, **Dobutamine**(β1 선택)은 **기관지 확장을 일으키지 않음**."
+      ],
+      "mnemonics": "알 부 알파 아닐 부 베타임 / 부 할 때 B, 주 부 할 때 2 → β2 (Albuterol)",
+      "questionIds": [
+        564,
+        569,
+        570,
+        571,
+        572
+      ],
+      "summary": "심장 β1 선택 효능약(Dobutamine)과 기관지 평활근 β2 선택 효능약(Albuterol)의 작용기전, 적응증 및 기관지 확장 여부를 비교 정리한다.",
+      "title": "β-아드레날린 수용체 효능약: 심장(β1) vs 기관지(β2)"
+    },
+    {
+      "category": "약물학",
+      "keyPoints": [
+        "**Prazosin(프라조신)**: 세동맥과 세정맥의 **α1-아드레날린 수용체를 선택적으로 차단**하여 말초저항을 낮추는 **고혈압** 치료제. (비교: **Aliskiren** 레닌 억제, **Diltiazem**·**Amlodipine** 칼슘통로 차단, **Furosemide** 루프 이뇨제)",
+        "**α1-수용체 차단약의 대표 부작용**: 혈관 평활근 이완으로 인한 **기립성 저혈압**을 흔히 유발함(ACE 억제제, β2 차단제, 5-HT 차단제, H1 차단제와 구분). 반면 **Tamsulosin(탐스로신)**은 전립선 평활근의 α1A 수용체 선택성이 높아 혈관 α1B 차단으로 인한 기립성 저혈압 부담을 피하면서 **기립성 저혈압과 양성 전립선 비대증(BPH)을 동시에 치료(대응)**할 수 있는 α1 선택적 길항제로 출제됨.",
+        "**Ergotamine(에르고타민)**: **α 수용체 차단** 작용과 함께 강력한 **자궁수축 작용**을 가지며 **편두통** 치료에 사용되는 맥각 알칼로이드 약물. (비교: **Phentolamine** 순수 α차단, **Oxytocin** 자궁수축 호르몬, **Oxybutynin** 항무스카린, **Phenylephrine** α1 효능)",
+        "**Methyldopa(메틸도파)** & **Clonidine(클로니딘)**: **중추신경계(연수)에서 α2 수용체를 활성화**해 교감신경 유출을 억제하고 말초혈관을 확장하는 **중추성 α2 효능 항고혈압약**. 특히 Methyldopa는 현재 **임신 중 고혈압**에 주로 사용되며, 대표 독성으로 **진정**, **유즙분비(프로락틴 증가)**, **Coombs test 양성**(수혈 교차적합 시험을 어렵게 만듦)을 유발함.",
+        "**Reserpine(레세르핀)**: 교감신경 말단에서 **VMAT(소포성 모노아민 수송체)**를 억제하여 저장소포 내 **도파민(DA)과 노르에피네프린(NE)의 저장을 차단·고갈**시키는 약물. (비교: **Metyrosine** 타이로신 수산화효소 억제, **Bretylium**·**Guanethidine** 신경말단 NE 유리 차단, **Hemicholinium** 콜린 재흡수 억제)"
+      ],
+      "mnemonics": "알파 2 쿰스 프로락틴 (Methyldopa)",
+      "questionIds": [
+        574,
+        575,
+        577,
+        589,
+        590,
+        591,
+        592
+      ],
+      "summary": "α1 차단제(Prazosin, Tamsulosin), Ergotamine, 중추성 α2 효능제(Methyldopa), VMAT 억제제(Reserpine)의 작용기전, 적응증 및 특징적 부작용을 정리한다.",
+      "title": "α-차단제·중추성 α2 효능약·VMAT 억제제의 기전과 부작용"
+    },
+    {
+      "category": "약물학",
+      "keyPoints": [
+        "**Propranolol(프로프라놀롤)**: 비선택적 **β-수용체 차단제**로, **이뇨제와 병용 투여** 시 β차단으로 인한 나트륨/체액 저류 및 이뇨제에 의한 반사적 교감신경/레닌 항진을 상호 상쇄하여 혈압조절에 더욱 효과적임. (선지 비교: atenolol, acebutolol, nadolol, clonidine 중 이뇨제 병용 혈압조절 문항 정답은 **propranolol**)",
+        "**Nebivolol(네비볼롤)**: 심장 선택성 **β1 수용체 차단약**(Bisoprolol, Metoprolol, Atenolol, Nebivolol, Betaxolol, Esmolol) 중 **β1 선택성이 가장 높으며**, 혈관 내피세포의 **산화질소(NO) 생산을 촉진**하여 혈관을 확장시킴. **협심증, 고혈압, 부정맥** 치료에 사용함.",
+        "**β-차단제와 지질 대사(ISA 유무)**: 일반 β-차단제는 중성지방(TG)을 높이고 HDL을 낮춰 관상동맥질환 위험을 높이는 **HDL/LDL 비율 감소**를 유발함. 반면 **내인성 교감신경흥분작용(ISA, 부분 효능 활성)**이 있는 **Pindolol, Acebutolol, Carteolol, Penbutolol**은 HDL/LDL 비율 감소 가능성이 적음. **Labetalol(라베탈롤)**은 α1/β 혼합 차단제이지만 **ISA가 없어** 이 범주에 해당하지 않음."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        576,
+        578,
+        579
+      ],
+      "summary": "Propranolol의 이뇨제 병용 효과, β1 선택성 최고이자 NO를 유리하는 Nebivolol, 그리고 지질(HDL/LDL)에 영향을 적게 주는 ISA 보유 β-차단제를 정리한다.",
+      "title": "β-아드레날린 수용체 차단약의 선택성·특수작용(NO·ISA)"
+    },
+    {
+      "category": "약물학",
+      "keyPoints": [
+        "**ACE 억제제 (~pril)**: **Captopril, Enalapril, Lisinopril, Ramipril, Perindopril**. **안지오텐신 전환효소(ACE)**를 억제해 **Angiotensin II 생성을 감소**시키고, 동시에 혈관확장 물질인 **Bradykinin(브라디키닌)의 분해(불활성화)를 억제**하여 혈압을 낮춤.",
+        "**함정 기전 대비**: ACE 억제제(**Captopril**)는 Angiotensin II **수용체(AT1) 억제**가 아니며(이는 **Losartan, Valsartan, Candesartan** 등 ARB의 기전), **Bradykinin 활성을 억제하는 것도 아님**(오히려 분해를 막아 Bradykinin 활성을 **증가**시킴). 참고로 **Aliskiren**은 선택적 **renin** 차단제임.",
+        "**ACE 억제제 대표 부작용**: 축적된 Bradykinin과 Substance P로 인해 **천명(wheezing)을 동반한 마른기침** 및 **혈관부종(angioedema)**이 발생함. (ARB인 Valsartan·Losartan이나 Renin 억제제 Aliskiren은 브라디키닌을 높이지 않아 기침 부작용이 거의 없음)",
+        "**ACE 억제제의 임상 적응증**: 고혈압 외에도 **심근경색**, **당뇨(당뇨병성 신증 보호)**, **만성 신장질환**에 사용되며, 특히 만성 고혈압이 있고 심근병 가족력을 가진 환자에서 **심부전 발병을 지연하거나 예방**하는 1차 선택약으로 **Lisinopril**이 사용됨(Verapamil, Digoxin, Dobutamine, Propranolol과 구분)."
+      ],
+      "mnemonics": "에억프릴 / 에이프릴 (ACE 억제제 = ~pril)",
+      "questionIds": [
+        580,
+        581,
+        582,
+        583,
+        584,
+        585
+      ],
+      "summary": "ACE 억제제(~pril)의 이중 기전(Angiotensin II↓, Bradykinin↑), ARB·Aliskiren과의 감별, 마른기침·혈관부종 부작용 및 심부전 예방 적응증을 정리한다.",
+      "title": "ACE 억제제(~pril)의 작용기전·적응증·부작용 및 감별"
+    },
+    {
+      "category": "약물학",
+      "keyPoints": [
+        "**Hydralazine(히드랄라진)**: 세동맥 평활근에 직접 **NO 생성을 촉진**해 혈관을 확장시켜 후부하를 낮추므로, 좌심실 박출량이 감소한 심부전 환자에서 **심장 박출량을 증가시키는 혈관 확장약**으로 사용함. (구분: **Nitrate**는 주로 정맥 확장으로 전부하 감소 / **Milrinone**은 혈관확장약이 아닌 PDE3 억제 강심제 / **Carvedilol**은 β차단제 / **Ethacrynic acid**는 루프이뇨제)",
+        "**Sodium nitroprusside(소듐 니트로프루시드)**: **빛에 민감(차광 필수)**하며 정맥투여 시 **NO 유리를 통한 cGMP 증가**로 동맥과 정맥을 동시에 빠르게 확장시키는 혈관 확장약. (**Diazoxide**는 평활근 **K+ 통로 개방**으로 혈관 확장)",
+        "**Nitroglycerin(니트로글리세린)**: 혈관 평활근 내에서 **NO**를 유리해 **cGMP를 증가**시켜 평활근을 직접 이완시키는 **협심증 치료약**. 정맥을 우선 확장하여 심장 전부하(preload)를 낮추고 관상동맥 경련을 완화함.",
+        "**칼슘통로차단제(CCB) 분류와 금기**: **Dihydropyridine(DHP)계(~dipine)**인 **Amlodipine, Nifedipine, Nicardipine, Felodipine, Cilnidipine**은 혈관 선택성이 높아 고혈압 치료에 주로 쓰임. 반면 **비DHP계**인 **Verapamil, Diltiazem**은 심박수와 심근 수축력을 감소시키므로 **심근경색(급성) 환자**의 협심증 치료에는 사용하면 안 됨(천식, 고혈압, 당뇨, 만성신부전에서는 사용 가능).",
+        "**Sildenafil(실데나필)**: **PDE5(Phosphodiesterase-5)를 억제**하여 cGMP 분해를 막아 음경 해면체 평활근을 이완시켜 **발기부전**을 치료하는 약물. (비교: molsidomine NO 공여체, nicardipine·felodipine·diltiazem CCB)"
+      ],
+      "mnemonics": "디핀 고혈압 칼 (DHP계 ~dipine = 혈관선택 CCB) / 실같은 꼬츄 피디 오이 (Sildenafil = PDE5 억제)",
+      "questionIds": [
+        586,
+        587,
+        588,
+        593,
+        594,
+        603
+      ],
+      "summary": "직접 혈관확장제(Hydralazine, Sodium nitroprusside, Nitroglycerin), DHP vs 비DHP 칼슘통로차단제, PDE5 억제제(Sildenafil)를 정리한다.",
+      "title": "혈관확장제·협심증약·칼슘통로차단제 및 PDE5 억제제"
+    },
+    {
+      "category": "약물학",
+      "keyPoints": [
+        "**Digoxin(디곡신)**의 강심 기전: 심근세포막의 **Na+/K+-ATPase 억제** → 세포질 내 Na+ 농도 증가 → **NCX(나트륨-칼슘 교환체)**에 의한 Ca2+ 배출 감소 → 세포 내 Ca2+ 증가 및 근소포체(SR)의 Ca2+ 저장 증가 → **심근 수축력 증가**(양성 수축력 작용).",
+        "**Digoxin 주의사항 및 상호작용**: **혈중 칼륨 농도**(특히 저칼륨혈증 시 독성 급증)와 **부정맥** 유발에 주의해야 함. **Verapamil**은 변비 부작용이 흔할 뿐 아니라 Digoxin의 신장 배설을 억제해 혈중 농도를 높임.",
+        "**Ouabain(우아바인)**: 위급한 심부전 환자에게 사용할 수 있는 **속효성 강심배당체**로, 극성이 커서 **위장관에서 흡수가 잘 되지 않아 정맥주사(IV)**로 투여함. (Digitoxin·Digoxin과 구분)",
+        "**Amrinone(암리논)**: 심근의 **Phosphodiesterase(PDE, PDE3)**를 억제해 cAMP를 높이는 심부전 치료제이나, **위장장해, 간독성** 등 심한 부작용을 유발해 현재는 **Milrinone(밀리리논)**이 더 선호됨."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        595,
+        596,
+        597,
+        598
+      ],
+      "summary": "강심배당체(Digoxin, Ouabain)의 Na+/K+-ATPase 및 NCX 매개 기전·투여경로·주의사항과 PDE3 억제제(Amrinone)의 부작용을 정리한다.",
+      "title": "심부전 강심제: 강심배당체(Digoxin·Ouabain)와 PDE3 억제제"
+    },
+    {
+      "category": "약물학",
+      "keyPoints": [
+        "**Class I 항부정맥제 (Na+ 통로 차단)**: **Class Ia**(**Quinidine, Disopyramide**), **Class Ib**(**Lidocaine, Mexiletine**), **Class Ic**(**Flecainide, Propafenone**) 모두 **Na+ 통로 차단** 기전임.",
+        "**Lidocaine(리도카인, Class Ib)**: 활성기 및 비활성기 **Na+ 통로 차단** 기전으로 **심실성 부정맥**에 유용하며, **국소마취제**로도 널리 사용됨.",
+        "**Flecainide(플레카이니드, Class Ic)**: 강력한 **Na+/K+ 통로 차단약**으로 채널 **해리 속도가 느리며**, **항무스카린 효과가 없는** Class Ic 부정맥 치료제임. (같은 Class Ic인 **Propafenone**은 β-차단 작용을 일부 겸비)",
+        "**Class III vs Class IV 감별**: **Amiodarone(아미오다론)**은 **K+ 통로를 차단**하여 재분극을 늦추고 **불응기를 연장**하는 **Class III** 항부정맥약임(Dronedarone, Sotalol[β차단 겸비], Ibutilide 포함). 반면 **Diltiazem(딜티아젬)**은 **Class IV(Ca2+ 통로 차단)** 항부정맥약으로, Na+ 통로를 차단하는 Class Ia·Ib 약물들(Quinidine, Disopyramide, Lidocaine, Mexiletine)과 작용기전이 다름."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        599,
+        600,
+        601,
+        602
+      ],
+      "summary": "항부정맥제 Class I(Lidocaine, Flecainide, Quinidine, Mexiletine, Disopyramide), Class III(Amiodarone), Class IV(Diltiazem)의 이온통로 차단 기전을 구분한다.",
+      "title": "항부정맥제 분류(Class I~IV)와 이온통로 차단 기전"
+    },
+    {
+      "category": "약물학",
+      "keyPoints": [
+        "**근위세뇨관(PCT) 이뇨제**: **Acetazolamide**는 **Carbonic anhydrase(탄산탈수효소)**를 억제함(신장 근위세뇨관, 눈 섬모체, 맥락얼기에 존재). **Dapagliflozin, Canagliflozin, Empagliflozin, Ertugliflozin (~gliflozin)**은 근위세뇨관 **SGLT2(Na+/glucose cotransporter 2)**를 억제해 포도당·나트륨 재흡수를 막고 삼투성 이뇨 및 사구체내압 감소를 유도함.",
+        "**삼투성 이뇨제 Mannitol(만니톨)**: 주 작용부위가 **근위세뇨관 및 헨레고리 하행각**으로, 물 재흡수를 억제해 삼투성 이뇨를 일으킴.",
+        "**루프 이뇨제 (헨레고리 상행각 굵은 부분, TAL)**: **Furosemide, Ethacrynic acid, Bumetanide**는 **NKCC2(Na+/K+/2Cl- 공동수송체)**를 선택 억제하여 NaCl 재흡수를 차단함. 부수 효과로 내강 양전위가 소실되어 **Ca2+과 Mg2+ 배설도 증가**함. 고혈압·심한 폐부종·부종에 쓰이나 집합관으로 Na+ 전달이 늘어 **저칼륨혈증**을 흔히 유발함. (참고: **Hydrochlorothiazide**는 원위세뇨관 **NCC(Na+/Cl- 공동수송체)** 억제)",
+        "**칼륨보존성 이뇨제 감별 및 임상 대처**: ① **Spironolactone**은 **알도스테론 수용체 길항제**로서, 심장질환자가 폐부종에 **Furosemide** 투여 후 **저칼륨혈증 및 심장기능 손상**이 가중되었을 때 **Spironolactone으로 치환**(또는 병용)하여 K+ 수치를 회복시키고 심근 섬유화를 억제함. ② **Triamterene**과 **Amiloride**는 알도스테론 수용체와 무관하게 원위세뇨관 말단/집합관의 상피 소듐통로(**ENaC**)를 직접 차단하는 비스테로이드성 이뇨제임(따라서 `Triamterene — aldosterone receptor` 조합은 **오답**!)."
+      ],
+      "mnemonics": "아 샛다 졸라 마니 (Acetazolamide = 탄산탈수효소 억제)",
+      "questionIds": [
+        604,
+        605,
+        606,
+        607,
+        608,
+        609,
+        610
+      ],
+      "summary": "신장 세뇨관 부위별 이뇨제의 표적분자(SGLT2, 탄산탈수효소, NKCC2, NCC, 알도스테론 수용체, ENaC), 삼투성 이뇨제(Mannitol), 루프 이뇨제 저칼륨혈증 대처를 정리한다.",
+      "title": "이뇨제 작용부위·표적분자 및 칼륨보존 대처 전략"
+    },
+    {
+      "category": "약물학",
+      "keyPoints": [
+        "**Autacoids(오타코이드, 자가약물)의 분류**: 국소 조직에서 생성되어 주변에 작용하는 내인성 생리활성 물질로 다음 4군을 포함함. ① **생체 아민**: **히스타민(Histamine)**, **세로토닌(Serotonin, 5-HT)** / ② **지질 유래(Eicosanoids/PAF)**: **프로스타글란딘(PG)**, 류코트리엔(LT), 트롬복산(TXA2), PAF / ③ **펩타이드·단백질**: 안지오텐신, 브라디키닌, 엔도텔린, **사이토카인(Cytokines)**, 물질 P / ④ **기체상**: 산화질소(NO). **아드레날린(Adrenaline)**은 부신수질 호르몬·교감신경 전달물질로 **Autacoids에 해당하지 않음**.",
+        "**Cimetidine(시메티딘)**: 위산 분비를 억제하는 **H2 수용체 길항약** 중 **CYP1A2, CYP2C9, CYP2D6, CYP3A4** 등 다양한 간 약물대사효소(CYP450)를 강하게 억제하므로 병용 약물과의 **약물상호작용**에 특히 주의해야 함."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        611,
+        612
+      ],
+      "summary": "Autacoids의 4대 분류와 아드레날린 감별, 그리고 다수 CYP 효소를 억제해 약물상호작용에 주의해야 하는 H2 길항제 Cimetidine을 정리한다.",
+      "title": "오타코이드(Autacoids) 분류 및 H2 길항제 Cimetidine 상호작용"
+    }
+  ]
+}

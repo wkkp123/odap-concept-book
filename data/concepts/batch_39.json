@@ -1,0 +1,59 @@
+{
+  "batchId": "batch_39",
+  "subject": "한방약리학",
+  "part": 1,
+  "totalParts": 1,
+  "concepts": [
+    {
+      "category": "한방약리학",
+      "keyPoints": [
+        "**산조인(Ziziphi Semen)**은 **갈매나무과(Rhamnaceae)** 묏대추의 **성숙한 종자**로, 알칼로이드 및 **triterpenoid saponin(jujuboside·spinosin)**을 함유함",
+        "산조인은 동물실험에서 **elevated plus-maze의 open arm 체류 시간 증가** 및 **hole board test 머리 담그는 횟수 증가**를 보이며, 중추 **GABA 수용체 발현 증가**(GABAergic 신경전달 촉진)와 **글루타메이트 흥분성 신호 억제**를 통해 **진정 및 수면 개선** 작용을 나타냄 (원지·백자인·석창포·천마와 구분)",
+        "**조구등(鉤藤, Uncariae Ramulus cum Uncis)**은 **꼭두서니과(Rubiaceae)** 식물의 **가시가 달린 줄기**로, **rhynchophylline** 등 **인돌 알칼로이드(indole alkaloid)** 유도체를 함유함",
+        "조구등은 **5-HT 수용체** 결합으로 설치류의 **head twitch response 감소** 및 자발 운동량 억제를 유도하여 **진정·항경련** 작용을 나타내고, 혈관 평활근 **Ca²⁺ 채널 차단**으로 말초혈관을 이완시켜 **혈압강하** 작용을 나타냄",
+        "함정 선지 대비: 조구등은 강심·혈압상승이나 기관지 수축, 혈당상승·이뇨, 위산분비·사하가 아니라 **혈압강하 및 진정·항경련**이 핵심 약리작용임"
+      ],
+      "mnemonics": "꼭두서니과: 조구등·치자·파극천",
+      "questionIds": [
+        68,
+        69
+      ],
+      "summary": "산조인(갈매나무과 종자)의 GABA 촉진·글루타메이트 억제 기반 진정·수면 개선 약리와 조구등(꼭두서니과 가시 줄기)의 5-HT·Ca²⁺ 채널 차단을 통한 진정·항경련 및 혈압강하 약리를 정리합니다.",
+      "title": "진정·수면 및 혈압강하 약리: 산조인·조구등"
+    },
+    {
+      "category": "한방약리학",
+      "keyPoints": [
+        "**황금(Scutellariae Radix)**은 **꿀풀과(Labiatae)** 뿌리로, **플라보노이드(flavonoid)** 계열 성분(**baicalin·baicalein·wogonin**)을 다량 함유함 (알칼로이드 주성분인 황련·황백, 꼭두서니과 치자, 물푸레나무과 연교와 구분)",
+        "황금은 arachidonic acid 대사 효소 **5-lipoxygenase(5-LOX) 억제** 및 비만세포 **히스타민 유리 억제**로 **항염증·항알레르기** 효과를 나타냄",
+        "황금의 배당체 성분은 장내 세균의 **β-glucuronidase를 억제**하여 항암제 **irinotecan 투여에 따른 지연성 설사를 감소**시킴",
+        "**생강(Zingiberis Rhizoma Recens)**은 **생강과(Zingiberaceae)** 다년생 초본의 **신선한 근경**으로, 페놀성 매운맛 성분(**gingerol·shogaol**)을 함유함 (생강과 성숙 종자인 사인 및 후박·진피·오수유와 약용부위·과명 구분)",
+        "생강은 위장관 및 연수의 **5-HT₃ 수용체를 길항**하고 위장관 평활근 운동을 조절하여 항암제 **시스플라틴(cisplatin) 유발 구역·구토 및 멀미**를 억제함"
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        70,
+        72
+      ],
+      "summary": "황금(꿀풀과 플라보노이드)의 항염·항알레르기 및 irinotecan 유발 지연성 설사 완화 기전과 생강(생강과 신선한 근경)의 5-HT₃ 길항을 통한 cisplatin 구토·멀미 억제 약리를 정리합니다.",
+      "title": "항염증 및 항암제 부작용(설사·구토) 완화: 황금·생강"
+    },
+    {
+      "category": "한방약리학",
+      "keyPoints": [
+        "**삼칠(Notoginseng Radix)**은 **두릅나무과(Araliaceae)** 식물의 **뿌리**를 약용하며, **화어지혈(化瘀止血)**하여 **지혈이불류어(止血而不留瘀)**하는 특성이 있음 (부들과 포황, 난초과 백급, 장미과 선학초, 측백나무과 측백엽과 구분)",
+        "삼칠의 비단백성 아미노산 **dencichine**은 **혈소판 응집을 촉진**하여 **지혈 작용**을 나타냄",
+        "삼칠의 사포닌 성분 **notoginsenoside**는 **심근허혈 보호 효과**를 나타냄",
+        "**가시오갈피**의 주성분 **eleutheroside**는 스트레스에 대한 생체의 **비특이적 저항성**을 높이는 **적응원(adaptogen, 항스트레스·항피로)** 작용을 나타냄",
+        "오답 선지 대비: 가시오갈피의 eleutheroside는 단순 **근이완**이나 구토 유발·혈액응고 촉진·이뇨 억제가 아니라 **항스트레스·항피로(적응원 작용)**임에 주의"
+      ],
+      "mnemonics": "삼칠 지혈 성분 dencichine → 데니 시킨",
+      "questionIds": [
+        71,
+        73
+      ],
+      "summary": "두릅나무과(Araliaceae) 삼칠의 dencichine(지혈)·notoginsenoside(심근허혈 보호) 및 가시오갈피 eleutheroside의 비특이적 스트레스 저항성 증진(적응원) 약리를 정리합니다.",
+      "title": "지혈·심근보호 및 적응원 약리: 삼칠·가시오갈피"
+    }
+  ]
+}

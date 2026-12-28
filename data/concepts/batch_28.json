@@ -1,0 +1,165 @@
+{
+  "batchId": "batch_28",
+  "subject": "천연물화학",
+  "part": 1,
+  "totalParts": 3,
+  "concepts": [
+    {
+      "category": "천연물화학 · 총론",
+      "keyPoints": [
+        "**Efloxate** 및 **carbocromene** 개발의 **선도화합물**은 *Ammi visnaga* 유래 furanochromone 계열인 **Khellin**이다 (함정 선지: morphine, salicin, l-ephedrine, dicoumarol과 혼동 금지).",
+        "천연물 추출 용매는 **비극성 → 극성** 순으로 **석유 ether(hexane) < benzene < ether < methylene chloride(CH2Cl2) / chloroform < ethyl acetate < acetone < butanol < isopropanol < ethanol < methanol < 물** 순서로 극성이 커진다.",
+        "용매 순서 문제에서 **석유ether - benzene - methylene chloride - ethylacetate - methanol** 배열이 정답이며, **isopropanol → butanol** 또는 **acetone → ether** 또는 **ethanol → isopropanol** 순서로 역전된 선지를 소거한다."
+      ],
+      "mnemonics": "Khellin 선도화합물: \"킬링 카 애 풀어놓으면안돼\" (Khellin → carbocromene, efloxate)",
+      "questionIds": [
+        1346,
+        1355
+      ],
+      "summary": "천연물 유래 의약품 개발의 선도화합물(Khellin)과 추출·분획 시 사용되는 용매의 극성 증가 순서를 정리한다.",
+      "title": "천연물 추출 용매 극성 및 선도화합물(Khellin)"
+    },
+    {
+      "category": "천연물화학 · 생합성",
+      "keyPoints": [
+        "**Acetate-malonate 경로**는 **acetyl-CoA**와 **malonyl-CoA**를 기본 기질(전구체)로 사용하여 축합반응을 반복함으로써 물질을 생합성한다.",
+        "**지방산(Fatty acid)** 생합성은 **acetyl-CoA + malonyl-CoA** 축합 이후 **β-ketone기 환원, 탈수, 이중결합 환원** 단계를 거쳐 사슬을 연장한다.",
+        "**β-ketone기의 환원을 수반하지 않는 쇄연장 반응**으로 폴리-β-케토 사슬을 형성하면 **방향족 polyketide** 및 **quinone류**가 생성된다(모두 **acetate-malonate 경로**).",
+        "**Acetate-malonate 경로**의 주요 산물은 **지방산, 지방족·방향족 polyketide, quinone류, prostanoid**(아라키돈산 유래 등)이다.",
+        "타 생합성 경로와 구분: **isoprenoid / mevalonic acid 경로**는 테르페노이드·스테로이드, **shikimic acid 경로**는 PEP+E4P 출발 방향족 아미노산·페닐프로파노이드·쿠마린·리그난, **amino acid 경로**는 알칼로이드·청산배당체·개자배당체를 생성한다."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        6,
+        1349,
+        1350,
+        1351,
+        1352,
+        1353
+      ],
+      "summary": "Acetyl-CoA와 Malonyl-CoA를 기질로 지방산, polyketide, quinone, prostanoid를 합성하는 acetate-malonate 경로의 특징과 환원 유무에 따른 산물을 정리한다.",
+      "title": "Acetate-Malonate 생합성 경로와 Polyketide·Quinone"
+    },
+    {
+      "category": "천연물화학 · 생합성",
+      "keyPoints": [
+        "**Terpenoid** 및 **steroid** 계열 화합물 생합성의 주된 경로는 **mevalonate (MVA) 경로**이며, IPP와 DMAPP를 거쳐 monoterpene부터 triterpene·steroid까지 합성한다.",
+        "**HMG-CoA reductase**는 **mevalonic acid** 생성 단계의 핵심 조절 효소로, 이 효소를 차단하여 체내 **cholesterol** 합성을 억제하는 치료제(고지혈증 치료제)가 개발되었다.",
+        "함정 선지 구분: **DMAPP(dimethylallyl pyrophosphate)**와 **IPP(isopentenyl pyrophosphate)**는 활성 이소프렌 중간체이며, 약물 표적 조절 효소는 **HMG-CoA reductase**이다."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        1347,
+        1348
+      ],
+      "summary": "Terpenoid의 주 생합성 경로인 mevalonate 경로와 콜레스테롤 합성 억제 치료제의 표적 효소인 HMG-CoA reductase를 정리한다.",
+      "title": "Mevalonate 경로(Terpenoid)와 HMG-CoA Reductase"
+    },
+    {
+      "category": "천연물화학 · 생합성 및 방향족 성분",
+      "keyPoints": [
+        "**Shikimic acid 경로**는 phenylpropanoid를 거쳐 cinnamic acid, **coumarin**, lignan, lignin 등의 방향족 천연물을 생합성한다(함정 대비: pinane·kaurane·squalene은 mevalonate 경로, arachidonic acid는 acetate-malonate 경로).",
+        "Coumarin 골격 치환체 구분: **7-hydroxycoumarin = umbelliferone**(가장 기본적 hydroxycoumarin), **6,7-dihydroxycoumarin = aesculetin**, **6-methoxy-7-hydroxycoumarin = scopoletin** (psoralen은 furanocoumarin, dicoumarol은 biscoumarin).",
+        "**자근(지치 뿌리)**의 적색 색소 **shikonin**과 호두의 juglone은 2환성 **naphthoquinone** 골격이며, 대황의 emodin·rhein은 3환성 **anthraquinone** 골격이다.",
+        "**Tryptophan**을 전구물질로 생합성되는 indole계 알칼로이드는 **reserpine**, ergotamine, strychnine이다 (비교: **tyrosine** 유래 isoquinoline계는 **morphine**·berberine, tropane계 hyoscyamine, nicotine, ephedrine과 구별)."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        31,
+        32,
+        33,
+        1354
+      ],
+      "summary": "Shikimic acid 경로 유래 방향족 화합물과 Coumarin 치환체, 자근의 Shikonin(Naphthoquinone), Tryptophan 유래 알칼로이드를 비교 정리한다.",
+      "title": "Shikimic Acid 경로와 Coumarin·Quinone·Alkaloid"
+    },
+    {
+      "category": "천연물화학 · 당류",
+      "keyPoints": [
+        "단당류 명명법(**α-D-glucopyranose**, **α-D-mannopyranose**): **α/β**는 **anomer 탄소(C1)**의 -OH 입체배치(용액에서 mutarotation으로 전환), **D/L**은 anomer 탄소(C1)에서 **가장 먼 부제탄소(C5)**의 절대배열을 나타낸다.",
+        "**gluco / mano**는 anomer 탄소 이외의 **모든 부제탄소(C2~C5)의 절대배열**을, **pyran / furan**은 **환의 형태 및 크기**(pyran=6원환, furan=5원환)를, **ose**는 당(sugar) 화합물을 뜻한다.",
+        "**D형과 L형이 모두 천연에 존재하는 당**은 **arabinose**(pentose)와 **galactose**(hexose) 2가지이다.",
+        "단당류 카르보닐기 구분: **ketose**는 케톤기를 가진 단당으로 **fructose**, **sorbose**가 해당하며, **aldose**는 알데히드기를 가진 단당으로 xylose, glucose, mannose, arabinose가 해당한다."
+      ],
+      "mnemonics": "천연 D/L 공존 당: arabinose, galactose 2개 / ketose: fructose, sorbose",
+      "questionIds": [
+        1356,
+        1357,
+        1358,
+        1359,
+        1361
+      ],
+      "summary": "단당류 입체명명법의 각 표기 요소(α/D/gluco/pyran/ose)와 천연 D/L형 공존 당, aldose 대 ketose 분류를 정리한다.",
+      "title": "단당류 명명법(α·D·gluco·pyran)과 Ketose·D/L 공존 당"
+    },
+    {
+      "category": "천연물화학 · 당류",
+      "keyPoints": [
+        "**당알코올**: **aldose**의 aldehyde기가 **환원**되어 alcohol로 된 유도체이며, **xylose**가 환원된 **xylitol**은 **청량감과 충치균 억제 작용**이 있어 **껌**으로 활용된다(참고: glucose 환원은 sorbitol).",
+        "**6-deoxysugar**: **mannose**의 6-deoxysugar는 **rhamnose**이다(비교: galactose의 6-deoxysugar = **fucose**, glucose의 6-deoxysugar = **quinovose**).",
+        "**Uronic acid**: 단당의 aldehyde기에서 가장 먼 **-CH2OH기가 산화되어 -COOH기**로 된 화합물이다(예: glucuronic acid).",
+        "이당류(소당류) 구성 단당: **sophorose, cellobiose, maltose, gentiobiose**는 모두 **glucose 2분자**로 구성되지만, **lactose**는 **galactose + glucose**로 구성 단당 구조가 다르다."
+      ],
+      "mnemonics": "락토스(lactose)는 갈락토스(galactose) 포함!",
+      "questionIds": [
+        1360,
+        1362,
+        1363,
+        1364
+      ],
+      "summary": "단당류의 환원·탈산소·산화 유도체(xylitol, rhamnose, uronic acid)와 주요 이당류의 구성 단당 차이를 정리한다.",
+      "title": "단당류 유도체(Xylitol·Rhamnose·Uronic acid)와 소당류"
+    },
+    {
+      "category": "천연물화학 · 당류",
+      "keyPoints": [
+        "**셀룰로오스(Cellulose)**는 **자연계에 가장 많이 존재하는 다당**이며 직쇄상 거대분자인 **β-1,4-D-glucan**이다(함정 대비: 동물의 저장 다당인 glycogen이나 α-1,4-glucan이 아님).",
+        "**전분(Starch)**은 **α-1,4-D-glucan**을 직쇄 기본골격으로 하는 **amylose**와 **amylopectin**의 집합체이며, **산으로 부분가수분해하면 dextrin**이 된다.",
+        "**Glucan**은 **glucose**만으로 이루어진 다당류를 뜻하며, 세균 유래의 **dextran**은 주사슬이 **α-1,6-glucan**인 대표적 glucan 다당류이다.",
+        "함정 선지 구분: **inulin**은 과당(fructose)이 β-2,1 결합한 **fructan**(glucan 아님)이며, **cellobiose**와 **maltose**는 다당류가 아닌 이당류(소당류)이다."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        7,
+        1365,
+        1366,
+        1367,
+        1368,
+        1369,
+        1370
+      ],
+      "summary": "포도당 중합체인 Cellulose(β-1,4-D-glucan), Starch(α-1,4-D-glucan), Dextran(α-1,6-glucan)의 결합 양식과 특성을 비교 정리한다.",
+      "title": "주요 Glucan 다당류(Cellulose · Starch · Dextran)"
+    },
+    {
+      "category": "천연물화학 · 당류",
+      "keyPoints": [
+        "**Heparin**은 **산성 muco다당(mucopolysaccharide)**에 해당하며 **동물의 결합조직**에 분포한다(함정 대비: glycogen은 중성 동물 저장 다당, laminaran·alginic acid는 해조류 다당, glucuronic acid는 단당 유도체).",
+        "**Lentinan**은 **표고버섯**에서 추출되는 **항종양 다당**(β-glucan 계열)으로, 면역조절 및 항종양 활성과 관련해 출제된다(함정 대비: fucoidan은 갈조류, lichenan은 지의류, dextrin은 전분 가수분해물)."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        1371,
+        1372
+      ],
+      "summary": "동물 결합조직에 분포하는 산성 muco다당 heparin과 표고버섯 유래 항종양 다당 lentinan의 특징을 정리한다.",
+      "title": "생리활성 다당류(Heparin · Lentinan)"
+    },
+    {
+      "category": "천연물화학 · 테르페노이드",
+      "keyPoints": [
+        "**Thymol**은 소나무속 식물 등에서 얻어지는 페놀성 **monoterpene**으로, **피부 자극성이 강하고 단백질과 결합하는 성질**을 나타낸다(함정 대비: abietic acid·pimaric acid는 diterpene, cantharidin은 곤충 가뢰 유래).",
+        "**Paeoniflorin**은 작약의 주요 성분으로 **pinane형 monoterpene 골격의 배당체**이며 **benzoic acid와 ester 결합(benzoate 구조)**을 하고, 마우스 실험에서 **진정·진경·항염증 작용**을 나타낸다.",
+        "**Aucubin**은 일반 iridoid(C10)에서 탄소 1개가 탈락하여 **aglycone부의 탄소가 9개(C9)인 iridoid**이다(비교: geniposide, loganin, monotropein, plumieride, unedoside)."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        1373,
+        1374,
+        1375
+      ],
+      "summary": "주요 monoterpene 성분인 thymol(자극성·단백질 결합), paeoniflorin(pinane형 benzoate 배당체), C9 iridoid인 aucubin의 구조·활성 포인트를 정리한다.",
+      "title": "Monoterpene(Thymol·Paeoniflorin)과 Iridoid(Aucubin)"
+    }
+  ]
+}

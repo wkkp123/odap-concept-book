@@ -1,0 +1,211 @@
+{
+  "batchId": "batch_04",
+  "subject": "약물학",
+  "part": 4,
+  "totalParts": 5,
+  "concepts": [
+    {
+      "category": "신경·정신계 약물",
+      "keyPoints": [
+        "**Risperidone**은 **2세대 비정형 항정신병약**으로 **5-HT₂A 차단 >> D₂ 차단** 작용을 가지며 일부 **α 수용체** 및 **H₁ 수용체**도 차단한다.",
+        "**Risperidone** 특징: 다른 비정형 약물(clozapine, olanzapine) 대비 **체중·지질 증가가 적게 발생**하나, 고용량에서 **저혈압**, **지연성 이상운동증(tardive dyskinesia)**, **프로락틴(prolactin) 농도 증가**가 나타날 수 있으며 **양극성 장애 조증기** 치료에 사용된다.",
+        "**Clomipramine**은 삼환계 항우울제(TCA)로 **SERT 억제 >> NET 억제** 특징을 보이며 **강박장애(OCD)** 치료에 효과적이고 **65세 초과자 자살 위험 감소** 효과가 있다.",
+        "**SSRI(선택적 세로토닌 재흡수 억제제)** 대표 약물: **Sertraline**, **Fluoxetine**, **Paroxetine**, **Fluvoxamine**, **Escitalopram** (비교 오답: phenelzine은 MAOI, bupropion은 NDRI, nortriptyline은 TCA, lithium carbonate는 기분안정제).",
+        "SSRI 중 **강력한 CYP2D6 억제제** 2가지는 **Paroxetine**과 **Fluoxetine**이다."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        662,
+        665,
+        666,
+        667
+      ],
+      "summary": "2세대 비정형 항정신병약 Risperidone의 수용체·부작용 특징과 항우울제 Clomipramine 및 SSRI 계열(CYP2D6 억제제 포함)의 핵심 감별 포인트를 정리한다.",
+      "title": "비정형 항정신병약(Risperidone)과 항우울제(SSRI·Clomipramine)"
+    },
+    {
+      "category": "신경·정신계 약물",
+      "keyPoints": [
+        "**Phenelzine**은 비가역적 **MAO 억제제(MAOI)** 계열 항우울약이다(papaverine, cholestyramine, fluoxetine, amitriptyline과 구분).",
+        "**Tyramine(티라민)**은 숙성 치즈·와인·맥주·훈제육 등에 풍부하며 **CNS 통과가 용이**하고, 정상적으로는 장관과 간의 **MAO-A**에 의해 대사된다.",
+        "**MAOI(Phenelzine 등) + Tyramine 함유 음식** 병용 시 분해되지 않은 티라민이 노르에피네프린 분비를 촉진해 **급성 고혈압 위기(악성 고혈압, 혈압 급등)**를 유발한다(amphetamine, phenmetrazine, modafinil, methylphenidate와 구분).",
+        "MAOI 복용 환자에서 **병용 금기 약물**은 **Pseudoephedrine(슈도에페드린)**이나 **phenylpropanolamine**이 포함된 **감기약(교감신경흥분제)**이며, 병용 시 **고혈압 위기**가 발생한다(아세트아미노펜, 로라제팜, 오메프라졸, 아목시실린은 금기 아님)."
+      ],
+      "mnemonics": "페넬진 고혈압 티라민 / MAOI + 교감신경흥분제(감기약) → 고혈압 위기",
+      "questionIds": [
+        663,
+        664,
+        668,
+        669
+      ],
+      "summary": "MAO 억제제(Phenelzine) 복용 환자가 Tyramine 함유 음식 또는 교감신경흥분제(Pseudoephedrine 감기약)를 병용할 때 발생하는 급성 고혈압 위기 기전을 정리한다.",
+      "title": "MAO 억제제(Phenelzine)와 티라민·감기약 고혈압 위기"
+    },
+    {
+      "category": "신경·정신계 약물",
+      "keyPoints": [
+        "**Morphine(모르핀)**(μ-opioid 수용체 효능약)의 신체기관계 작용: **변비 유발**(연동운동 억제·괄약근 수축), **축동**(Edinger-Westphal 핵 자극으로 핀포인트 동공; 동공 확대 X), **배뇨 곤란/요저류**(배뇨 촉진 X), **호흡 억제**(CO₂ 감수성 저하; 호흡 촉진 X), **기침 억제**(기침 촉진 X). 특히 **변비와 축동은 내성이 거의 생기지 않는다**.",
+        "**Tramadol(트라마돌)**의 진통 기전은 약한 μ-opioid 작용 외에 **SERT와 NET 차단**(세로토닌·노르에피네프린 재흡수 억제)이다.",
+        "**Methadone(메타돈)**은 **μ-opioid 수용체 효능약**으로 작용시간이 길어 **heroin(헤로인) 중독 환자의 금단증상 발현을 지연**시키고 중독 유지치료에 사용한다(naltrexone은 길항제, nalbuphine은 혼합효능길항제).",
+        "**Dextromethorphan(덱스트로메토르판)**은 **코데인과 유사한 기침 억제(진해) 효과**가 있으나 **진통 효과는 없으며**, 코데인에 비해 **졸음·변비·위장장애 부작용이 거의 없는** 진해약물이다.",
+        "**Naloxone(날록손)**은 **μ-opioid 수용체 차단제(길항제)**로, 분만 시 산모에게 투여한 **meperidine**이 태반을 통과해 유발한 **신생아 호흡 억제**를 반전시키는 해독약이다."
+      ],
+      "mnemonics": "나록손 날록손 (아편유사제 호흡억제 반전)",
+      "questionIds": [
+        670,
+        671,
+        672,
+        673,
+        674
+      ],
+      "summary": "Morphine의 기관별 약리작용(내성 여부 포함)과 Tramadol, Methadone, Dextromethorphan, 해독제 Naloxone의 핵심 기전과 임상 적응증을 정리한다.",
+      "title": "아편유사제(Morphine·Tramadol·Methadone)·진해제 및 Naloxone"
+    },
+    {
+      "category": "혈액계 약물",
+      "keyPoints": [
+        "**철분제 복용법**: 흡수율을 높이기 위해 **공복 복용이 원칙**(위장장애 시 식후 가능)이며, **비타민 C(오렌지주스)**는 흡수를 돕는다. 반면 **우유, 칼슘, 마그네슘, 아연** 등 미네랄과 **녹차·커피(탄닌 성분)**는 철분 흡수를 **방해하므로 함께 복용하면 안 된다**.",
+        "**2가철(비헴철, 황산제일철)**은 **흡수가 빠르고** 빈혈이 심할 때 우선 권장되지만 **위장장애와 변비가 흔히 발생**한다(3가철은 비이온성 복합체/단백질 결합체로 흡수가 느리고 위장장애가 적음).",
+        "**Deferoxamine(데페록사민)**은 **비경구용 철 킬레이트제**로 **급성 철 중독 해독약**이며, 급·만성 철분과다 독성 감소 및 유전성·후천성 **혈색소증** 치료에 사용한다.",
+        "해독·빈혈·혈소판 약물 감별: **Deferasirox**(경구용 철 킬레이트제), **Iron dextran**(철결핍성 빈혈 철분 보충제), **Pteroylglutamic acid**(엽산, 거대적아구성 빈혈), **Romiplostim**(혈소판 생성 촉진제, ITP), **Vitamin K**(Warfarin 해독), **Protamine sulfate**(Heparin 해독).",
+        "**만성 신부전 환자의 빈혈**에는 신장 내 조혈인자 결핍을 보충하기 위해 **Erythropoietin(EPO)**을 사용한다."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        675,
+        676,
+        677,
+        678,
+        680
+      ],
+      "summary": "철분제 복용 주의사항 및 2가철의 특징, 비경구 철 킬레이트제 Deferoxamine과 타 해독제·조혈제(Erythropoietin)의 감별 포인트를 정리한다.",
+      "title": "빈혈 치료제(철분제·EPO) 및 철 중독 해독제(Deferoxamine)"
+    },
+    {
+      "category": "혈액계 약물",
+      "keyPoints": [
+        "**Warfarin / Coumarin** 계 항응고제: **Vitamin K와 구조가 유사**하여 **Vitamin K epoxide reductase를 억제**함으로써 응고인자(**II, VII, IX, X**) 합성을 방해한다. **경구 투여**하며 **임산부 금기**, 주로 **CYP2C9**으로 대사된다(직접 Xa 억제는 DOAC 기전).",
+        "**Warfarin 약물상호작용**: **Cimetidine**은 대사 효소를 억제해 와파린의 항응고효과를 **항진(출혈 위험 증가)**시킨다. 반대로 **Rifampin, Phenobarbital**(효소 유도), **Vitamin K**(길항), **Cholestyramine**(흡수 저해)은 와파린 효과를 **약화**시킨다.",
+        "**Heparin(헤파린)**: **Antithrombin III(안티트롬빈 III)**과 결합·활성화하여 **thrombin(IIa) 합성 및 활성(및 Xa 인자)을 억제**한다(**직접 트롬빈 억제 아님!** 직접 억제는 **Hirudin**, Dabigatran).",
+        "**Heparin**은 **비경구투여**(정맥/피하)로 투여하며 **정맥혈전색전증(VTE) 및 동맥혈전증**의 예방·치료에 사용한다(rivaroxaban=직접 Xa 억제, dabigatran=직접 트롬빈 억제, fondaparinux=AT-III 매개 선택적 Xa 억제)."
+      ],
+      "mnemonics": "시메티딘은 와파린을 세게, 리팜핀·페노바비탈은 와파린을 약하게! / 헤 - 항트로핀",
+      "questionIds": [
+        682,
+        683,
+        684,
+        685,
+        686,
+        687
+      ],
+      "summary": "경구 항응고제 Warfarin(Coumarin)의 작용기전·상호작용과 비경구 항응고제 Heparin의 antithrombin III 매개 기전 및 감별 포인트를 정리한다.",
+      "title": "항응고제(Warfarin·Heparin) 기전·특징 및 약물상호작용"
+    },
+    {
+      "category": "혈액계 약물",
+      "keyPoints": [
+        "**ADP 수용체(P2Y₁₂) 차단 항혈소판제**: 혈소판 표면 P2Y₁₂ 수용체를 차단해 GP IIb/IIIa 활성화 및 혈소판 응집을 억제한다. 비가역적 차단제에 **Clopidogrel**, **Prasugrel**, Ticlopidine이 있고, 가역적 차단제에 **Ticagrelor**, Cangrelor가 있다(Clopidogrel은 CYP2C19 활성화 전구약물로 Omeprazole 병용 시 약효 감소).",
+        "**Dipyridamole(디피리다몰)**: **Phosphodiesterase(PDE, GMP PDE) 억제**(cAMP/cGMP 증가)와 **Adenosine 재흡수 억제**(세포 외 아데노신 증가)로 혈소판 기능을 억제하는 혈관확장약이며, **뇌혈관허혈(허혈성 뇌졸중) 예방**을 위해 **Aspirin과 병용**한다.",
+        "**Aspirin(아스피린)**은 저용량에서 **혈전증 예방** 목적으로 사용된다(**소화성 궤양**은 부작용).",
+        "**혈전용해제(Thrombolytics)**인 **Streptokinase**, Alteplase(t-PA), Urokinase는 **plasminogen을 plasmin으로 전환하는 것을 촉진**해 혈전을 용해한다(Aminocaproic acid는 항섬유소용해제로 반대 기전).",
+        "계열 구분: **혈전용해제** = **Streptokinase** / **항혈소판제** = **Clopidogrel**, **Abciximab**(GP IIb/IIIa 차단 단클론항체) / **항응고제** = **Warfarin**, **Heparin**."
+      ],
+      "mnemonics": "adp grelor? 그래라? 에이디피 하자 (Clopidogrel, Prasugrel, Ticagrelor)",
+      "questionIds": [
+        679,
+        681,
+        688,
+        689,
+        690,
+        691,
+        692
+      ],
+      "summary": "항혈소판제(Clopidogrel, Prasugrel, Dipyridamole, Aspirin, Abciximab)와 혈전용해제(Streptokinase)의 세부 작용기전 및 계열 구분을 정리한다.",
+      "title": "항혈소판제(P2Y₁₂·Dipyridamole·Aspirin) 및 혈전용해제(Streptokinase)"
+    },
+    {
+      "category": "지질·대사계 약물",
+      "keyPoints": [
+        "**Fibrate 계열(Gemfibrozil, Fenofibrate)**: 핵수용체 **PPAR-α 리간드(작용제)**로 작용해 **지단백질 지질분해효소(LPL)를 증가**시켜 **VLDL 중 중성지방(TG) 분해를 촉진**하므로 **고중성지방혈증**에 유용하며, **apo AI 및 apo AII 발현 증가**로 **HDL 콜레스테롤** 농도도 높인다.",
+        "**담즙산 결합수지(Cholestyramine, Colesevelam, Colestipol)**: **장관 내 담즙산과 결합**해 대변으로 배출시켜 **담즙산 재흡수를 차단**함으로써, 간이 혈중 콜레스테롤로 새 담즙산을 합성하게 유도해 **콜레스테롤을 감소**시킨다.",
+        "**Niacin(니아신, 비타민 B₃)**: 지질강하제 중 **HDL을 가장 강력하게 증가(약 15~35%)**시키고 VLDL·TG·LDL을 낮추나, 안면홍조와 **고용량 서방형 제제의 심각한 간독성** 등으로 현재 **1차 선택약물이 아니다**(1차약은 Statin; NPC1L1 수송체 억제는 **Ezetimibe**).",
+        "**PCSK9**: 세포표면 **LDL 수용체에 결합**해 LDL 수용체가 **용해소체에서 파괴**되도록 유도하는 인자이다. 기능억제 돌연변이 시 **LDL-C가 현저히 저하**되며, 항체의약품 **evolocumab**과 **alirocumab**이 이 인자를 억제한다(LPL·LAL·CETP·MTP와 구분)."
+      ],
+      "mnemonics": "겜피브로질 엘피엘 증가 고지혈증 치료 / 게임만 하던 브라질 소년 피남 - 고지혈증",
+      "questionIds": [
+        693,
+        694,
+        695,
+        696,
+        697
+      ],
+      "summary": "고중성지방혈증 치료제 Gemfibrozil(PPAR-α/LPL), 담즙산 결합수지 Cholestyramine, Niacin, PCSK9 표적 항체치료제의 기전과 임상 특징을 정리한다.",
+      "title": "이상지질혈증 치료제 (Fibrate·Cholestyramine·Niacin·PCSK9)"
+    },
+    {
+      "category": "진통·해열·소염 및 면역 약물",
+      "keyPoints": [
+        "**Celecoxib(셀레콕시브)**는 **COX-2 선택적 억제제**인 NSAID로 위장관 부작용이 적어 **관절염 치료약**으로 많이 쓰인다(Aspirin, Indomethacin, Sulindac, Piroxicam은 비선택적 COX 억제제).",
+        "류마티스 관절염이 있는 **혈우병 환자**가 사용할 수 있는 진통제는 **Acetaminophen(아세트아미노펜)**이다. **Ibuprofen, Acetylsalicylic acid(Aspirin), Naproxen, Phenylbutazone** 등 NSAIDs는 혈소판 응집을 억제하고 위장관 출혈 위험을 높여 출혈 질환자에게 금기이다.",
+        "**Azathioprine(아자티오프린)**의 진통·항염 기전은 **T/B 림프구 기능 억제** 및 **IL-2·면역글로불린 생성 억제**이다(참고: mTOR 억제제는 IL-2 수용체 이후 G1→S 세포주기 진행 차단, MMF는 IMPDH 선택 차단)."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        698,
+        699,
+        700
+      ],
+      "summary": "COX-2 선택적 억제제 Celecoxib, 출혈 질환(혈우병) 환자에게 안전한 Acetaminophen, 면역억제제 Azathioprine의 작용기전을 정리한다.",
+      "title": "소염진통제(Celecoxib·Acetaminophen)와 면역억제제(Azathioprine)"
+    },
+    {
+      "category": "진통·해열·소염 및 통풍 약물",
+      "keyPoints": [
+        "**Colchicine(콜히친)**은 백혈구의 **tubulin polymerization(미세소관 중합)을 억제**하여 소염 및 진통 효과를 나타내는 **급성 통풍 치료약**이다(항암제 중 Vinca 알칼로이드도 튜불린 억제).",
+        "**Probenecid(프로베네시드)**는 **근위세뇨관 내 유기산 수송을 억제**하여 **요산 재흡수를 감소**시킴으로써 요산 배설을 촉진하는 **요산배설촉진약**이다(Allopurinol은 요산 생성 억제).",
+        "**Probenecid의 약물상호작용**: 신세뇨관 분비를 억제하여 **Penicillin(페니실린)의 배설 반감기를 연장**(항생작용 증강; Streptomycin·Neomycin·Chloramphenicol·Tetracycline 아님)시키며, **Aspirin과는 병용 금기**이다."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        701,
+        702,
+        703,
+        704
+      ],
+      "summary": "급성 통풍약 Colchicine의 튜불린 중합 억제 기전과 요산배설촉진약 Probenecid의 세뇨관 수송 억제·페니실린 반감기 연장·아스피린 병용금기 포인트를 정리한다.",
+      "title": "통풍 치료제: Colchicine과 Probenecid 기전·상호작용"
+    },
+    {
+      "category": "내분비계 약물",
+      "keyPoints": [
+        "**도파민 효능약(Dopamine agonist: Bromocriptine, Cabergoline 등 D₂ 수용체 작용제)**의 주된 치료 효과는 **프로락틴 과다분비(고프로락틴혈증)** 및 프로락틴 분비 뇌하수체 선종 치료이다(일부는 파킨슨병 치료에도 사용).",
+        "**FSH/LH 관련 생식샘자극호르몬 약물**은 다음 4가지 **모두** 해당한다('아닌 것' 문제에서 선지 소거 시 '답 없음' 주의): **Menotropin(hMG)**(FSH+LH 활성 약 1:1), **Lutropin**(재조합 LH), **uFSH(Urofollitropin)**(정제 FSH), **hCG**(LH와 구조 및 수용체 결합이 동일해 체내에서 LH와 동일 작용)."
+      ],
+      "mnemonics": "",
+      "questionIds": [
+        705,
+        706
+      ],
+      "summary": "도파민 효능약의 고프로락틴혈증 치료 적응증과 FSH/LH 계열 생식샘자극호르몬 4종(Menotropin, Lutropin, uFSH, hCG)의 구성을 정리한다.",
+      "title": "뇌하수체·생식샘 호르몬제 (도파민 효능약·FSH/LH 제제)"
+    },
+    {
+      "category": "내분비계 약물",
+      "keyPoints": [
+        "**갑상선 호르몬(T₃, T₄)**의 주요 기능은 **에너지 소비와 산소소모를 증가시켜 기초대사를 촉진**하는 것이다(심박동수·체온 상승, 장운동 항진).",
+        "**그레이브스병(Graves disease)** 특징: **TSH-수용체 자극항체** 출현으로 갑상선이 과활성화되어 **혈중 TSH 농도는 감소**하고, **장운동 항진, 피부온도 상승, 발한, 심박동수 증가, 안구 돌출, 기초대사율 증가**가 나타난다. 크론병·애디슨병·하시모토병·쿠싱증후군과 감별한다.",
+        "그레이브스병 치료 약물: **Methimazole(메티마졸, 표준 1차약)**, Carbimazole, **Propylthiouracil(PTU)**을 처방한다(pramlintide, mecasermin, cholecalciferol, spironolactone과 구분).",
+        "**Methimazole**의 주요 작용기전은 **Peroxidase(과산화효소) 억제로 요오드의 유기화를 차단**하는 것이다(Na⁺/I⁻ symporter 차단, 이미 합성된 호르몬 분비 억제, T₄→T₃ 전환 촉진 등은 오답)."
+      ],
+      "mnemonics": "메티마졸 - 퍼옥시다아제",
+      "questionIds": [
+        707,
+        708,
+        709,
+        710
+      ],
+      "summary": "갑상선 호르몬의 대사 촉진 기능, 그레이브스병의 자가항체·TSH 감소 및 임상 증상, 1차 치료제 Methimazole의 과산화효소 억제 기전을 정리한다.",
+      "title": "갑상선 기능항진증(그레이브스병)과 항갑상선제(Methimazole)"
+    }
+  ]
+}
