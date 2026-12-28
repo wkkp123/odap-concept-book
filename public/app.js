@@ -197,7 +197,6 @@
         mark.className = 'user-hl';
         mark.dataset.hlId = hl.id;
         mark.dataset.hlColor = hl.color;
-        mark.dataset.hlZone = zoneKey;
         targetNode.parentNode.insertBefore(mark, targetNode);
         mark.appendChild(targetNode);
       }
@@ -706,7 +705,8 @@
       const mark = e.target.closest('mark.user-hl');
       if (mark && window.getSelection().isCollapsed) {
         e.stopPropagation();
-        const zoneEl = mark.closest('[data-hl-zone]');
+        const zoneEl = mark.parentElement && mark.parentElement.closest('[data-hl-zone]');
+        if (!zoneEl) return;
         const rect = mark.getBoundingClientRect();
         editingHighlight = {
           zoneKey: zoneEl.dataset.hlZone,
