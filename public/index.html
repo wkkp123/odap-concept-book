@@ -79,13 +79,13 @@
         </div>
 
         <div class="topbar-center">
-          <div class="highlighter-bar" title="글자를 드래그하면 형광펜 팝업이 뜹니다. 색상을 클릭해 고정하면 드래그 즉시 칠해집니다.">
+          <div class="highlighter-bar" title="글자를 드래그한 뒤 키보드 1·2·3·4로 바로 형광펜을 칠할 수 있습니다. 상단 색상을 클릭해 고정하면 드래그 즉시 칠해집니다.">
             <span class="hl-label">형광펜</span>
-            <button class="hl-swatch" data-color="yellow" title="노랑 형광펜 (클릭: 연속 칠하기 모드 토글)"></button>
-            <button class="hl-swatch" data-color="pink" title="분홍 형광펜 (클릭: 연속 칠하기 모드 토글)"></button>
-            <button class="hl-swatch" data-color="green" title="연두 형광펜 (클릭: 연속 칠하기 모드 토글)"></button>
-            <button class="hl-swatch" data-color="blue" title="하늘 형광펜 (클릭: 연속 칠하기 모드 토글)"></button>
-            <span id="hlModeHint" class="hl-mode-hint">드래그 선택</span>
+            <button class="hl-swatch" data-color="yellow" title="1: 노랑 형광펜 (클릭: 연속 칠하기 토글)">1</button>
+            <button class="hl-swatch" data-color="pink" title="2: 분홍 형광펜 (클릭: 연속 칠하기 토글)">2</button>
+            <button class="hl-swatch" data-color="green" title="3: 연두 형광펜 (클릭: 연속 칠하기 토글)">3</button>
+            <button class="hl-swatch" data-color="blue" title="4: 하늘 형광펜 (클릭: 연속 칠하기 토글)">4</button>
+            <span id="hlModeHint" class="hl-mode-hint">드래그+1~4</span>
           </div>
         </div>
 
@@ -123,12 +123,12 @@
 
   <!-- Floating Highlighter Popover (on text drag) -->
   <div id="hlPopover" class="hl-popover hidden" role="toolbar" aria-label="형광펜 색상 선택">
-    <button class="hl-pop-btn" data-color="yellow" title="노랑 (핵심)"></button>
-    <button class="hl-pop-btn" data-color="pink" title="분홍 (주의/함정)"></button>
-    <button class="hl-pop-btn" data-color="green" title="연두 (비교/기전)"></button>
-    <button class="hl-pop-btn" data-color="blue" title="하늘 (수치/법규)"></button>
+    <button class="hl-pop-btn" data-color="yellow" title="1: 노랑 (핵심)">1</button>
+    <button class="hl-pop-btn" data-color="pink" title="2: 분홍 (주의/함정)">2</button>
+    <button class="hl-pop-btn" data-color="green" title="3: 연두 (비교/기전)">3</button>
+    <button class="hl-pop-btn" data-color="blue" title="4: 하늘 (수치/법규)">4</button>
     <span class="hl-pop-divider hidden" id="hlPopDivider"></span>
-    <button class="hl-pop-erase hidden" id="hlPopEraseBtn" title="형광펜 지우기">지우기</button>
+    <button class="hl-pop-erase hidden" id="hlPopEraseBtn" title="형광펜 지우기 (0 / Delete)">지우기</button>
   </div>
 
   <!-- Image Lightbox Modal -->

@@ -481,7 +481,7 @@
     const bookTitle = BOOKS[activeBookKey] ? BOOKS[activeBookKey].title : '전과목 개념서';
     $('currentSubjectTitle').textContent = activeSubject === 'ALL' ? bookTitle : `${activeSubject} (${activeBookKey === 'lastround' ? '라스트한바꾸' : '오답'})`;
     $('currentFilterSummary').textContent =
-      `표시 중: 개념 카드 ${filtered.length}개 · 연결 오답 ${totalQ}문항 (카드 클릭 후 키보드 1·2·3으로 중요도 체크, 글자 드래그로 4색 형광펜)`;
+      `표시 중: 개념 카드 ${filtered.length}개 · 연결 문항 ${totalQ}개 (글자 드래그 후 1·2·3·4: 4색 형광펜 / 일반 상태에서 1·2·3: 카드 중요도)`;
 
     cardsContainer.innerHTML = '';
     if (filtered.length === 0) {
@@ -648,7 +648,7 @@
         if (lockedHlColor === col) {
           lockedHlColor = null;
           btn.classList.remove('active');
-          hlModeHint.textContent = '드래그 선택';
+          hlModeHint.textContent = '드래그+1~4';
           hlModeHint.classList.remove('locked');
           showToast('형광펜 연속 칠하기 해제 (드래그 시 팝업)');
         } else {
@@ -842,7 +842,7 @@
         if (lockedHlColor) {
           lockedHlColor = null;
           document.querySelectorAll('.hl-swatch').forEach((b) => b.classList.remove('active'));
-          hlModeHint.textContent = '드래그 선택';
+          hlModeHint.textContent = '드래그+1~4';
           hlModeHint.classList.remove('locked');
         }
         return;
@@ -852,6 +852,66 @@
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
 
+      const HL_KEY_MAP = { '1': 'yellow', '2': 'pink', '3': 'green', '4': 'blue' };
+
+      // 1) If text is currently dragged/selected or an existing highlight popover is open -> 1/2/3/4 highlights!
+      const sel = window.getSelection();
+      const hasLiveSelection = sel && !sel.isCollapsed && sel.rangeCount > 0;
+      if (pendingSelection || editingHighlight || hasLiveSelection) {
+        if (HL_KEY_MAP[e.key]) {
+          e.preventDefault();
+          const color = HL_KEY_MAP[e.key];
+          if (pendingSelection) {
+            addHighlight(
+              pendingSelection.zoneKey,
+              pendingSelection.zoneEl,
+              pendingSelection.start,
+              pendingSelection.end,
+              color
+            );
+            sel.removeAllRanges();
+            hidePopover();
+            return;
+          }
+          if (editingHighlight) {
+            updateHighlightColor(
+              editingHighlight.zoneKey,
+              editingHighlight.zoneEl,
+              editingHighlight.hlId,
+              color
+            );
+            hidePopover();
+            return;
+          }
+          if (hasLiveSelection) {
+            const range = sel.getRangeAt(0);
+            const sNode = range.startContainer.nodeType === 3 ? range.startContainer.parentElement : range.startContainer;
+            const eNode = range.endContainer.nodeType === 3 ? range.endContainer.parentElement : range.endContainer;
+            const sZone = sNode && sNode.closest('[data-hl-zone]');
+            const eZone = eNode && eNode.closest('[data-hl-zone]');
+            if (sZone && sZone === eZone) {
+              const { start, end } = getSelectionOffsetsInZone(sZone, range);
+              if (end > start) {
+                addHighlight(sZone.dataset.hlZone, sZone, start, end, color);
+                sel.removeAllRanges();
+                hidePopover();
+                return;
+              }
+            }
+          }
+          return;
+        }
+        if (editingHighlight && (e.key === '0' || e.key === 'Backspace' || e.key === 'Delete')) {
+          e.preventDefault();
+          removeHighlight(editingHighlight.zoneKey, editingHighlight.zoneEl, editingHighlight.hlId);
+          hidePopover();
+          showToast('형광펜이 지워졌습니다');
+          return;
+        }
+        return; // Don't change card importance while text is selected
+      }
+
+      // 2) No text selected -> 1/2/3 sets card importance, 0 clears
       if (['1', '2', '3', '0'].includes(e.key)) {
         // Use focused card, or fallback to first visible card near top of viewport
         let targetId = focusedConceptId;
