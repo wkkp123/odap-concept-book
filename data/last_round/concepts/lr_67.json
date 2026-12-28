@@ -1,0 +1,252 @@
+{
+  "batchId": "lr_67",
+  "subject": "생약학",
+  "part": 2,
+  "totalParts": 3,
+  "concepts": [
+    {
+      "category": "생약학 - 사포닌 및 트리테르페노이드 생약",
+      "keyPoints": [
+        "**사포닌(Saponin) 총론**: 비당체(aglycone)로 **스테로이드(steroid)** 또는 **트리테르펜(triterpene)** 골격을 가지며, 물과 흔들면 지속적인 거품이 난다. 적혈구를 파괴하는 **용혈성(hemolysis)**과 **어독성**을 나타내며, 적혈구막 등의 **sterol(콜레스테롤 등)과 난용성 복합체**를 형성한다.",
+        "**대추(大棗, Zizyphi Fructus)**: **갈매나무과(Rhamnaceae)** *Ziziphus jujuba*의 열매. **dammarane계 triterpenoid 사포닌**인 **zizyphus saponin**, **jujuboside B** 등을 함유하며 **강장·보혈** 작용이 있다. 박층크로마토그래프법(TLC) 확인시험 시 **올레아놀산(oleanolic acid) 표준품**을 사용한다.",
+        "**길경(桔梗, Platycodi Radix)**: 초롱꽃과 **Platycodon grandiflorum**(도라지)의 뿌리. 꺾기 쉽고 **횡단면은 섬유성이 아니다**(가루성/치밀). **inulin(이눌린)**과 triterpenoid 사포닌인 **platycodin**을 함유한다.",
+        "**우슬(牛膝, Achyranthis Radix)**: 비름과 **Achyranthes japonica**(쇠무릎)의 뿌리. 다육질이고 **가늘고 긴 측근이 많이 붙으며**, **씹으면 점성**이 있다. oleanolic acid계 사포닌과 **ecdysterone**을 함유한다.",
+        "**원지(遠志, Polygalae Radix)**: 원지과 *Polygala tenuifolia*의 뿌리. 보통 중심부의 딱딱한 **목심(목부)을 제거(거심, 去心)**하여 사용하며, 사포닌 성분으로 **tenuifolin**(및 onjisaponin)을 함유한다. (세네가는 원지과 동속 식물이나 보통 거심 규정은 **원지**가 대표적이다.)"
+      ],
+      "mnemonics": "사포닌은 '스·트 용혈 어독, 스테롤 복합'! 대추는 '갈매기 대추 다마(dammarane) 먹고 올레(oleanolic acid)!' 길경은 '플라티(Platycodon) 길경 비섬유질+이눌린', 원지는 '원지 목심 빼고 테누이(tenuifolin)'!",
+      "questionIds": [
+        968,
+        730,
+        1220,
+        1429,
+        1430,
+        1432
+      ],
+      "summary": "사포닌의 물리화학적 특성(스테로이드/트리테르펜 비당체, 용혈성, 어독성, 스테롤 복합체)과 대표 사포닌 함유 생약인 대추·길경·우슬·원지의 기원·성상·지표성분 및 확인시험을 정리한 개념 카드입니다.",
+      "title": "사포닌 총론 및 대표 사포닌 생약 (대추·길경·우슬·원지)"
+    },
+    {
+      "category": "생약학 - 알칼로이드 생약 I",
+      "keyPoints": [
+        "**낭탕근(莨菪根, Scopoliae Rhizoma)**: 가지과 미치광이풀 뿌리줄기. **tropane alkaloid**(hyoscyamine, scopolamine, atropine) 함유. 확인시험법은 **Vitali 반응**(발연질산으로 증발건고 후 알코올성 KOH 가하면 적자색)이다.",
+        "**칼라바르두(Calabar bean, Physostigmatis Semen)**: **콩과(Leguminosae)** *Physostigma venenosum*의 성숙종자. **플라보노이드가 아닌 indole alkaloid**인 **physostigmine(eserine)**을 함유하는 **맹독성** 약물이다. 콜린에스터라제 억제를 통한 **부교감신경 흥분작용(동공수축, 축동)**을 나타낸다.",
+        "**오수유(吳茱萸, Evodiae Fructus)**: 운향과 *Evodia rutaecarpa*의 열매. **indole alkaloid**(evodiamine, rutaecarpine)를 주성분으로, 고미성분으로 **limonin**을 함유한다. **건위·이뇨·진토·진통약**으로 사용한다.",
+        "**빈랑자(檳榔子, Arecae Semen)**: **야자과(Palmae)** 빈랑나무의 잘 익은 열매의 씨를 **삶아 열매껍질을 벗긴 것**. 잘린 면은 질이 치밀하고 **대리석과 같은 꽃무늬**(외배유의 착입에 의한 무늬)를 이룬다. **pyridine alkaloid**(arecoline 등)를 함유하며 **건위·소화 및 조충구제약(구충)**으로 사용한다."
+      ],
+      "mnemonics": "낭탕근은 '비탈리(Vitali) 트로판'! 칼라바르두는 '콩과 인돌 피소(physostigmine)→부교감 축동(플라보노이드 X)'! 오수유는 '인돌+리모닌(limonin) 건이토통'! 빈랑자는 '야자과 대리석 꽃무늬 피리딘 아레콜린→조충구제'!",
+      "questionIds": [
+        727,
+        974,
+        975,
+        1221,
+        1224,
+        1225
+      ],
+      "summary": "주요 알칼로이드 골격별 생약(트로판계 낭탕근, 인돌계 칼라바르두·오수유, 피리딘계 빈랑자)의 확인반응, 기원 과명, 성상(대리석 무늬) 및 약리작용을 묶어 정리한 개념 카드입니다.",
+      "title": "알칼로이드계 생약 I: 트로판·인돌·피리딘 알칼로이드 (낭탕근·칼라바르두·오수유·빈랑자)"
+    },
+    {
+      "category": "생약학 - 알칼로이드 생약 II",
+      "keyPoints": [
+        "**황련(黃連, Coptidis Rhizoma)**: **미나리아재비과(Ranunculaceae)** 황련의 뿌리줄기. 잎자루 잔기나 수염뿌리가 붙어 있던 자국이 **그을려 있고**, 씹으면 **침을 노랗게 물들인다**(isoquinoline계 알칼로이드 **berberine** 함유). (참고: 황백도 침을 노랗게 물들이나 운향과 수피임.)",
+        "**황련 확인시험법(베르베린 정색반응)**: 생약 가루의 물 추출여액 2~3방울에 **염산 1 mL**을 넣고 **과산화수소시액 1~2방울**을 넣어 흔들어 섞을 때 액이 **적자색**을 나타낸다.",
+        "**부자(附子, Aconiti Lateralis Radix Preparata)**: 미나리아재비과 *Aconitum carmichaeli*의 자근을 가공(포제)한 것. **정단에 싹이 있었던 오목한 흔적**이 있고 **횡단면에 형성층의 환문**이 뚜렷하다. **TLC 확인시험 시 aconitine 표준액**을 사용한다.",
+        "**부자 알칼로이드의 독성·성분 함정 정리**: ① **aconitine**이 물에 의해 가수분해되면 독성이 적은 **benzoylaconine**을 거쳐 **aconine**으로 변환된다(aconine→aconitine 역방향 아님). ② 강심성분 **higenamine**은 스테로이드 계열이 아니라 **isoquinoline계 알칼로이드**이다. ③ aconitine 등 알칼로이드는 일반 알칼로이드 침전시약인 **Mayer 시약으로 확인 가능**하다."
+      ],
+      "mnemonics": "황련은 '미나리 잎자루 그을림 + 노란 침(베르베린) + 염산·과산화수소=적자색'! 부자는 '정단 오목 싹흔적 + 형성층 환문 + TLC 아코니틴'! '아코니틴→벤조일아코닌→아코닌' 순으로 감독, 히게나민은 이소퀴놀린!",
+      "questionIds": [
+        972,
+        977,
+        1219,
+        1222
+      ],
+      "summary": "미나리아재비과 대표 알칼로이드 생약인 황련(베르베린 정색반응 및 성상)과 부자(성상, TLC 표준액, 가수분해 감독 기전, 히게나민 계열 및 마이어 시약 반응)의 출제 포인트를 정리했습니다.",
+      "title": "알칼로이드계 생약 II: 베르베린(황련)과 아코니틴(부자)"
+    },
+    {
+      "category": "생약학 - 정유·신미·이눌린 생약",
+      "keyPoints": [
+        "**향부자(香附子, Cyperi Rhizoma)**: **사초과(Cyperaceae)** *Cyperus rotundus*의 덩이줄기. **sesquiterpene 정유 성분**(cyperone, cyperene 등)을 함유하며 **통경·정혈·진통약**으로 사용한다.",
+        "**백출(白朮, Atractylodis Rhizoma Alba)**: **국화과(Compositae)** 삽주의 주피를 벗긴 뿌리줄기. **유조직 중에 inulin(이눌린) 결정**을 함유하며, sesquiterpene 정유(atractylon 등)를 함유해 **방향성 건위제**로 사용한다.",
+        "**건강(乾薑, Zingiberis Rhizoma)**: 생강과 *Zingiber officinale*의 뿌리줄기(찐 후 건조 등). 잘린 면은 **약간 섬유성이며 가루성**이고 황백색 또는 회백색이며, 횡단면을 확대경으로 볼 때 **내피층 고리 무늬가 뚜렷하고 유관속 및 노란색 유점**이 흩어져 있다. 정량 기준은 **6-gingerol 0.4% 이상**이다.",
+        "**건강의 신미성분 vs 방향성분 구분**: 건강의 대표적 **신미성분(매운맛)**은 **6-shogaol** (가열·건조 시 gingerol의 탈수로 생성), gingerol, zingerone 등이다. 반면 zingiberol, camphene, borneol 등은 정유(방향성) 성분이다."
+      ],
+      "mnemonics": "향부자는 '사초과 세스퀴테르펜 통경·정혈·진통'! 백출은 '국화과 유조직 이눌린 + 방향성 건위'! 건강은 '내피층 고리+노란 유점, 정량 6-진저롤 0.4% 이상, 신미(매운맛)는 6-쇼가올'!",
+      "questionIds": [
+        729,
+        1223,
+        1226,
+        1433
+      ],
+      "summary": "정유(sesquiterpene) 및 신미성분·이눌린을 함유하는 대표 건위·통경 생약인 향부자, 백출, 건강의 기원, 현미경적/육안 성상, 정량 기준 및 신미성분을 정리한 개념 카드입니다.",
+      "title": "정유·이눌린·신미성분 함유 생약 (향부자·백출·건강)"
+    },
+    {
+      "category": "생약학 - 페놀·플라보노이드·이리도이드 배당체 생약",
+      "keyPoints": [
+        "**갈근(葛根, Puerariae Radix)**: 콩과 칡 뿌리. isoflavone 배당체인 **puerarin**, **daidzin** 등을 지표성분으로 함유한다.",
+        "**단삼(丹蔘, Salviae Miltiorrhizae Radix)**: 꿀풀과 *Salvia miltiorrhiza* 뿌리. 수용성 페놀산인 **salvianolic acid**(단삼산 B 등)가 지표성분이다(지용성 성분으로 tanshinone류). [오답 감별] **oxymatrine·matrine**=고삼, **nodakenin·decursin**=당귀/전호류(decursin은 참당귀), **kaurenoic acid·continentalic acid**=독활, **oxypeucedanin·imperatorin**=백지.",
+        "**황금(黃芩, Scutellariae Radix)**: **꿀풀과(Labiatae)** *Scutellaria baicalensis*의 주피를 벗긴 뿌리. **햇수가 오래된 것은 뿌리 가운데가 썩어 있거나 비어 있으며**(속칭 고금, 枯芩), **어두운 갈색 또는 적갈색**을 띤다. 주요 성분은 flavonoid인 baicalin, baicalein, wogonin 등이다.",
+        "**용담·진교·겐티아나 공통 성분**: 용담과(Gentianaceae) 생약인 용담(*Gentiana scabra*), 진교, 겐티아나에 공통으로 함유된 **secoiridoid** 배당체 고미성분은 **gentiopicroside**이다. (참고: linderane=오약, higenamine=부자)",
+        "**기타 한약재-성분 짝짓기 정리**: **산사**-ursolic acid, **오매**-amygdalin(종인), **지골피**-betaine, **우방자**-arctigenin. 반면 **연교(Forsythiae Fructus)**의 주성분은 phillyrin, forsythiaside 등이며 **ergotamine**은 맥각(Ergota)의 알칼로이드이므로 오답 함정이다."
+      ],
+      "mnemonics": "갈근은 푸에라린·다이드진! 단삼은 살비아놀릭산! 황금은 꿀풀과 묵으면 속 빈(어두운 갈색) 고금! 용·진·겐 공통 세코이리도이드는 겐티오피크로사이드! 연교에 에르고타민(맥각)은 땡!",
+      "questionIds": [
+        969,
+        970,
+        973,
+        1218,
+        1431,
+        1434
+      ],
+      "summary": "플라보노이드·페놀산·이리도이드·리그난 계열 지표성분(갈근, 단삼, 황금, 용담류, 산사/오매/지골피/우방자/연교)의 정확한 생약-성분 연결과 단골 오답 함정을 정리했습니다.",
+      "title": "페놀·플라보노이드·이리도이드계 생약 및 지표성분 총정리"
+    },
+    {
+      "category": "생약학 - 특수기원·성상 및 동물성 생약",
+      "keyPoints": [
+        "**구기자(枸杞子, Lycii Fructus)**: **가지과(Solanaceae)** 구기나무 열매. **carotenoid** 색소 성분으로 **zeaxanthin**(physalien = zeaxanthin dipalmitate 형태)을 약용(시력보호 등)으로 사용한다. (오미자=오미자과, 지실·산초=운향과, 치자=꼭두서니과).",
+        "**당귀(當歸, Angelicae Gigantis Radix)**: 산형과 **Angelica gigas Nakai**의 뿌리(참당귀). 꺾인 면은 **피부가 황갈색이고 비교적 성글며 벌어진 틈이 많고**, **횡단면에서 유세포가 사각의 벽돌 모양으로 규칙적인 배열**을 하는 것이 특징이다. 지표성분은 decursin, decursinol angelate, nodakenin.",
+        "**천마(天麻, Gastrodiae Rhizoma)**: 난초과 **다년생 기생초본**(엽록소가 없어 균류와 공생)의 **덩이줄기(괴경)**. 약간 구부러지고 편압된 원주형~방추형 모양이며, 주성분으로 **gastrodin**을 함유한다.",
+        "**섬수(蟾酥, Bufonis Venenum)**: 두꺼비(*Bufo bufo gargarizans* 등)의 독선(이하선·피부선) 분비물 건조품. **납작한 원형 덩어리 또는 조각**으로 길이·너비 일정치 않고, **비린내**가 나며 맛은 처음 달콤하나 나중에는 **톡톡 쏘는 듯하며 지속적 마비감**이 있다. 잘린 면은 **적갈색·반투명**이며, **가루는 후각을 자극해 재채기**를 일으킨다(bufadienolide계 강심스테로이드 함유).",
+        "**주요 한약재 화학구조 키워드 감별(Q1428 관련)**: 문제지에 화학구조 도판이 누락될 수 있으므로 대표 생약의 구조 골격을 함께 암기한다. **백출**-atractylon(furanosesquiterpene), **반하**-homogentisic acid(페놀산), **홍삼**-ginsenoside Rb1/Rg1(dammarane triterpene 사포닌), **자근**-shikonin(naphthoquinone계 자색 색소), **맥문동**-ophiopogonin(steroidal saponin)."
+      ],
+      "mnemonics": "구기자는 '가지과 카로티노이드 제아잔틴'! 당귀는 '안젤리카 기가스 벽돌모양 유세포'! 천마는 '기생초본 방추형 괴경 가스트로딘'! 섬수는 '두꺼비 원형 적갈색 반투명 마비·재채기'!",
+      "questionIds": [
+        728,
+        971,
+        976,
+        1227,
+        1428
+      ],
+      "summary": "가지과 카로티노이드 생약(구기자), 산형과 참당귀의 현미경적 벽돌모양 유세포, 기생초본 천마, 동물성 생약 섬수의 특수 성상 및 주요 생약의 대표 화학구조 골격을 정리했습니다.",
+      "title": "특수 성상·기원 생약 및 동물성 생약 (구기자·당귀·천마·섬수)"
+    }
+  ],
+  "explanations": {
+    "727": {
+      "answer": "1",
+      "explanation": "Vitali 반응(발연질산 처리 후 알코올성 KOH 가해 적자색 발색)은 atropine, hyoscyamine, scopolamine 등 tropane alkaloid를 확인하는 시험으로, 이를 함유하는 ① Scopoliae Rhizoma(낭탕근)의 확인시험법입니다. ③ Physostigmatis Semen(칼라바르두)은 indole alkaloid(physostigmine) 함유 생약입니다."
+    },
+    "728": {
+      "answer": "3",
+      "explanation": "Solanaceae(가지과)에 속하며 carotenoid 성분인 zeaxanthin(physalien = zeaxanthin dipalmitate)을 함유하는 생약은 ③ Lycii Fructus(구기자)입니다. 치자(Gardeniae Fructus)는 꼭두서니과이며 carotenoid계 수용성 색소인 crocin을 함유합니다."
+    },
+    "729": {
+      "answer": "1",
+      "explanation": "사초과(Cyperaceae) 식물로서 sesquiterpene 정유 성분(cyperone 등)을 함유하며 통경·정혈·진통약으로 사용되는 생약은 ① Cyperi Rhizoma(향부자)입니다. ⑤ 백출은 국화과 식물입니다."
+    },
+    "730": {
+      "answer": "2",
+      "explanation": "갈매나무과(Rhamnaceae)에 속하며 dammarane계 triterpene 사포닌(zizyphus saponin, jujuboside 등)을 함유하고 강장·보혈 작용을 갖는 생약은 ② Zizyphi Fructus(대추)입니다. ③ 인삼도 dammarane계 사포닌을 함유하나 두릅나무과(오갈피나무과)입니다."
+    },
+    "968": {
+      "answer": "2",
+      "explanation": "비당체(aglycone)로 steroid 또는 triterpene을 가지며, 용혈성과 어독성을 나타내고 sterol과 난용성 복합체를 형성하는 식물 성분은 ② 사포닌(Saponin)입니다."
+    },
+    "969": {
+      "answer": "1",
+      "explanation": "isoflavone 계열의 puerarin, daidzin 등을 지표성분으로 함유하는 생약은 ① 갈근(Puerariae Radix)입니다. 감초는 glycyrrhizin, 고삼은 matrine/oxymatrine, 길경은 platycodin, 단삼은 salvianolic acid를 지표성분으로 합니다."
+    },
+    "970": {
+      "answer": "2",
+      "explanation": "단삼(Salviae Miltiorrhizae Radix)의 지표성분은 ② salvianolic acid입니다. ① oxymatrine·matrine은 고삼, ③ nodakenin·decursin은 당귀류, ④ kaurenoic acid·continentalic acid는 독활, ⑤ oxypeucedanin·imperatorin은 백지의 성분입니다."
+    },
+    "971": {
+      "answer": "1",
+      "explanation": "Angelica gigas Nakai의 뿌리이며, 꺾인 면의 피부가 황갈색이고 성글며 벌어진 틈이 많고, 횡단면 유세포가 사각의 벽돌 모양으로 규칙적 배열을 보이는 생약은 ① 당귀(참당귀)입니다."
+    },
+    "972": {
+      "answer": "1",
+      "explanation": "부자(Aconiti Lateralis Radix Preparata)는 정단에 싹이 있었던 오목한 흔적이 있고 횡단면에 형성층의 환문이 보입니다(① 정답). ② aconitine이 가수분해되어 독성이 적은 benzoylaconine을 거쳐 aconine으로 변하므로 순서가 반대이고, ③ higenamine은 isoquinoline계 강심성분이며, ④ aconitine 등은 Mayer 시약으로 침전 확인이 가능합니다."
+    },
+    "973": {
+      "answer": "5",
+      "explanation": "산사-ursolic acid, 오매-amygdalin, 지골피-betaine, 우방자-arctigenin은 모두 옳은 연결입니다. ⑤ ergotamine은 맥각(Ergota)의 indole alkaloid이며, 연교의 주성분은 phillyrin, forsythiaside 등입니다."
+    },
+    "974": {
+      "answer": "4",
+      "explanation": "잘린 면이 치밀하고 대리석과 같은 꽃무늬(외배유 착입에 의한 대리석 모양 무늬)를 이루는 생약은 ④ 빈랑자(Arecae Semen)입니다."
+    },
+    "975": {
+      "answer": "2",
+      "explanation": "칼라바르두(Physostigmatis Semen)는 콩과 식물 *Physostigma venenosum*의 성숙종자로, 맹독성이며 부교감신경 흥분작용(축동)을 나타냅니다. 다만 주성분인 physostigmine은 플라보노이드가 아니라 indole alkaloid이므로 ②가 틀린 설명입니다."
+    },
+    "976": {
+      "answer": "2",
+      "explanation": "난초과의 다년생 기생초본으로 덩이줄기(약간 구부러지고 편압된 원주형 내지 방추형)를 약용하며 gastrodin을 주성분으로 함유하는 생약은 ② 천마(Gastrodiae Rhizoma)입니다."
+    },
+    "977": {
+      "answer": "3",
+      "explanation": "미나리아재비과 식물로 잎자루 잔기가 붙어 있던 자국이 그을려 있고 침을 노랗게 물들이는(berberine 함유) 생약은 ③ 황련(Coptidis Rhizoma)입니다. ④ 황백도 침을 노랗게 물들이나 운향과의 수피입니다."
+    },
+    "1218": {
+      "answer": "2",
+      "explanation": "단삼(Salviae Miltiorrhizae Radix)의 지표성분은 ② salvianolic acid입니다. (① 고삼, ③ 당귀류, ④ 독활, ⑤ 백지 성분)"
+    },
+    "1219": {
+      "answer": "3",
+      "explanation": "생약 가루의 물 추출여액에 염산과 과산화수소시액을 가해 흔들 때 적자색을 나타내는 시험은 berberine 확인시험으로, ③ Coptidis Rhizoma(황련)에 해당합니다."
+    },
+    "1220": {
+      "answer": "5",
+      "explanation": "TLC에서 올레아놀산(oleanolic acid) 표준품을 사용하고, dammarane triterpenoids인 zizyphus saponin과 jujuboside B를 함유하는 생약은 ⑤ 대추(Zizyphi Fructus)입니다."
+    },
+    "1221": {
+      "answer": "3",
+      "explanation": "indole alkaloid(evodiamine, rutaecarpine)를 주성분으로 하고 고미성분 limonin을 함유하며 건위·이뇨·진토·진통약으로 사용하는 생약은 ③ Evodiae Fructus(오수유)입니다."
+    },
+    "1222": {
+      "answer": "1",
+      "explanation": "TLC 확인 시 aconitine 표준액을 사용하고 정단에 싹이 있었던 오목한 흔적과 횡단면의 형성층 환문이 보이는 생약은 ① 부자(Aconiti Lateralis Radix Preparata)입니다."
+    },
+    "1223": {
+      "answer": "4",
+      "explanation": "잘린 면이 약간 섬유성·가루성(황백색/회백색)이고, 횡단면 내피층 고리무늬가 뚜렷하며 유관속 및 노란색 유점이 흩어져 있고, 정량 시 6-gingerol 0.4% 이상을 함유하는 생약은 ④ Zingiberis Rhizoma(건강)입니다."
+    },
+    "1224": {
+      "answer": "3",
+      "explanation": "Leguminosae(콩과) 식물로서 indole alkaloid(physostigmine)를 함유하며 부교감신경 흥분제로 동공수축(축동) 작용을 나타내는 생약은 ③ Physostigmatis Semen(칼라바르두)입니다."
+    },
+    "1225": {
+      "answer": "2",
+      "explanation": "야자과(Palmae) 식물의 잘 익은 열매의 씨를 삶아 열매껍질을 벗긴 것으로, pyridine alkaloid(arecoline)를 함유하고 건위·소화 및 조충구제약으로 쓰이는 생약은 ② Arecae Semen(빈랑자)입니다."
+    },
+    "1226": {
+      "answer": "5",
+      "explanation": "국화과 식물로서 유조직 중에 inulin 결정을 함유하고 방향성 건위제로 사용되는 생약은 ⑤ Atractylodis Rhizoma alba(백출)입니다."
+    },
+    "1227": {
+      "answer": "4",
+      "explanation": "납작한 원형 덩어리 또는 조각이고 비린내가 나며, 처음에는 달콤하나 나중에는 톡톡 쏘며 지속적 마비감이 있고, 잘린 면은 적갈색 반투명이며 가루가 재채기를 일으키는 동물성 생약은 ④ 섬수(두꺼비 독선 분비물)입니다."
+    },
+    "1428": {
+      "answer": "미상(구조 도판 누락)",
+      "explanation": "제시된 문항 텍스트에 문제의 핵심인 화학구조 그림(도판)이 누락되어 있어 단일 정답 번호를 확정할 수 없습니다. 선지별 대표 주요 성분 구조는 1) 백출: atractylon(furanosesquiterpene), 2) 반하: homogentisic acid(페놀산), 3) 홍삼(원문 '홍상' 오기): ginsenoside(dammarane triterpenoid saponin), 4) 자근: shikonin(naphthoquinone), 5) 맥문동: ophiopogonin(steroidal saponin)이므로 원본 도판과 대조하여 확인하시기 바랍니다."
+    },
+    "1429": {
+      "answer": "1",
+      "explanation": "Platycodon grandiflorum(초롱꽃과)의 뿌리로 꺾기 쉽고 횡단면이 섬유성이 아니며 inulin(및 platycodin)을 함유하는 생약은 1) 길경입니다."
+    },
+    "1430": {
+      "answer": "1",
+      "explanation": "Achyranthes japonica(비름과)의 뿌리로 가늘고 긴 측근이 많이 붙고 씹으면 점성이 있는 생약은 1) 우슬입니다. (지문 중간에 다른 문항의 OCR 텍스트가 일부 혼입되어 있으나 기원식물과 성상 설명으로 우슬임을 명확히 알 수 있습니다.)"
+    },
+    "1431": {
+      "answer": "2",
+      "explanation": "용담, 진교, 겐티아나 등 용담과 생약에 공통으로 함유된 대표적 secoiridoid 배당체 고미성분은 2) gentiopicroside입니다. 1) linderane은 오약, 3) higenamine은 부자의 성분입니다."
+    },
+    "1432": {
+      "answer": "1",
+      "explanation": "보통 목심을 제거(거심)하여 쓰고 saponin으로 tenuifolin을 함유하는 생약은 1) 원지(Polygalae Radix)입니다."
+    },
+    "1433": {
+      "answer": "2",
+      "explanation": "건강(Zingiberis Rhizoma)의 대표적 신미성분(매운맛 성분)은 2) 6-shogaol입니다(생강을 가열·건조하는 과정에서 gingerol이 탈수되어 전환됨). 1) zingiberol, 3) camphene, 4) borneol 등은 정유(방향) 성분입니다."
+    },
+    "1434": {
+      "answer": "2",
+      "explanation": "기원식물이 꿀풀과(*Scutellaria baicalensis*)이며, 햇수가 오래된 것은 뿌리 가운데가 썩어 있거나 비어 있고(고금) 어두운 갈색 또는 적갈색을 띠는 생약은 2) 황금입니다."
+    }
+  }
+}

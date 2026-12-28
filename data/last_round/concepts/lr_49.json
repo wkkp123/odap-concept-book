@@ -1,0 +1,284 @@
+{
+  "batchId": "lr_49",
+  "subject": "약물학",
+  "part": 3,
+  "totalParts": 4,
+  "concepts": [
+    {
+      "category": "약물학 총론 및 독성학",
+      "keyPoints": [
+        "**공유결합(covalent bond)**: **aspirin**은 **cyclooxygenase(COX)**와 비가역적 공유결합(아세틸화)을 형성하여 혈소판 응집 차단 효과를 지속시킨다(정전기적·수소·소수성·반데르발스 결합과 구별).",
+        "**약물-수용체 2상태 모델($R_i \\\\leftrightarrow R_a$)**: $R_a$(활성 상태) 친화력이 월등하면 **완전효능약**, 중간이면 **부분효능약**, $R_i$와 $R_a$ 친화력이 같으면 **길항약**, **$R_i$(비활성 상태)에 훨씬 더 큰 친화력을 가져 $R_i$-D 상태를 증가시키고 기저 활성을 낮추면 역효능약(inverse agonist)**이다.",
+        "**부분효능제 + 고용량 완전효능제 농도-결합/효과 곡선**: **부분효능제(partial agonist)** 농도를 저농도에서 고농도로 올리면 수용체에서 **고용량 완전효능제(full agonist)**를 경쟁적으로 치환하므로, **완전효능제의 수용체 결합 비율은 고농도(약 100%)에서 0%로 하강**하고, 전체 반응은 부분효능제의 최대효과 수준으로 내려가며, 부분효능제 결합 비율은 0%에서 100%로 상승한다.",
+        "**교차내성(cross-tolerance)**: 유사한 화학구조와 작용기전을 가진 한 약물에 의해 생긴 내성이 전혀 투약 경험이 없는 다른 약물에 대해서도 나타나는 현상이다(단순 내성·내약성·축적작용·습관성과 구별).",
+        "**Acetaminophen 중독 해독제**: 독성 대사체(NAPQI)에 의한 간손상과 사망을 방지하기 위해 글루타치온(GSH) 전구체인 **N-acetylcysteine(NAC)**을 투여한다.",
+        "**Methanol·Ethylene glycol 중독 해독제**: **alcohol dehydrogenase(ADH)**를 직접 억제하여 포름산·옥살산 등 독성 대사물로의 전환을 막는 특이 약물은 **fomepizole**이다(ethanol도 경쟁 기질로 사용되나 특이 억제제는 fomepizole; disulfiram은 ALDH 억제제, acamprosate·naltrexone은 알코올 의존 치료제)."
+      ],
+      "mnemonics": "아스피린=공유결합 / Ri 친화력↑=역효능약 / 부분효능제↑ → 완전효능제 결합률 100→0% 하강 / 아세트아미노펜=NAC / 메탄올·EG ADH 억제=포메피졸",
+      "questionIds": [
+        1629,
+        1630,
+        1631,
+        1878,
+        1632,
+        1642
+      ],
+      "summary": "약물-수용체 화학결합, 수용체 상태별 효능약·역효능약·부분효능제 결합 곡선, 교차내성 및 주요 약물 중독 해독제를 정리한 핵심 개념입니다.",
+      "title": "약물-수용체 상호작용·내성 및 중독 해독제"
+    },
+    {
+      "category": "자율신경계 약물학",
+      "keyPoints": [
+        "**Sarin(사린)**: 비가역적 **cholinesterase 억제제**(유기인산염 신경독)로 아세틸콜린(ACh) 축적을 일으켜 **동공축소(miosis)**, 기관지수축, 분비물 증가 등 콜린성 과다 증상을 유발한다(뇨저류·심박촉진·동공산대·구강건조는 항콜린 증상).",
+        "**Edrophonium**: **cholinesterase를 상경적으로(가역적) 억제하는 4급 아민**으로 작용시간이 매우 짧아 **중증근무력증(myasthenia gravis) 진단**에 사용한다(parathion은 비가역적 유기인산염, vesamicol은 ACh 소포 수송 억제, donepezil은 중추 알츠하이머병 치료제, ipratropium은 무스카린 길항제).",
+        "**Brimonidine**: 선택적 **$\\\\alpha_2$ 수용체 효능약**으로 Gi 단백질을 통해 **cAMP 생성을 억제**하고 **안방수 배출 촉진 및 생성 억제** 작용을 나타내며, 점안약으로 **녹내장(glaucoma)** 치료에 응용된다(phenylephrine $\\\\alpha_1$ 효능약, tizanidine 중추 $\\\\alpha_2$ 근이완제, albuterol $\\\\beta_2$ 효능약, methyldopa 중추 $\\\\alpha_2$ 혈압강하제)."
+      ],
+      "mnemonics": "사린(AChE 억제)=동공축소 / 4급 아민 중증근무력증 진단=에드로포니움 / α2 녹내장 점안약=브리모니딘",
+      "questionIds": [
+        1633,
+        1888,
+        1636
+      ],
+      "summary": "콜린에스테라제 억제제의 독성·진단 활용과 α₂ 수용체 효능 녹내장 치료제의 기전을 비교 정리합니다.",
+      "title": "자율신경계 약물(ChE 억제제 및 α₂ 효능제)"
+    },
+    {
+      "category": "중추신경계 약물학",
+      "keyPoints": [
+        "**정맥마취제 진통효과**: **Ketamine**은 NMDA 수용체 길항제로 해리성 마취와 함께 **진통효과(analgesia)**를 가진다. 반면 **Etomidate, Midazolam, Thiopental, Propofol**은 진통효과가 없다.",
+        "**항경련제 기전**: **Tiagabine**은 **GABA transporter(GAT-1)를 억제**하여 시냅스 내 GABA 재흡수를 막아 경련을 완화한다(topiramate 다중기전, lamotrigine·lacosamide Na⁺ 통로 억제, gabapentin Ca²⁺ 통로 $\\\\alpha_2\\\\delta$ 결합).",
+        "**전형적 항정신병약**: **Haloperidol**은 고역가 전형적(1세대) 항정신병약(D₂ 길항)으로 **정신분열증(조현병)뿐 아니라 조울증(양극성장애)의 조증 치료**에도 이용된다(chlorpromazine은 저역가 전형적 약물, clozapine·olanzapine은 비전형적 항정신병약, amitriptyline은 삼환계 항우울제)."
+      ],
+      "mnemonics": "정맥마취 진통=케타민 / GAT-1 억제=티아가빈 / 전형적·조증=할로페리돌",
+      "questionIds": [
+        1396,
+        1399,
+        1879
+      ],
+      "summary": "진통작용이 있는 정맥마취제, GABA 수송체 억제 항경련제, 조증에도 쓰이는 전형적 항정신병약을 정리합니다.",
+      "title": "중추신경계 약물(마취제·항경련제·항정신병약)"
+    },
+    {
+      "category": "심혈관계 약물학",
+      "keyPoints": [
+        "**Minoxidil**: **칼륨(K⁺) 통로 개방**으로 혈관을 확장하는 고혈압 치료제로, **반사성 교감신경 흥분**과 **나트륨 및 체액저류**를 유발하며 두통·발한·**다모증** 등의 부작용이 있어 **국소 적용 모발 성장 자극약**으로도 사용된다.",
+        "**혈압강하제 작용기전**: **Diazoxide**(평활근 K⁺ 통로 개방), **Nitroprusside**(NO 유리로 cGMP 증가), **Diltiazem**(Ca²⁺ 통로 차단), **Aliskiren**(선택적 **renin** 차단). 반면 **Captopril**은 ACE 억제로 **bradykinin 분해를 막아 활성을 증가**시킨다(활성 억제가 아님).",
+        "**$\\\\beta$ 차단제와 지질대사(HDL/LDL 비율)**: 일반 $\\\\beta$ 차단제는 HDL/LDL 비율을 감소시켜 관상동맥질환 위험을 높일 수 있으나, **내인성 교감신경활성(ISA)**이 있는 **Pindolol, Acebutolol, Carteolol, Penbutolol**은 비율 감소 가능성이 적다. **Labetalol**($\\\\alpha_1/\\\\beta$ 차단제)은 해당 ISA 보유 $\\\\beta$ 차단제에 속하지 않는다.",
+        "**심부전 예방 및 복합 항부정맥·PDE 억제제**: 심근병증 가족력이 있는 만성고혈압 환자의 심부전 발병 지연·예방에는 **ACE 억제제(lisinopril)**가 가장 적절하다. **Sotalol**은 **$\\\\beta$ 수용체 차단(II군)과 활동전위 기간 연장(III군) 작용을 모두** 가진다. **Amrinone**은 **phosphodiesterase(PDE) 억제제**로 강심 작용을 나타내나 위장장애·간독성 등 심한 부작용이 있다.",
+        "**고지혈증 약물**: **Atorvastatin**은 **HMG-CoA reductase를 억제**해 콜레스테롤 합성을 저해한다(ezetimibe 소장 흡수 억제, niacin 지방분해·VLDL 억제, gemfibrozil PPAR-$\\\\alpha$ 효능약, cholestyramine 담즙산 결합수지)."
+      ],
+      "mnemonics": "다모증·K+개방=미녹시딜 / 캡토프릴=브래디키닌 증가 / ISA(HDL보호)=Pindolol·Acebutolol·Carteolol·Penbutolol / β+APD연장=소탈롤 / PDE억제·간독성=암리논",
+      "questionIds": [
+        1397,
+        1637,
+        1638,
+        1639,
+        1640,
+        1884,
+        1880
+      ],
+      "summary": "혈압강하제·β차단제·항부정맥제·심부전 치료제·고지혈증 약물의 작용기전과 핵심 부작용을 정리합니다.",
+      "title": "심혈관계 및 이상지질혈증 약물"
+    },
+    {
+      "category": "신장계 및 대사 약물학",
+      "keyPoints": [
+        "**칼륨보존이뇨제 구별**: **Spironolactone**은 **알도스테론 수용체 길항제**로 **간경화로 인한 부종(복수)** 치료에 사용된다. 반면 **Triamterene**은 **비스테로이드성** 약물로 알도스테론 수용체가 아니라 원위세뇨관·집합관의 **Na⁺ 채널(ENaC)에 직접 작용하여 차단**한다.",
+        "**이뇨제·신장 약물 표적분자**: **Dapagliflozin**(**Na⁺/glucose cotransporter 2, SGLT2**), **Ethacrynic acid·Furosemide**(**Na⁺/K⁺/2Cl⁻ cotransporter**), **Hydrochlorothiazide**(**Na⁺/Cl⁻ cotransporter**), **Acetazolamide**(**carbonic anhydrase**), **Mannitol**(삼투성 이뇨제).",
+        "**통풍 치료제**: **Allopurinol**은 **xanthine oxidase를 억제**하여 요산 생성을 억제한다(probenecid는 요산 배설 촉진제, colchicine은 급성 통풍 염증 억제제)."
+      ],
+      "mnemonics": "간경화 알도스테론 길항=스피로놀락톤 / 비스테로이드 직접 Na채널=트리암테렌 / 요산생성억제=알로퓨리놀",
+      "questionIds": [
+        1398,
+        1635,
+        1882,
+        1881
+      ],
+      "summary": "이뇨제의 정확한 신장 내 표적분자, 칼륨보존이뇨제의 기전 차이, 요산 생성 억제 통풍약을 정리합니다.",
+      "title": "이뇨제 표적분자 및 통풍 치료제"
+    },
+    {
+      "category": "내분비계 약물학",
+      "keyPoints": [
+        "**경구·주사 혈당강하제 기전**: **Liraglutide**(GLP-1 수용체 활성화), **Sitagliptin·Saxagliptin**(DPP-4 활성 억제로 **당화혈색소 HbA1c 감소**; 탄수화물 분해 저해는 acarbose), **Repaglinide·Glimepiride**(인슐린 **분비** 촉진; 감수성 증가 아님), **Rosiglitazone·Pioglitazone**(PPAR-$\\\\gamma$ 수용체 **활성화**로 인슐린 감수성 증가).",
+        "**인슐린 제제 작용 속도**: 혈당을 가장 빠르게 낮추는 제제는 초속효성인 **Insulin aspart**(발현 5~15분)이며, 이어 속효성 Regular insulin, 중간형 NPH insulin, 지속형 Insulin glargine·Insulin detemir 순이다.",
+        "**그레이브스병(Graves' disease)**: **TSH 수용체 자극항체** 출현으로 갑상선기능항진증이 발생하여 **혈중 TSH 농도 감소**, 장운동 항진, 피부온도 상승·발한, 심박동수 증가, **안구돌출**, 기초대사율 증가가 나타나며 **methimazole, propylthiouracil(PTU)**로 치료한다(크론병·애디슨병·하시모토병·쿠싱증후군과 구별).",
+        "**골대사 약물**: **Calcitonin**은 **갑상선(방여포세포)**에서 생성·분비되며 **파골세포에 의한 뼈 흡수를 억제**한다(raloxifene은 SERM, metformin·glipizide는 당뇨약, methimazole은 항갑상선제)."
+      ],
+      "mnemonics": "리라글루타이드=GLP-1 / 시타글립틴=DPP-4 / 아스파트=초속효성 최고속 / 안구돌출·TSH감소·PTU=그레이브스병 / 파골세포억제=칼시토닌",
+      "questionIds": [
+        1634,
+        1887,
+        1643,
+        1402,
+        1885
+      ],
+      "summary": "당뇨병 치료제 기전과 인슐린 작용속도, 그레이브스병의 병태생리 및 칼시토닌의 골흡수 억제 작용을 정리합니다.",
+      "title": "내분비 약물(당뇨·인슐린·갑상선·골대사)"
+    },
+    {
+      "category": "소화기계 및 오타코이드 약물학",
+      "keyPoints": [
+        "**위궤양 및 소화기 약물**: **Omeprazole**은 **비가역적 H⁺/K⁺-ATPase 억제제(PPI)**이다. **Aluminum hydroxide**는 위산 중화 제산제, **Cimetidine**은 H₂ 수용체 길항제, **Domperidone**은 D₂ 길항 위장관운동촉진제이다(2020 원광 1차 #109 정답표는 ② aluminum hydroxide로 제시됨에 유의).",
+        "**지사제**: **Loperamide**는 **opioid 수용체 효능약**이나 **중추신경 작용이 없고 말초에만 작용하는 지사제**이다(bisacodyl·lactulose는 하제, scopolia는 진경제, pectin은 흡착 지사제).",
+        "**에이코사노이드(Prostanoids) 작용**: **PGF₂$\\\\alpha$**는 **호흡기 평활근 수축(기관지 수축)** 및 자궁 수축을 유발한다. 반면 **PGE₂**는 혈관확장, **PGI₂**는 혈액응고(혈소판 응집) 억제, **TXA₂**는 혈관수축·혈소판 응집 촉진, **PGD₂**는 비만세포 매개 혈관확장·기관지 수축에 관여한다."
+      ],
+      "mnemonics": "PPI=오메프라졸(정답표2 주의) / 말초오피오이드 지사제=로페라미드 / PGF2α=호흡기·자궁 평활근 수축",
+      "questionIds": [
+        1401,
+        1883,
+        1641
+      ],
+      "summary": "위산 억제제와 말초 지사제, 그리고 프로스타글란딘 계열(PGF₂α 등)의 생리작용을 정리합니다.",
+      "title": "소화기계 약물 및 에이코사노이드"
+    },
+    {
+      "category": "화학요법제(항바이러스제·항생제)",
+      "keyPoints": [
+        "**항바이러스제**: **Acyclovir**는 **Herpes simplex virus(HSV) 및 대상포진(VZV)** 치료에 사용되는 항바이러스제이다(amantadine은 인플루엔자 A, rifampin은 항결핵제, piperazine은 구충제, ketoconazole은 항진균제).",
+        "**내성균 항생제**: **Linezolid**는 oxazolidinone계 항생제로 **vancomycin 내성균(VRE, VRSA 등)** 치료에 사용된다(azithromycin 마크로라이드, imipenem 카바페넴, gentamicin 아미노글리코시드, doxycycline 테트라사이클린)."
+      ],
+      "mnemonics": "HSV·대상포진=아시클로버 / 반코마이신 내성균=리네졸리드",
+      "questionIds": [
+        1400,
+        1886
+      ],
+      "summary": "단순포진·대상포진 치료제 acyclovir와 반코마이신 내성균 치료제 linezolid를 정리합니다.",
+      "title": "항바이러스제 및 내성균 항생제"
+    }
+  ],
+  "explanations": {
+    "1396": {
+      "answer": "2",
+      "explanation": "정맥마취제 중 ketamine(②)은 NMDA 수용체 길항제로 해리성 마취와 함께 진통효과를 나타낸다. Etomidate, midazolam, thiopental, propofol은 진통효과가 없다."
+    },
+    "1397": {
+      "answer": "2",
+      "explanation": "minoxidil(②)은 칼륨 통로 개방에 의한 세동맥 확장제로 반사성 교감신경 흥분과 체액저류를 일으키며, 다모증 부작용을 이용해 국소 발모제로도 쓰인다."
+    },
+    "1398": {
+      "answer": "4",
+      "explanation": "spironolactone(④)은 알도스테론 수용체 길항제로 간경화에 동반된 부종 및 복수 치료에 쓰이는 칼륨보존이뇨제이다."
+    },
+    "1399": {
+      "answer": "2",
+      "explanation": "tiagabine(②)은 시냅스 내 GABA 수송체(GAT-1)를 억제하여 GABA의 재흡수를 차단함으로써 항경련 효과를 나타낸다."
+    },
+    "1400": {
+      "answer": "2",
+      "explanation": "acyclovir(②)은 단순포진 바이러스(HSV)와 수두-대상포진 바이러스(VZV) 감염 치료에 일차적으로 사용되는 항바이러스제이다."
+    },
+    "1401": {
+      "answer": "2",
+      "explanation": "제시된 정답표 기준 정답은 ② aluminum hydroxide(위산 중화 제산제)로 되어 있으나, 약물학적으로 비가역적 H⁺/K⁺-ATPase 억제제(PPI)에 해당하는 약물은 ① omeprazole이다. ③ cimetidine은 H₂ 길항제, ④ domperidone은 D₂ 길항제, ⑤ loperamide는 지사제이다."
+    },
+    "1402": {
+      "answer": "5",
+      "explanation": "그레이브스병(⑤)은 TSH 수용체 자극항체에 의해 발생하며 혈중 TSH 감소, 기초대사율·심박동수·장운동 증가 및 안구돌출을 보이고 methimazole이나 propylthiouracil로 치료한다."
+    },
+    "1629": {
+      "answer": "1",
+      "explanation": "aspirin은 cyclooxygenase(COX)의 세린 잔기를 비가역적으로 아세틸화하는 공유결합(1)을 형성하여 혈소판 응집 차단 효과를 지속시킨다."
+    },
+    "1630": {
+      "answer": "3",
+      "explanation": "약물이 활성 상태($R_a$)보다 비활성 상태($R_i$)의 수용체에 더 큰 친화력을 가져 $R_i$-D 복합체를 증가시키고 기저 활성을 감소시키는 약물은 역효능약(3)이다."
+    },
+    "1631": {
+      "answer": "5",
+      "explanation": "고용량의 완전효능제 존재 하에 부분효능제 농도를 저농도에서 고농도로 올리면 부분효능제가 수용체를 치환하면서 완전효능제의 수용체 결합률은 고농도 부근에서 0%까지 급감하게 되며, 그래프 최하단 X축(Log dose) 부근으로 하강하는 curve 5(5)가 이에 해당한다."
+    },
+    "1632": {
+      "answer": "1",
+      "explanation": "acetaminophen의 독성 대사체(NAPQI)에 의한 간손상과 사망을 막기 위한 해독제는 글루타치온 전구체인 N-acetylcysteine(1)이다."
+    },
+    "1633": {
+      "answer": "3",
+      "explanation": "sarin은 비가역적 cholinesterase 억제제로 아세틸콜린이 축적되어 콜린성 흥분 증상인 동공축소(3)를 유발한다. 나머지 보기(뇨저류, 심박촉진, 동공산대, 구강건조)는 모두 항콜린성 증상이다."
+    },
+    "1634": {
+      "answer": "3",
+      "explanation": "liraglutide(3)는 GLP-1 수용체 활성화(효능제)를 통해 인슐린 분비를 촉진한다. Saxagliptin은 DPP-4 억제제, repaglinide와 glimepiride는 인슐린 분비촉진제, rosiglitazone은 PPAR-γ 수용체 활성화제이다."
+    },
+    "1635": {
+      "answer": "1",
+      "explanation": "triamterene은 알도스테론 수용체가 아니라 원위세뇨관·집합관의 상피 나트륨 채널(ENaC)을 직접 차단하므로 1)이 옳지 않다. 나머지 약물과 표적분자 조합은 모두 옳다."
+    },
+    "1636": {
+      "answer": "2",
+      "explanation": "brimonidine(2)은 선택적 $\\\\alpha_2$ 수용체 효능약으로 cAMP 생성을 억제하고 안방수 생성 억제 및 배출 촉진 작용을 나타내어 녹내장 점안약으로 사용된다."
+    },
+    "1637": {
+      "answer": "3",
+      "explanation": "pindolol, acebutolol, carteolol, penbutolol은 내인성 교감신경활성(ISA)을 가진 $\\\\beta$ 차단제로 HDL/LDL 비율 감소 위험이 적다. 반면 $\\\\alpha_1/\\\\beta$ 차단제인 labetalol(3)은 ISA 보유 $\\\\beta$ 차단제 군에 해당하지 않는다."
+    },
+    "1638": {
+      "answer": "5",
+      "explanation": "captopril 등 ACE 억제제는 bradykinin의 분해를 억제하여 오히려 bradykinin 활성을 증가시키므로 5)가 옳지 않다. 나머지 기전 조합은 모두 정확하다."
+    },
+    "1639": {
+      "answer": "1",
+      "explanation": "심근병증 가족력이 있는 만성고혈압 환자에서 심실 재형성을 억제해 심부전 발병을 지연·예방하는 데 가장 적절한 약물은 ACE 억제제인 lisinopril(1)이다."
+    },
+    "1640": {
+      "answer": "1",
+      "explanation": "sotalol(1)은 비선택적 $\\\\beta$ 수용체 차단 작용(II군)과 K⁺ 통로 차단을 통한 활동전위 기간 연장 작용(III군)을 모두 가지는 항부정맥제이다."
+    },
+    "1641": {
+      "answer": "2",
+      "explanation": "PGF₂α(2)는 호흡기 평활근(기관지) 및 자궁 평활근을 수축시킨다. PGE₂는 혈관확장, PGI₂는 혈소판 응집 억제, TXA₂는 혈소판 응집·혈관수축 촉진, PGD₂는 비만세포 매개 기관지수축·혈관확장에 관여한다."
+    },
+    "1642": {
+      "answer": "4",
+      "explanation": "fomepizole(4)은 alcohol dehydrogenase(ADH)를 특이적으로 억제하여 methanol과 ethylene glycol이 독성 대사물로 전환되는 것을 차단한다."
+    },
+    "1643": {
+      "answer": "1",
+      "explanation": "insulin aspart(1)는 초속효성 인슐린 유사체로 투여 후 5~15분 이내에 작용이 발현되어 보기 중 혈당을 가장 빠르게 낮춘다."
+    },
+    "1878": {
+      "answer": "3",
+      "explanation": "유사한 화학구조·작용을 지닌 한 약물에 생긴 내성이 투약 경험이 없는 다른 약물에 대해서도 나타나는 현상을 교차내성(③)이라 한다."
+    },
+    "1879": {
+      "answer": "2",
+      "explanation": "haloperidol(②)은 고역가 전형적 항정신병약으로 조현병(정신분열증) 치료뿐만 아니라 양극성장애의 조증 치료에도 널리 사용된다."
+    },
+    "1880": {
+      "answer": "2",
+      "explanation": "atorvastatin(②)은 HMG-CoA reductase를 경쟁적으로 억제하여 간 내 콜레스테롤 생합성을 저해하는 스타틴계 고지혈증 치료제이다."
+    },
+    "1881": {
+      "answer": "1",
+      "explanation": "allopurinol(①)은 xanthine oxidase를 억제하여 퓨린 대사 과정에서 요산 생성을 감소시키는 통풍 치료제이다."
+    },
+    "1882": {
+      "answer": "5",
+      "explanation": "triamterene(⑤)은 비스테로이드성 칼륨보존이뇨제로, 알도스테론 수용체가 아닌 원위세뇨관·집합관의 Na⁺ 채널에 직접 작용하여 Na⁺ 재흡수를 억제한다."
+    },
+    "1883": {
+      "answer": "2",
+      "explanation": "loperamide(②)는 opioid 수용체 효능약이나 혈액뇌장벽을 거의 통과하지 못해 중추신경 작용 없이 말초 장관에서만 지사 효과를 나타낸다."
+    },
+    "1884": {
+      "answer": "4",
+      "explanation": "amrinone(④)은 phosphodiesterase(PDE3) 억제제로 심부전 치료에 사용되나 위장장애, 간독성, 혈소판감소증 등 심한 부작용으로 인해 사용이 제한된다."
+    },
+    "1885": {
+      "answer": "3",
+      "explanation": "calcitonin(③)은 갑상선 방여포세포에서 분비되는 호르몬으로 파골세포에 의한 뼈 흡수를 직접 억제하여 혈중 칼슘 농도를 낮춘다."
+    },
+    "1886": {
+      "answer": "3",
+      "explanation": "linezolid(③)는 oxazolidinone계 항생제로 반코마이신 내성 장구균(VRE)이나 내성 황색포도상구균(VRSA) 등 vancomycin 내성균 치료에 사용된다."
+    },
+    "1887": {
+      "answer": "3",
+      "explanation": "sitagliptin(③)은 DPP-4 효소를 선택적으로 억제하여 인크레틴(GLP-1 등) 분해를 막아 혈당과 당화혈색소(HbA1c)를 감소시키는 당뇨병 치료제이다."
+    },
+    "1888": {
+      "answer": "1",
+      "explanation": "edrophonium(①)은 cholinesterase를 상경적·가역적으로 억제하는 4급 아민으로 작용시간이 매우 짧아 중증근무력증 진단에 사용된다."
+    }
+  }
+}

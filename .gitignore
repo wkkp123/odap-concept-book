@@ -1,3 +1,4 @@
 .DS_Store
 data/raw_notes.json
 data/batch_inputs/
+data/last_round/batch_inputs/

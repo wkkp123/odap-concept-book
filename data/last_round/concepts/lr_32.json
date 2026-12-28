@@ -1,0 +1,245 @@
+{
+  "batchId": "lr_32",
+  "subject": "천연물화학",
+  "part": 5,
+  "totalParts": 5,
+  "concepts": [
+    {
+      "category": "당류 및 다당체",
+      "keyPoints": [
+        "**α-D-glucopyranose 명명 구조**: **α/β**는 아노머(anomer) 탄소(C1)의 입체배치, **D/L**은 기준 탄소(C5)의 절대배열, **gluco**는 아노머 탄소 이외의 모든 부제탄소(**C2~C5**)의 절대배열, **pyran**은 **6원 산소고리**(환의 형태 및 크기, 5원환은 furan), **ose**는 당류 어미를 의미함",
+        "**단당류 분류(탄소수·작용기)**: **D-fructose**(과당)는 케톤기를 가진 **ketohexose**(6탄당), **D-glucose**·**D-galactose**는 aldohexose, **D-arabinose**는 aldopentose(5탄당), **rhamnose**는 6-deoxyhexose임",
+        "**항종양 다당체(Antitumor polysaccharides)**: **lentinan**(표고버섯), **schizophyllan**(치마버섯), **lichenan**(지의류), **EA3**(팽나무버섯 유래 다당)은 모두 숙주 면역 증강을 통해 항종양 활성을 나타내는 대표적 **항종양 다당**임"
+      ],
+      "mnemonics": "아노머 α, 기준 D, 부제탄소 gluco, 6원환 pyran! 항종양 4총사 렌-스키-리-E(lentinan, schizophyllan, lichenan, EA3)!",
+      "questionIds": [
+        1930,
+        1934,
+        1936,
+        2174
+      ],
+      "summary": "당류의 체계적 명명(α-D-glucopyranose) 각 요소의 의미, 단당류의 작용기·탄소수별 분류(ketohexose), 그리고 버섯·지의류 유래 항종양 다당체를 정리한다.",
+      "title": "당류 명명법과 단당류·항종양 다당체"
+    },
+    {
+      "category": "페닐프로파노이드 및 플라보노이드",
+      "keyPoints": [
+        "**리그난(Lignan)의 정의와 성분**: **C6-C3 단위 2개**가 프로판 측쇄의 **C-8과 C-8'**에서 결합한 화합물이며, 오미자의 **schizandrin**, 참깨의 **sesamin**, 포도필럼의 **podophyllotoxin** 등이 대표적임",
+        "**리그난(Lignan) vs 리그닌(Lignin) vs 네오리그난(Neolignan)**: **lignin**은 coniferyl alcohol·sinapyl alcohol·p-coumaryl alcohol 등이 공중합하여 생성되어 **목화된 세포벽**에 침착하는 고분자임. **magnolol**(후박)과 **asatone**(세신)은 C-8-C-8' 이외 부위가 결합한 **neolignan**, **sugiresinol**은 norlignan, **lithospermic acid**는 페놀산/카페산 다량체 유도체임",
+        "**플라보놀(Flavonol) 대표 성분 quercetin**: 자연계 분포가 가장 넓은 플라보노이드로 **배당체 수만 70여 종**에 달하며, **약모밀(어성초)**·**목화**·메밀(rutin) 등에서 발견됨(비교: **carthamin**은 quinochalcone C-배당체, **sulfuretin**은 aurone, **morusin**은 prenylated flavone)",
+        "**플라보노리그난(Flavonolignan) silymarin**: **1분자의 dihydroflavonol**(taxifolin)과 **1분자의 coniferyl alcohol**이 산소를 경유해 결합한 구조로, 밀크시슬(*Silybum marianum*)에 함유되어 **항간독성**, **간장질환**, **담석증** 예방·치료에 쓰임"
+      ],
+      "mnemonics": "리그난은 8-8' 스키-세-포(schizandrin, sesamin, podophyllotoxin), 목화 세포벽 공중합은 리그닌! 간보호 실리마린 = 디히드로플라보놀 + 코니페릴알코올!",
+      "questionIds": [
+        1928,
+        1933,
+        1935,
+        2175
+      ],
+      "summary": "C6-C3 단위의 C-8과 C-8' 결합으로 형성되는 리그난과 세포벽 고분자 리그닌의 구분, 최다 분포 플라보놀 quercetin 및 간보호 플라보노리그난 silymarin을 정리한다.",
+      "title": "리그난(Lignan)과 플라보노이드·플라보노리그난"
+    },
+    {
+      "category": "탄닌(Tannin)과 폴리페놀",
+      "keyPoints": [
+        "**가수분해형 탄닌(Hydrolyzable tannin)**: 산·알칼리·효소(tannase)로 가수분해되며, **gallotannin**(**오배자 tannin**, 몰식자 tannin)과 **ellagitannin**(**geraniin**[이질풀], **agrimonin**[선학초], **isoterchebin**[산수유], **chebulagic acid**[가자])으로 나뉨",
+        "**축합형 탄닌(Condensed tannin)**: **flavan-3-ol**((+)-catechin, (-)-epicatechin 등)이 C-C 결합으로 중합된 proanthocyanidin계로 산에 의해 가수분해되지 않고 phlobaphene을 생성하며, **rhatannin**(대황) 등이 속함",
+        "**녹차 및 홍차의 탄닌·색소 성분**: 녹차에 가장 함량이 높은 카테킨류 탄닌은 **(-)-epigallocatechin gallate(EGCG)**임. 홍차의 홍색소인 **theaflavin**은 발효 중 카테킨류가 산화·이량화된 benzotropolone계 색소이며(ellagitannin 아님), 사과 갈변은 폴리페놀 산화효소 작용 때문임"
+      ],
+      "mnemonics": "가수분해는 오배자(갈로) + 게-아-이-체(geraniin, agrimonin, isoterchebin, chebulagic acid)! 대황 rhatannin은 축합형, 녹차 1등은 EGCG!",
+      "questionIds": [
+        2173,
+        2177,
+        2185
+      ],
+      "summary": "가수분해형 탄닌(gallotannin·ellagitannin)과 축합형 탄닌의 분류·대표 성분을 구별하고, 녹차의 주성분 EGCG 및 홍차 색소 theaflavin의 차이를 정리한다.",
+      "title": "탄닌(Tannin)의 분류와 녹차 카테킨"
+    },
+    {
+      "category": "퀴논(Quinone) 유도체",
+      "keyPoints": [
+        "**안트라퀴논(Anthraquinone) 단량체 vs 이량체 vs 연장형**: **emodin**, **rhein**, **aloe-emodin**, **lucidin**, **morindone**은 단량체 안트라퀴논이고, **skyrin**은 emodin 2분자가 결합한 **이량체(bis) 안트라퀴논**이며, **hypericin**(물레나물과)은 축합·고리화된 나프토디안트론 골격의 **연장(extended) 안트라퀴논**임",
+        "**나프토퀴논(Naphthoquinone)과의 구별**: 자근의 **shikonin**·**alkannin** 및 **lapachol**은 안트라퀴논이 아닌 **naphthoquinone** 유도체임",
+        "**안트라퀴논성 하제(사하) 성분**: 대황·알로에·센나의 **emodine**(emodin) 및 dianthrone 배당체인 **sennosides**가 대표적 사하(하제) 성분임. 반면 **hypericin**은 연장 안트라퀴논이나 항우울·광독성 성분이고, **ricinoleic acid**(피마자유)는 사하 작용을 하지만 안트라퀴논이 아닌 **지방산**임"
+      ],
+      "mnemonics": "이량체 skyrin, 연장형 hypericin! 하제는 emodin + sennosides(ricinoleic acid는 지방산이라 제외)!",
+      "questionIds": [
+        1929,
+        1937,
+        2180
+      ],
+      "summary": "단량체·이량체(skyrin)·연장형(hypericin) 안트라퀴논과 나프토퀴논의 구조적 구분 및 안트라퀴논성 사하 성분을 정리한다.",
+      "title": "안트라퀴논 유도체(이량체·연장형·하제)"
+    },
+    {
+      "category": "테르페노이드 및 지질 유도체",
+      "keyPoints": [
+        "**이리도이드(Iridoid) 배당체**: 시클로펜타노피란 골격의 monoterpene 배당체로 **loganin**(산수유·마전), **geniposide**(치자)가 대표적임. **10-hydroxygeraniol**의 산화적 폐환으로 생합성(GPP 피로인산기 직접 폐환 아님)되며, 산에 **불안정**하여 광산 가온 시 변색·침전됨. 7,8위 사이가 개열된 **sweroside**, **swertiamarin**(용담과)은 **secoiridoid** 배당체임",
+        "**사포닌 비당부 골격 — Dammarane계 triterpenoid**: 인삼 사포닌의 비당부인 **protopanaxadiol**(PPD)과 protopanaxatriol(PPT)은 사환성 **dammarane계** triterpenoid임(비교: 감초 **glycyrrhetic acid**와 시호 **saikogenin F**는 오환성 **oleanane계**, **limonin**은 tetranortriterpenoid인 limonoid임)",
+        "**대마(Cannabis)의 환각 성분**: 대마의 cannabinoid 성분 중 가장 강한 중추 환각작용을 나타내는 물질은 **tetrahydrocannabinol(THC)**임(비교: **cannabidiol**, **cannabinol**, **cannabichromene**은 환각작용이 없거나 극히 미약하며, mecoic/meconic acid는 아편 성분임)",
+        "**혈전증 예방 오메가-3 지방산 EPA**: **eicosapentaenoic acid(EPA)**는 **5원환을 가지지 않는** 직쇄 다불포화지방산으로, **arachidonic acid(AA)가 TXA2(혈소판 응집 촉진)로 전환되는 과정을 경쟁 저해**하여 혈전증을 예방함(비교: **prostaglandin**, **thromboxane**, **prostacyclin**은 고리 구조를 가지며, **leukotriene**은 5원환은 없으나 염증 매개체임)"
+      ],
+      "mnemonics": "이리도이드 로가닌·제니포시드(7,8 개열 스웨로·스웨르티는 세코!), 다마란은 인삼 프로토파낙사디올, 대마 환각은 THC, 5원환 없는 TXA2 저해는 EPA!",
+      "questionIds": [
+        1939,
+        2178,
+        2179,
+        2186
+      ],
+      "summary": "이리도이드와 세코이리도이드의 차이, 인삼 다마란계 트리테르페노이드, 대마 환각성분 THC, 혈전 예방 지방산 EPA의 특징을 정리한다.",
+      "title": "테르페노이드(이리도이드·다마란)·대마·EPA"
+    },
+    {
+      "category": "스테로이드 배당체 및 알칼로이드",
+      "keyPoints": [
+        "**강심배당체 C23 Cardenolide vs C24 Bufadienolide**: **cardenolide**는 C-17에 5원 불포화 락톤환을 가지며 **purpurea glycoside A**, **digitoxin**, **gitoxin**, **glucogitaloxin**, **ouabain**, **cymarin** 등이 속함. **bufadienolide**는 C-17에 6원 불포화 락톤환(α-pyrone)을 가지며 해총의 **scillaren A** 및 두꺼비 독소가 속함",
+        "**두꺼비 이하선 분비 독성 스테로이드 bufotoxin**: 두꺼비(섬수)의 피부분비물 특히 **이하선**에서 분비되는 동물성 독성 스테로이드로 bufadienolide 골격(bufogenin)에 suberylarginine이 결합한 **bufotoxin**임(비교: **cantharidin**은 반묘의 monoterpene, **ecdysone**은 곤충 탈피 호르몬)",
+        "**디기탈리스 종자 스테로이드 사포닌 digitonin**: 디기탈리스 종자에서 분리되는 **steroid saponin**으로 콜레스테롤과 난용성 복합체(digitonide)를 형성해 콜레스테롤 정량에 쓰임(비교: **digitogenin**은 그 비당부, **dioscin**은 마의 spirostane계 사포닌, **diginin**·**diginigenin**은 digitanol 배당체)",
+        "**스테로이드 알칼로이드 분류**: **solasodine**(가지과)은 **spirosolane계** 알칼로이드임(비교: **solanine**은 solanidine을 비당부로 갖는 **solanidane계**, **jervine**은 C-nor-D-homo형 **jerveratrum계**, **kurchiline**·**shinonomenine**은 각각 pregnane·cevanine 계열임)"
+      ],
+      "mnemonics": "6원 부파는 해총 scillaren A·두꺼비 bufotoxin! 5원 카데놀은 디기탈리스(purpurea glycoside A)·우아바인! 종자 사포닌 digitonin, 스피로솔란 solasodine!",
+      "questionIds": [
+        1927,
+        1931,
+        1932,
+        1938,
+        2176
+      ],
+      "summary": "C23 cardenolide와 C24 bufadienolide 강심배당체의 구분, 두꺼비 독소 bufotoxin, 디기탈리스 종자 사포닌 digitonin, spirosolane계 알칼로이드 solasodine을 정리한다.",
+      "title": "스테로이드(강심배당체·사포닌·부포톡신·알칼로이드)"
+    },
+    {
+      "category": "알칼로이드 및 함질소화합물",
+      "keyPoints": [
+        "**Isoquinoline 알칼로이드의 특징**: **tyrosine**과 **DOPA**에서 생합성되며 **morphine**, **chelidonine**(백굴채), **berberin**(황련·황백) 등이 속함. 자연계에 **가장 많이 존재하는(최다)** 알칼로이드 계열임(indole 알칼로이드 다음이 아님)",
+        "**Tropane 알칼로이드 atropine**: DL-hyoscyamine의 **라세미체(racemic mixture)**로 **진경**, **산동**, **국소진통** 작용이 있으며, 발연질산 + KOH/에탄올로 정색하는 **Vitali 반응**으로 확인시험함",
+        "**Protoalkaloid — ephedrine과 capsaicin**: **ephedrine**(마황)은 페네틸아민계 알칼로이드로 **기관지천식**의 **진해·기관지확장약**으로 사용됨(비교: ergotamine은 자궁수축지혈, morphine은 진통·지사, vincristine은 항암, caffeine은 중추흥분·강심이뇨). **capsaicin**(고추)은 vanillylamine에 지방산이 **amide(아미드) 결합**한 화합물임(ester 결합 아님)",
+        "**Porphyrin 유도체와 기타 헤테로고리 함질소화합물**: **porphyrin 유도체**는 **4개의 pyrrole 환**이 폐환되어 금속이온과 착염을 형성하며 **hemoglobin**(Fe²⁺)과 **cyanocobalamine**(비타민 B12, Co 착염 유사 포르피린/코린 골격)이 해당됨(riboflavin·FAD는 isoalloxazine, folic acid는 pteridine). **pilocarpine**(야보란디, 축동)은 **imidazole**, **thiamine**은 **thiazole**, **caffeine·theobromine·theophylline**은 **purine** 유도체임"
+      ],
+      "mnemonics": "자연계 최다 알칼로이드는 Isoquinoline! 라세미+Vitali는 아트로핀! 캡사이신은 아미드 결합, 포르피린은 헤모글로빈+시아노코발라민!",
+      "questionIds": [
+        2172,
+        2181,
+        2182,
+        2183,
+        2184
+      ],
+      "summary": "자연계 최다 알칼로이드인 isoquinoline 계열, atropine과 ephedrine의 약리·확인반응, capsaicin의 아미드 결합 및 porphyrin·imidazole·thiazole·purine 유도체를 정리한다.",
+      "title": "알칼로이드 및 생체 함질소화합물"
+    }
+  ],
+  "explanations": {
+    "1927": {
+      "answer": "2",
+      "explanation": "bufadienolide는 C-17에 6원 불포화 락톤환(α-pyrone 환)을 갖는 C24 강심배당체로, 해총의 scillaren A가 이에 해당한다. cymarin, gitoxin, glucogitaloxin, ouabain은 모두 5원 락톤환을 갖는 cardenolide계 강심배당체이다."
+    },
+    "1928": {
+      "answer": "2",
+      "explanation": "lignan은 2개의 C6-C3 단위가 C-8과 C-8' 위치에서 결합한 화합물로, 오미자의 schizandrin이 대표적이다. magnolol과 asatone은 neolignan, sugiresinol은 norlignan, lithospermic acid는 페놀산(카페산) 유도체이다."
+    },
+    "1929": {
+      "answer": "2",
+      "explanation": "skyrin은 emodin 단량체 2분자가 결합한 이량체(bis) 안트라퀴논이다. emodin, rhein, aloe-emodin은 단량체 안트라퀴논이며, shikonin은 naphthoquinone 유도체이다."
+    },
+    "1930": {
+      "answer": "3",
+      "explanation": "α-D-glucopyranose에서 'gluco'는 아노머 탄소(C1) 이외의 모든 부제탄소(C2~C5)의 절대배열을 나타낸다. α는 아노머 탄소의 입체배치, D는 기준 탄소(C5)의 계열, pyran은 6원 환상 형태, ose는 당류 어미를 뜻한다."
+    },
+    "1931": {
+      "answer": "3",
+      "explanation": "digitonin은 디기탈리스 종자에서 분리되는 대표적 steroid saponin으로, 콜레스테롤과 불용성 복합체(digitonide)를 형성한다. digitoxin은 강심배당체, diginin과 diginigenin은 digitanol(pregnane) 계열이다."
+    },
+    "1932": {
+      "answer": "2",
+      "explanation": "bufotoxin은 두꺼비(섬수)의 피부 및 이하선 분비물에서 분리되는 동물성 독성 스테로이드 성분이다. cantharidin은 반묘의 모노테르펜, scillaren과 strophanthin은 식물성 강심배당체, ecdysone은 곤충 탈피 호르몬이다."
+    },
+    "1933": {
+      "answer": "1",
+      "explanation": "quercetin은 자연계에 가장 널리 분포하는 flavonol로 배당체만 70여 종에 달하며, 약모밀(어성초)·목화·메밀 등에서 발견된다. carthamin은 퀴노칼콘 배당체, sulfuretin은 오론(aurone), morusin은 플라본 유도체이다."
+    },
+    "1934": {
+      "answer": "3",
+      "explanation": "D-fructose는 케톤기를 가진 6탄당(ketohexose)이다. D-glucose와 D-galactose는 aldohexose, D-arabinose는 aldopentose, rhamnose는 6-deoxyhexose이다."
+    },
+    "1935": {
+      "answer": "4",
+      "explanation": "silymarin은 밀크시슬 종자의 flavonolignan으로, 1분자의 dihydroflavonol(taxifolin)과 1분자의 coniferyl alcohol이 산소 가교로 결합되어 있으며 항간독성 및 간장질환·담석증에 효과가 있다."
+    },
+    "1936": {
+      "answer": "3",
+      "explanation": "lentinan(표고버섯), schizophyllan(치마버섯), lichenan(지의류), EA3(팽나무버섯 다당)는 모두 면역 부활 작용을 통해 종양 성장을 억제하는 항종양 다당체이다."
+    },
+    "1937": {
+      "answer": "4",
+      "explanation": "hypericin은 물레나물과 식물에 함유된 성분으로 안트라퀴논이 축합·고리화된 나프토디안트론 골격의 연장(extended) 안트라퀴논이다. lucidin과 morindone은 단량체 안트라퀴논, alkannin과 lapachol은 naphthoquinone이다."
+    },
+    "1938": {
+      "answer": "3",
+      "explanation": "solasodine은 가지과(*Solanum* 속) 식물에 존재하는 spirosolane계 스테로이드 알칼로이드이다. solanine은 solanidane계 글리코알칼로이드(비당부 solanidine)이고, jervine은 jerveratrum계 알칼로이드이다."
+    },
+    "1939": {
+      "answer": "4",
+      "explanation": "대마의 여러 cannabinoid 성분 중 가장 강력한 중추 환각작용을 나타내는 주성분은 tetrahydrocannabinol(THC)이다. cannabidiol(CBD), cannabinol(CBN), cannabichromene(CBC)은 환각작용이 없거나 매우 약하다."
+    },
+    "2172": {
+      "answer": "5",
+      "explanation": "isoquinoline 알칼로이드는 tyrosine과 DOPA에서 유래하며 morphine, chelidonine, berberin 등이 속하고, 자연계에서 가장 많이 존재하는 알칼로이드 계열이다(indole 알칼로이드 다음이 아님)."
+    },
+    "2173": {
+      "answer": "5",
+      "explanation": "geraniin, agrimonin, isoterchebin은 ellagitannin이고 오배자 tannin은 gallotannin으로 모두 가수분해형 탄닌이다(가, 나, 라, 마). 반면 rhatannin은 대황에 함유된 축합형 탄닌이다."
+    },
+    "2174": {
+      "answer": "4",
+      "explanation": "α-D-glucopyranose에서 'pyran'은 6원 산소고리(pyranose)를 의미하며 당의 환상 형태 및 크기를 표시한다(5원환은 furan)."
+    },
+    "2175": {
+      "answer": "1",
+      "explanation": "lignan은 C6-C3 단위 2개가 C-8-C-8'으로 결합한 화합물이며 schizandrin, sesamin, podophyllotoxin 등이 속한다(가, 다). 목화된 세포벽에 침착하고 coniferyl alcohol 등이 공중합하여 생성되는 물질은 고분자 lignin이다(나, 라 오답)."
+    },
+    "2176": {
+      "answer": "3",
+      "explanation": "purpurea glycoside A는 디기탈리스 잎에 함유된 cardenolide계 강심배당체이다(나). digitogenin과 dioscin은 스테로이드 사포닌(비당부/배당체)이며, scillaren A(보기 오기 scellaren A)는 bufadienolide계 강심배당체이다."
+    },
+    "2177": {
+      "answer": "3",
+      "explanation": "녹차에 가장 높은 함량으로 들어 있는 대표적인 카테킨계 탄닌은 (-)-epigallocatechin gallate(EGCG)이다. theaflavin은 홍차의 홍색소이며, geraniin은 이질풀, chlorogenic acid는 커피·금은화 등의 성분이다."
+    },
+    "2178": {
+      "answer": "2",
+      "explanation": "eicosapentaenoic acid(EPA)는 5원환이 없는 직쇄형 오메가-3 불포화지방산으로, arachidonic acid(AA)가 혈소판 응집 인자인 TXA2로 전환되는 과정을 저해해 혈전증을 예방한다. prostaglandin·thromboxane·prostacyclin은 고리 구조를 가진다."
+    },
+    "2179": {
+      "answer": "4",
+      "explanation": "인삼 사포닌의 비당부인 protopanaxadiol은 사환성 dammarane계 triterpenoid이다(라). 감초의 glycyrrhetic acid와 시호의 saikogenin F는 오환성 oleanane계 triterpenoid이며, limonin은 limonoid이다."
+    },
+    "2180": {
+      "answer": "1",
+      "explanation": "emodine(emodin)과 sennosides(dianthrone 배당체)는 대황·센나 등에 함유된 대표적인 anthraquinone성 하제 성분이다(가, 나). hypericin은 연장 안트라퀴논이나 하제가 아니며, ricinoleic acid는 피마자유의 지방산이다."
+    },
+    "2181": {
+      "answer": "4",
+      "explanation": "atropine은 DL-hyoscyamine의 라세미 혼합물로서 항콜린 작용에 의한 진경·산동 및 국소진통 작용을 나타내며, 발연질산과 알칼리로 정색하는 Vitali 반응으로 확인시험한다."
+    },
+    "2182": {
+      "answer": "2",
+      "explanation": "porphyrin 유도체(4개의 피롤환이 폐환된 구조 및 그 유사 코린 골격)에는 철 이온을 포함한 hemoglobin(라)과 코발트 이온을 포함한 비타민 B12인 cyanocobalamine(나)이 해당한다. riboflavin과 FAD는 isoalloxazine 유도체, folic acid는 pteridine 유도체이다."
+    },
+    "2183": {
+      "answer": "5",
+      "explanation": "capsaicin은 vanillylamine에 지방산(8-methyl-6-nonenoic acid)이 ester 결합이 아니라 amide(아미드) 결합으로 연결된 산아미드형 화합물이다. 나머지 ①~④는 각 함질소화합물의 구조와 약리 설명이 모두 옳다."
+    },
+    "2184": {
+      "answer": "5",
+      "explanation": "정답표(5번)에 해당하는 ephedrine은 마황의 주성분인 페네틸아민계 알칼로이드로, 교감신경 흥분을 통해 기관지를 확장시켜 기관지천식의 진해약 및 천식 치료제로 사용된다."
+    },
+    "2185": {
+      "answer": "4",
+      "explanation": "ellagitannin은 가수분해형 탄닌의 일종으로 이질풀의 geraniin, 가자의 chebulagic acid 등이 속한다. flavan-3-ol 골격은 축합형 탄닌, 오배자·몰식자 탄닌은 gallotannin에 해당하며, theaflavin은 홍차의 카테킨 산화 중합 색소이다."
+    },
+    "2186": {
+      "answer": "3",
+      "explanation": "iridoid 배당체의 대표 성분으로는 산수유·마전의 loganin과 치자의 geniposide가 있다(③). 7,8위 사이가 개열한 구조이자 용담과의 고미 배당체인 sweroside·swertiamarin은 secoiridoid 배당체이며, iridoid는 산에 불안정하여 광산 가온 시 변색·중합된다."
+    }
+  }
+}

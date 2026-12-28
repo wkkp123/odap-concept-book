@@ -1,0 +1,257 @@
+{
+  "batchId": "lr_29",
+  "subject": "천연물화학",
+  "part": 2,
+  "totalParts": 5,
+  "concepts": [
+    {
+      "category": "당류 및 구조·활성 연구법",
+      "keyPoints": [
+        "**당 명명법 기호**: `(+)-α-D-glucopyranose`에서 **`(+)`는 선광도(우회전)**, **`α/β`는 아노머 탄소(C1)의 입체배치**, **`D/L`은 절대배열**, `gluco`는 단당류 종류, `pyran`은 6원환 고리 형태를 의미한다.",
+        "**환원당 vs 비환원당**: 유리 헤미아세탈(-OH)이 남아 있는 **lactose, maltose, cellobiose, gentiobiose**는 환원당이고, 포도당 C1과 과당 C2가 결합해 유리 환원성 말단이 없는 **sucrose(자당)**는 **비환원당**이다.",
+        "**기기분석별 용도**: **질량 스펙트럼 분석(MS)**은 **분자량** 및 분자식 측정에 사용되며, 원소분석은 실험식, UV는 공액계/발색단, IR은 작용기, NMR은 탄소·수소 골격과 입체구조 규명에 쓰인다.",
+        "**천연 선도물질(Leading compound) → 합성의약품**: *Ammi visnaga* 유래 **khellin**을 모체로 관상동맥확장제 **carbocromene**을 개발하였다. (참고: **cocaine → procaine/lidocaine**, **physostigmine → neostigmine**, **dicoumarol → warfarin**, **atropine → homatropine**, **morphine → pethidine/naloxone**)"
+      ],
+      "mnemonics": "선광도는 (+)/(-), 비환원당은 '설탕(sucrose)만 비환원', 분자량은 MS(Mass), 켈린(khellin)은 카보크로멘(carbocromene) 켈-카!",
+      "questionIds": [
+        485,
+        489,
+        731,
+        734
+      ],
+      "summary": "탄수화물(당류)의 명명법과 환원성 판별, 분자량 측정을 포함한 천연물 기기분석법, 천연 선도물질로부터 개발된 합성의약품의 연결 관계를 정리한다.",
+      "title": "당류 명명법·환원성 및 천연물 분석·선도물질"
+    },
+    {
+      "category": "테르페노이드 총론 및 생합성",
+      "keyPoints": [
+        "**테르페노이드 탄소수 순서(C5 이소프렌 단위)**: **Monoterpene(C10)** → **Sesquiterpene(C15)** → **Diterpene(C20)** → **Sesterterpene(C25)** → **Triterpene(C30)** → **Tetraterpene(C40)** 순으로 탄소수가 5개씩 증가한다.",
+        "**Mevalonic acid(MVA) 경로**: 테르페노이드와 스테로이드(**β-sitosterol** 등)가 MVA 경로로 생합성된다. 반면 **eugenol**(페닐프로파노이드/시킴산 경로), **tropane**(아미노산 유래 알칼로이드), **emodin**(안트라퀴논/아세트산-말론산 경로), **emetine**(티로신+이리도이드 복합 알칼로이드)은 순수 MVA 경로 산물이 아니다.",
+        "**콜레스테롤 저하제 표적 효소**: MVA 경로에서 HMG-CoA를 mevalonic acid로 환원시키는 핵심 효소인 **HMG-CoA reductase**를 차단하여 체내 콜레스테롤 합성을 억제한다(statin계).",
+        "**Diterpene vs Sesquiterpene 기본골격**: **labdane**은 C20 **diterpene**의 대표 골격이며, **cadinane, humulane, laurane, elemane**은 모두 C15 **sesquiterpene** 골격이다."
+      ],
+      "mnemonics": "모-세-디-세스터-트리-테트라(10-15-20-25-30-40), 랍단(labdane)만 20살 디테르펜! MVA 경로의 관문은 HMG-CoA reductase.",
+      "questionIds": [
+        486,
+        487,
+        494,
+        736
+      ],
+      "summary": "이소프렌 단위에 따른 테르페노이드의 탄소수 분류와 기본 골격, 그리고 Mevalonic acid(MVA) 생합성 경로 및 속도결정 효소 HMG-CoA reductase를 정리한다.",
+      "title": "테르페노이드 분류·골격 및 MVA 생합성 경로"
+    },
+    {
+      "category": "세스퀴테르펜(C15) 각론",
+      "keyPoints": [
+        "**Sesquiterpene(C15)의 특징**: 전구체 **FPP(farnesyl pyrophosphate)**로부터 생합성되며 테르페노이드 중 **골격이 가장 다양**하고 **humulane, illudane, cadinane, elemane** 등의 골격을 포함한다.",
+        "**Gossypol**: **목화(Gossypium) 종자의 황색 색소**로 **남성용 피임약**으로 사용·연구된 **sesquiterpene 이량체** 성분이다. (기출 문항 중 오기로 monoterpene이나 gossypo로 표기되어도 목화 종자·남성용 피임약 단서로 **gossypol**을 선택한다.)",
+        "**Helicobasidin**: **뽕나무 및 과수의 식물병원균**(자색날개무늬병균, *Helicobasidium mompa*)이 생산하는 **cuparane계 sesquiterpene** 색소 성분이다.",
+        "**Ipomeamarone**: 흑반병균에 감염된 **고구마가 생산하는 phytoalexin**(방어물질)으로, 그 거울상이성질체(경상체)인 **nagaione**은 *Myoporum laetum*에서 분리된다."
+      ],
+      "mnemonics": "FPP → 15탄소 세스퀴(humulane·illudane), 목화 황색 피임 고시폴(gossypol), 뽕나무 병원균 헬리코바시딘(helicobasidin), 고구마 흑반병 이포메아마론(ipomeamarone)!",
+      "questionIds": [
+        492,
+        495,
+        732,
+        735,
+        737
+      ],
+      "summary": "FPP를 전구체로 하는 C15 세스퀴테르펜의 일반 특성과 대표 생리활성 성분(gossypol, helicobasidin, ipomeamarone)의 기원 및 특징을 정리한다.",
+      "title": "세스퀴테르펜의 전구체 및 주요 활성 성분"
+    },
+    {
+      "category": "이리도이드 및 세코이리도이드",
+      "keyPoints": [
+        "**Paeoniflorin vs Secoiridoid**: 작약의 주성분인 **paeoniflorin**은 pinane형 모노테르펜 배당체로, loganin을 거쳐 개환되는 **secoiridoid**계(**secologanin, sweroside, swertiamarin, gentiopicroside**)와는 생합성 경로가 상이하다.",
+        "**Oleuropein**: **물푸레나무과(Oleaceae, 올리브 등) 식물에만 존재하는 secoiridoid 배당체**로, **8, 9번 탄소 사이의 이중결합**과 **7번 탄소의 carboxyl기가 ester 결합**을 이루는 구조적 특징을 가진다."
+      ],
+      "mnemonics": "세코이리도이드 사총사(secologanin·sweroside·swertiamarin·gentiopicroside) vs 작약 paeoniflorin! 올리브(물푸레나무과)는 oleuropein(C8=C9 이중결합, C7 에스터).",
+      "questionIds": [
+        484,
+        733
+      ],
+      "summary": "모노테르펜 유도체인 paeoniflorin과 개환형 secoiridoid 배당체군의 생합성 차이, 그리고 물푸레나무과 특이 성분 oleuropein의 구조적 특징을 정리한다.",
+      "title": "이리도이드·세코이리도이드 생합성과 구조"
+    },
+    {
+      "category": "페닐프로파노이드 및 리그난",
+      "keyPoints": [
+        "**Phenylpropanoid(C6-C3) 대표 물질군**: 시킴산 경로 유래의 **cinnamic aldehyde(계피알데히드), coumarin, myristicin** 등이 이에 속한다.",
+        "**생강·건강의 매운맛 성분(6-shogaol)**: **건강(乾薑, 말린 생강)**에서 발견되며 gingerol이 **탈수 반응**을 거쳐 생성되어 가열·건조 시 함량이 증가하는 성분은 **6-shogaol**이다. (문제 지문상 diarylheptanoid 계통으로 서술되기도 하나 탈수 생성 핵심 지표는 6-shogaol이다.)",
+        "**항종양성 Lignan(Podophyllotoxin)**: *Podophyllum* 속 유래 **podophyllotoxin**은 대표적인 **항종양성 lignan** 성분(etoposide의 모체)이다. (참고: **paclitaxel**은 diterpene계 taxane, **mitomycin**은 항생제, **lentinan**은 다당류, **vincristine**은 indole alkaloid)",
+        "**Sesamin**: **참깨 기름(호마유)**에 함유된 대표적인 furofuran형 **lignan** 성분으로 항산화·지질대사 개선 활성을 가진다."
+      ],
+      "mnemonics": "C6-C3 페닐프로파노이드는 신남알데히드·쿠마린·미리스티신, 생강 탈수는 쇼가올(6-shogaol), 항종양 리그난 포도필로톡신, 참깨 리그난 세사민!",
+      "questionIds": [
+        488,
+        493,
+        740,
+        979
+      ],
+      "summary": "C6-C3 페닐프로파노이드의 대표 성분, 생강(건강)의 탈수 생성 성분 6-shogaol, 그리고 항종양성·항산화 리그난(podophyllotoxin, sesamin)을 정리한다.",
+      "title": "페닐프로파노이드, 생강 성분 및 주요 리그난"
+    },
+    {
+      "category": "플라보노이드 및 식물 기능성분",
+      "keyPoints": [
+        "**Flavonoid 기본 골격 구분**: **flavone**(2-phenylchromone, C2=C3 이중결합, C3-OH 없음)을 비롯해 flavonol(C3-OH 존재), flavanone(C2-C3 단일결합), isoflavone(B환이 C3 결합), chalcone(C환 개환)으로 나뉜다.",
+        "**Isoflavonoid(Daidzein)**: 주로 **콩과 식물**에 함유된 식물성 에스트로겐(phytoestrogen)으로 **심혈관 질환·골다공증·유방암 예방** 등 호르몬 대체 요법에 활용된다. (참고: resveratrol은 stilbene, shisonin은 anthocyanin, kaempferol은 flavonol, L-epicatechin은 catechin)",
+        "**항모세혈관 투과성 플라보노이드**: 괴화(Sophora japonica)의 **rutin**(quercetin-3-rutinoside)과 감귤류(*Citrus* 속)의 **hesperidin**은 모세혈관 강화 및 **항모세혈관 투과작용**(혈소판 응집 저해 등)을 나타낸다.",
+        "**대표 플라보노이드 성분군**: 음양곽의 **icariin**(flavonol 배당체), 상백피(뽕나무)의 **morusin**(prenylated flavone)과 **kuwanon G**는 모두 **flavonoid** 계열이다.",
+        "**식물-기능성분 기출 짝짓기**: **괴화–rutin**, **뽕나무–morusin**, **홍차–theaflavin**, **제충국–pyrethroid**는 옳은 짝이나, **대청엽**의 주성분은 **indigo/indirubin**(indole계)이며 **sweroside**(용담·인동 등의 secoiridoid)와는 거리가 멀다."
+      ],
+      "mnemonics": "콩 이소플라본 다이드제인, 괴화 루틴·감귤 헤스페리딘은 모세혈관 지킴이! 음양곽 이카린·상백피 모루신·쿠와논G는 전부 플라보노이드, 대청엽은 인디고류(sweroside X).",
+      "questionIds": [
+        483,
+        490,
+        491,
+        738,
+        741,
+        745
+      ],
+      "summary": "플라보노이드의 기본 골격과 주요 생약별 기능성분(daidzein, rutin, hesperidin, icariin, morusin, kuwanon G) 및 식물-성분 연결 포인트를 정리한다.",
+      "title": "플라보노이드 골격·주요 성분 및 식물 기능성분"
+    },
+    {
+      "category": "사포닌·강심배당체 및 탄닌",
+      "keyPoints": [
+        "**감초 Glycyrrhizin**: 감초의 **감미 성분**이자 **triterpene saponin**으로, glucuronic acid 2분자가 3번 위치에만 결합한 **monodesmoside 배당체**이다. 단, 기본 골격은 ursane type이 아니라 **oleanane type**(glycyrrhetinic acid)이다.",
+        "**강심배당체(Cardenolide vs Bufadienolide)**: **Cardenolide**는 C23(5원 불포화 락톤환)으로 **digoxin**, digitoxigenin 등이 속한다. 반면 **bufalin, vulgarobufotoxin, proscillaridin A, scillaren A**는 모두 C24(6원 불포화 락톤환) **bufadienolide** 계열이다.",
+        "**식물성 Pregnane(C21)**: **디기탈리스 잎**에 함유된 diginin의 비당부(aglycone)인 **diginigenin**은 C21 **식물 pregnane** 성분이다. (digitoxigenin은 C23 cardenolide, fucosterol·ergosterol은 sterol, hederagenin은 triterpene)",
+        "**Tannin의 분류(Gallotannin)**: **acerotannin**(단풍나무과)은 1,5-anhydro-D-glucitol에 gallic acid가 결합한 **gallotannin**이다. 반면 **geraniin, chebulagic acid, agrimonin**은 **ellagitannin**이고, **rhatannin**은 **condensed tannin**(축합형 탄닌)이다."
+      ],
+      "mnemonics": "글리시리진은 올레아난(oleanane) 모노데스모사이드! 카데놀라이드는 디곡신(5원환), 디기니게닌은 C21 프레그난! 갈로탄닌은 단풍나무 아세로탄닌(acerotannin)!",
+      "questionIds": [
+        739,
+        742,
+        743,
+        744,
+        978
+      ],
+      "summary": "감초 사포닌 glycyrrhizin의 골격 특성, 강심배당체(cardenolide·bufadienolide) 및 식물 pregnane의 구분, 그리고 gallotannin과 ellagitannin의 분류를 정리한다.",
+      "title": "사포닌·강심배당체·식물 프레그난 및 탄닌 분류"
+    }
+  ],
+  "explanations": {
+    "483": {
+      "answer": "5",
+      "explanation": "괴화–rutin, 뽕나무–morusin, 홍차–theaflavin, 제충국–pyrethroid는 모두 올바른 연결이다. 반면 대청엽의 주요 생리활성 성분은 indigo, indirubin 등의 인돌 계열이며, sweroside는 용담이나 인동 등에 함유된 secoiridoid 배당체이므로 ⑤가 옳지 않다."
+    },
+    "484": {
+      "answer": "1",
+      "explanation": "secologanin, sweroside, swertiamarin(swetiamarin), gentiopicroside는 모두 loganin을 거쳐 개환되는 secoiridoid계 성분이다. 반면 작약의 주성분인 paeoniflorin은 pinane계 monoterpene 배당체로 생합성 경로가 다르다."
+    },
+    "485": {
+      "answer": "3",
+      "explanation": "Ammi visnaga의 furanochromone 성분인 khellin을 선도물질(leading compound)로 하여 관상동맥확장제인 carbocromene이 개발되었다. 나머지 보기 중 warfarin은 dicoumarol, homatropine은 atropine 등을 모체로 한 것이며 cholinesterase는 효소 명칭이다."
+    },
+    "486": {
+      "answer": "4",
+      "explanation": "β-sitosterol은 스테롤(steroid/triterpene계)로서 mevalonic acid(MVA) 경로를 통해 생합성된다. 반면 eugenol은 phenylpropanoid(시킴산 경로), emodin은 anthraquinone(아세트산-말론산 경로), tropane 및 emetine은 아미노산 등이 관여하는 alkaloid 계열이다."
+    },
+    "487": {
+      "answer": "3",
+      "explanation": "labdane은 탄소 20개로 이루어진 diterpene의 대표적인 이환식 기본 골격이다. 나머지 cadinane, humulane, laurane, elemane는 모두 탄소 15개의 sesquiterpene 기본 골격에 해당한다."
+    },
+    "488": {
+      "answer": "5",
+      "explanation": "cinnamic aldehyde, coumarin, myristicin은 모두 벤젠고리에 C3 사슬이 결합한 C6-C3 구조를 기본으로 하는 phenylpropanoid 계열 화합물이다."
+    },
+    "489": {
+      "answer": "1",
+      "explanation": "(+)-α-D-glucopyranose에서 (+)는 편광면을 오른쪽으로 회전시키는 선광도(우회전)를 뜻한다. α는 아노머 탄소(C1)의 입체배치, D는 절대배열, gluco는 단당류의 종류, pyran은 6원환 고리 형태를 나타낸다."
+    },
+    "490": {
+      "answer": "2",
+      "explanation": "Daidzein은 콩과 식물에 주로 함유된 isoflavonoid 계열의 식물성 에스트로겐(phytoestrogen)으로 골다공증, 심혈관 질환, 유방암 예방 등에 응용된다. Resveratrol은 stilbene, Shisonin은 anthocyanin, Kaempferol은 flavonol, L-epicatechin은 catechin 계열이다."
+    },
+    "491": {
+      "answer": "1",
+      "explanation": "Rutin은 괴화(Sophora japonica)의 대표적 flavonol 배당체로 모세혈관 투과성 항진을 억제하고 모세혈관을 강화하며 혈소판 응집을 저해하는 항모세혈관 투과약으로 사용된다."
+    },
+    "492": {
+      "answer": "5",
+      "explanation": "gossypol은 목화 종자(면실)에 존재하는 황색의 sesquiterpene 이량체 색소 성분으로 정자 생성 억제 작용이 있어 남성용 피임약으로 연구·사용되었다."
+    },
+    "493": {
+      "answer": "3",
+      "explanation": "건강(말린 생강)에는 건조·가열 과정 중 생강의 6-gingerol이 탈수 반응을 일으켜 생성되는 6-shogaol의 함량이 높게 나타난다. (문항 서술상 diarylheptanoid 계통으로 언급되었으나 탈수 반응으로 함량이 증가하는 건강의 핵심 성분은 6-shogaol이다.)"
+    },
+    "494": {
+      "answer": "2",
+      "explanation": "테르페노이드는 C5 이소프렌 단위의 수에 따라 Monoterpene(C10) - Sesquiterpene(C15) - Diterpene(C20) - Sesterterpene(C25) - Triterpene(C30) - Tetraterpene(C40) 순으로 나열된다."
+    },
+    "495": {
+      "answer": "5",
+      "explanation": "helicobasidin은 뽕나무나 과수에 자색날개무늬병을 일으키는 병원균(Helicobasidium mompa)이 생산하는 cuparane계 sesquiterpene 적자색 색소 성분이다."
+    },
+    "731": {
+      "answer": "1",
+      "explanation": "sucrose(자당)는 D-glucose의 1번 탄소와 D-fructose의 2번 탄소가 glycoside 결합으로 연결되어 유리 환원성 헤미아세탈기가 없으므로 비환원당이다. lactose, maltose, cellobiose, gentiobiose는 모두 환원당이다."
+    },
+    "732": {
+      "answer": "4",
+      "explanation": "sesquiterpene(C15)은 전구체인 FPP(farnesyl pyrophosphate)로부터 생합성되어 테르페노이드 중 가장 골격이 다양하며 humulane, illudane, cadinane 등의 골격을 포함한다."
+    },
+    "733": {
+      "answer": "3",
+      "explanation": "oleuropein은 올리브 등 물푸레나무과(Oleaceae) 식물에 특이적으로 존재하는 secoiridoid 배당체로, C8-C9 간 이중결합과 C7 카복실기의 에스터 결합을 구조적 특징으로 갖는다."
+    },
+    "734": {
+      "answer": "2",
+      "explanation": "질량 스펙트럼 분석(MS)은 시료를 이온화하여 질량 대 전하비(m/z)를 측정함으로써 화합물의 분자량과 분자식을 결정하는 데 사용된다. 원소분석은 실험식, UV는 공액계, IR은 작용기, NMR은 분자 내 골격과 입체구조 규명에 쓰인다."
+    },
+    "735": {
+      "answer": "5",
+      "explanation": "ipomeamarone은 흑반병균에 감염된 고구마가 생산하는 phytoalexin(방어물질)이며, 이 화합물의 거울상이성질체(경상체)인 nagaione은 Myoporum laetum에서 분리된다."
+    },
+    "736": {
+      "answer": "4",
+      "explanation": "HMG-CoA reductase는 mevalonic acid 경로에서 HMG-CoA를 mevalonic acid로 전환하는 속도결정 효소이며, 이를 저해하는 statin계 약물이 고지혈증(콜레스테롤 합성 억제) 치료제로 개발되었다."
+    },
+    "737": {
+      "answer": "5",
+      "explanation": "목화 종자의 황색 색소이며 남성용 피임약으로 사용된 성분은 gossypol이다. (문항 지문에서 monoterpene 및 gossypo로 오기되었으나 핵심 특징을 통해 ⑤번을 선택한다.)"
+    },
+    "738": {
+      "answer": "1",
+      "explanation": "제시된 플라보노이드 골격은 C2-C3 이중결합과 C4 카보닐기를 가지며 C3 위치에 수산기가 없는 flavone(2-phenylchromone) 기본 골격에 해당한다."
+    },
+    "739": {
+      "answer": "5",
+      "explanation": "감초의 주성분인 glycyrrhizin은 단맛을 내는 triterpene saponin으로 3번 수산기에 glucuronic acid 2분자가 결합한 monodesmoside 배당체이다. 그러나 비당부(glycyrrhetinic acid)의 골격은 ursane type이 아닌 oleanane type이다."
+    },
+    "740": {
+      "answer": "1",
+      "explanation": "podophyllotoxin은 매자나무과 식물에서 분리된 대표적인 항종양성 lignan 성분으로, 반합성 항암제인 etoposide 등의 모체로 사용된다. paclitaxel은 diterpene계 taxane, mitomycin은 항생제, lentinan은 다당류, vincristine은 indole alkaloid이다."
+    },
+    "741": {
+      "answer": "2",
+      "explanation": "음양곽의 icariin(flavonol 배당체)과 상백피의 morusin(prenylated flavone) 및 kuwanon G(Diels-Alder 부가체)는 모두 flavonoid 계열의 천연물이다."
+    },
+    "742": {
+      "answer": "3",
+      "explanation": "acerotannin은 단풍나무과 식물에서 얻어지는 gallotannin(몰식자산형 가수분해성 탄닌)이다. geraniin, chebulagic acid, agrimonin은 ellagitannin이며, rhatannin은 축합형 탄닌(condensed tannin)이다."
+    },
+    "743": {
+      "answer": "2",
+      "explanation": "digoxin은 17번 위치에 5원 불포화 락톤환을 갖는 C23 cardenolide계 강심배당체이다. 나머지 bufalin, vulgarobufotoxin, proscillaridin A, scillaren A는 모두 6원 불포화 락톤환을 갖는 C24 bufadienolide 계열이다."
+    },
+    "744": {
+      "answer": "1",
+      "explanation": "diginigenin은 디기탈리스 잎에 존재하는 배당체 diginin의 비당부(aglycone)로 C21 식물 pregnane 성분이다. digitoxigenin은 C23 cardenolide, fucosterol과 ergosterol은 sterol, hederagenin은 triterpene에 속한다."
+    },
+    "745": {
+      "answer": "5",
+      "explanation": "hesperidin은 감귤류(Citrus 속, 진피 등)에 풍부한 flavanone 배당체로 모세혈관 투과성 항진을 억제하는 비타민 P 작용(항모세혈관 투과작용)을 가진다."
+    },
+    "978": {
+      "answer": "2",
+      "explanation": "acerotannin은 단풍나무과 식물에 함유된 대표적인 gallotannin이다. geraniin, chebulagic acid, agrimonin은 ellagitannin, rhatannin은 축합형 탄닌에 해당한다."
+    },
+    "979": {
+      "answer": "5",
+      "explanation": "제시된 furofuran형 lignan 구조식은 참깨 기름(호마유)에 함유되어 항산화 및 간 보호, 지질대사 개선 등의 활성을 나타내는 sesamin의 구조이다."
+    }
+  }
+}

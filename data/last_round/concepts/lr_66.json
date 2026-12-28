@@ -1,0 +1,254 @@
+{
+  "batchId": "lr_66",
+  "subject": "생약학",
+  "part": 1,
+  "totalParts": 3,
+  "concepts": [
+    {
+      "category": "생약 성분 확인시험",
+      "keyPoints": [
+        "**알칼로이드 침전·정색 시약**: **Dragendorff 시약**(비스무트요오드화칼륨 시액, 황적색 침전)은 **berberine**(황련·황백) 등을 확인하고, **Mayer(마이야) 시액**(염화제이수은요오드화칼륨 시액, 백색~담황색 침전)은 **현호색(Corydalis Tuber)**의 corydaline 등 알칼로이드 확인시험에 사용한다.",
+        "**황련(Coptidis Rhizoma) 확인시험**: 생약 가루의 물 추출여액 2~3방울에 **염산(HCl) 1mL**와 **과산화수소시액(H₂O₂) 1~2방울**을 넣고 흔들어 섞으면 **berberine**에 의해 액이 **적자색**을 나타낸다.",
+        "**Vitali 반응**: **tropane alkaloid**(hyoscyamine/atropine, scopolamine) 확인법으로 발연질산으로 증발·건고한 뒤 알코올성 KOH를 가하면 자색을 띠며, 가지과 **만다라엽(Daturae Folium)**·낭탕근(Scopoliae Rhizoma) 확인에 쓴다.",
+        "**Bornträger(알칼리 정색) 반응**: 대황·호장근·노회 등에 함유된 **anthraquinone 유도체(emodin, aloe-emodin, rhein 등)**는 **알칼리 시액(KOH, NaOH, 암모니아수)**을 가하면 적색~자적색으로 정색한다.",
+        "**비교 포인트**: **6-gingerol/eugenol**은 페놀·방향족 성분, **hesperidin**은 플라보노이드(**Mg-HCl 시액**), **platycodin**은 사포닌(**Liebermann-Burchard 반응**·기포시험)으로 각각 확인시험이 다르므로 시약을 구분해야 한다."
+      ],
+      "mnemonics": "알(칼로이드)드마(Dragendorff·Mayer) 황련염과적자, 비탈(Vitali)만다라, 본트(알칼리)에모딘!",
+      "questionIds": [
+        250,
+        251,
+        476,
+        480,
+        721
+      ],
+      "summary": "알칼로이드(Dragendorff·Mayer·Vitali·염산+과산화수소)와 안트라퀴논(알칼리 Bornträger)의 대표적 확인시험 시약 및 정색 결과를 정리한다.",
+      "title": "알칼로이드 및 안트라퀴논 확인시험 총정리"
+    },
+    {
+      "category": "사포닌·배당체 생약",
+      "keyPoints": [
+        "**원지(Polygalae Radix, 遠志)**: 원지과 *Polygala tenuifolia*의 뿌리로, 보통 **목심(木心)을 제거(거심, 去心)**하여 사용하며, triterpenoid saponin인 **tenuifolin**을 함유한다(cf. 세네가는 목심 제거 특징이 없음).",
+        "**길경(Platycodonis Radix, 桔梗)**: 초롱꽃과(Campanulaceae) 도라지(*Platycodon grandiflorum*)의 **뿌리**(근경·줄기 아님, 더덕 *Codonopsis lanceolata*와 구별)를 약용하며 진해·거담·배농 작용을 한다. **platycodin A** 등 사포닌 확인을 위해 물과 흔들어 **미세지속성 거품(기포시험)**을 확인한다.",
+        "**Liebermann-Burchard 반응**: **진한 황산(conc. H₂SO₄)과 무수초산(acetic anhydride)**을 사용하는 스테로이드·트리테르페노이드 사포닌 확인시험으로, 인삼의 **ginsenoside**와 길경의 **platycodin** 확인에 적용한다.",
+        "**시호(Bupleuri Radix, 柴胡)**: 산형과(Umbelliferae) *Bupleurum falcatum*의 뿌리로 oleanane계 사포닌 **saikosaponin A**를 함유하며, 대한약전 정량 기준상 건조물 환산 시 **saikosaponin A 0.3% 이상** 함유해야 한다."
+      ],
+      "mnemonics": "원지거심 테누이폴린, 길경(도라지)뿌리 미세거품 플라티코딘, 리베르만(무수초산+황산) 인삼·길경, 시호 0.3% 사이코사포닌A!",
+      "questionIds": [
+        25,
+        474,
+        478,
+        724,
+        726
+      ],
+      "summary": "대표적인 사포닌 함유 생약(원지·길경·인삼·시호)의 기원, 약용부위, 거심 등 성상 특징과 Liebermann-Burchard 반응·정량 기준을 정리한다.",
+      "title": "사포닌계 생약의 기원·성상·정량·확인시험"
+    },
+    {
+      "category": "페놀·플라보노이드·퀴논 생약",
+      "keyPoints": [
+        "**황금(Scutellariae Radix, 黃芩)**: 꿀풀과 생약으로 flavone/flavonoid 계열 성분인 **wogonin**, **baicalin**, **baicalein**을 함유한다(palmatine·berberine은 황련·황백의 알칼로이드).",
+        "**황기(Astragali Radix, 黃芪)**: 콩과(Leguminosae) 생약으로 **isoflavonoid**(formononetin, calycosin 등)와 사포닌을 함유하며 **강장·고표지한(止汗)** 작용을 나타낸다(갈근도 콩과·isoflavonoid이나 지한·강장 대표 약재는 황기).",
+        "**복분자(Rubi Fructus, 覆盆子)**: 장미과 복분자딸기의 미성숙 **취합과**(작은 핵과 집합체)로 아미노산·비타민류가 풍부해 **강장·이뇨** 활성이 있으며, 냄새가 거의 없고 맛은 시고 달며, 플라보노이드 확인을 위해 **마그네슘-염산(Mg-HCl) 시액**을 사용한다.",
+        "**대황(Rhei Rhizoma, 大黃)**: 마디풀과 생약으로 dianthrone 배당체 **sennoside(센노사이드)**와 anthraquinone 유도체 **aloe-emodin(알로에에모딘)**, **rhein(레인)**, **chrysophanol(크리소파놀)**, emodin 등을 함유한다(**mangiferin(망기페린)**은 백합과 지모의 xanthone 성분).",
+        "**홍화(잇꽃, Carthami Flos, 紅花)**: 국화과 홍화의 **관상화**를 약용하며, 붉은색 C-배당체 퀴노칼콘 색소 성분은 **carthamin**이다(cf. shikonin은 자근의 나프토퀴논 색소).",
+        "**정향(Caryophylli Flos, 丁香)**: 도금양과 정향나무의 **꽃봉오리(화뢰)**를 약용하며, 정유 주성분인 페닐프로파노이드 **eugenol(유게놀)**은 국소마취제로도 쓰이고 대한약전 확인시험 표준품으로 사용한다."
+      ],
+      "mnemonics": "황금 우고닌, 황기 이소플라보노이드 지한, 복분자 취합과 마그네슘염산, 대황 센알레크(망기페린은 지모), 잇꽃 카르타민, 정향 꽃봉오리 유게놀!",
+      "questionIds": [
+        26,
+        29,
+        257,
+        471,
+        479,
+        725
+      ],
+      "summary": "황금·황기·복분자·대황·홍화·정향 등 페놀성·플라보노이드·이소플라보노이드·퀴논 및 색소 성분을 함유한 생약의 기원, 약용부위, 효능과 지표성분을 정리한다.",
+      "title": "플라보노이드·퀴논·페닐프로파노이드 및 색소 생약"
+    },
+    {
+      "category": "정유·신미·색소 생약",
+      "keyPoints": [
+        "**건강(Zingiberis Rhizoma, 乾薑)**: 생강과 생강(*Zingiber officinale*)의 말린 뿌리줄기. 잘린 면은 약간 섬유성·가루성이고 황백색~회백색이며, 횡단면 확대경 관찰 시 **내피층 고리 무늬**가 뚜렷하고 유관속과 **노란색 유점**이 흩어져 있다.",
+        "**건강의 신미성분 vs 방향성분**: 신미성분은 **6-shogaol**, **6-gingerol**(대한약전 정량 기준 **0.4% 이상**), zingerone이며, **zingiberol, camphene, borneol, zingiberene**은 정유(방향) 성분이다.",
+        "**강황(Curcumae Longae Rhizoma)·온울금**: 생강과 식물의 덩이뿌리/뿌리줄기로, 노란색을 나타내는 주성분은 **diphenylheptanoid(diarylheptanoid)** 골격의 **curcumin**이다(tumerone은 정유 성분).",
+        "**치자(Gardeniae Fructus, 梔子)**: 꼭두서니과 *Gardenia jasminoides*의 열매로, 달걀 모양이며 **5~7개의 날개 모양 세로 능선**이 뚜렷하고 추출물은 **담즙 분비 촉진** 작용(crocin·geniposide 함유)을 한다.",
+        "**구기자(Lycii Fructus, 枸杞子)**: **가지과(Solanaceae)** 구기자나무의 열매로 **carotenoid** 성분인 **zeaxanthin(지아잔틴)** 등을 함유한다."
+      ],
+      "mnemonics": "건강 내피고리·노란유점·0.4% 6-gingerol·신미는 6-shogaol, 강황 노란 커큐민 디페닐헵타노이드, 치자 5~7날개 담즙촉진, 구기자 가지과 제아잔틴!",
+      "questionIds": [
+        27,
+        254,
+        255,
+        475,
+        477,
+        722
+      ],
+      "summary": "건강(생강과)의 성상·정량·신미성분과 강황의 커큐민, 치자·구기자의 기원 및 색소 성분을 비교 정리한다.",
+      "title": "건강·강황 및 카로티노이드·이리도이드 색소 생약"
+    },
+    {
+      "category": "리그난·특용 생약",
+      "keyPoints": [
+        "**천마(Gastrodiae Rhizoma, 天麻)**: 난초과 다년생 기생(부생)초본의 **덩이줄기(괴경)**로, 약간 구부러지고 편압된 원주형~방추형 모양이며 페놀 배당체 **gastrodin**을 주성분으로 한다.",
+        "**숙지황(Rehmanniae Radix Preparata, 熟地黃)**: **현삼과** 지황의 정제된 뿌리를 **술, 사인, 진피**를 보료로 하여 찌고 햇볕에 말리기를 반복(구증구포)한 포제품이다.",
+        "**향부자(Cyperi Rhizoma, 香附子)**: **사초과(Cyperaceae)** 식물의 **뿌리줄기**로, 털뿌리를 제거한 것은 비교적 매끈하며 그대로 말린 것은 잘린 면이 흰색이고 가루성이 뚜렷하다.",
+        "**오가피(Acanthopanacis Cortex, 五加皮)**: **두릅나무과(Araliaceae)** 피류생약으로 줄기껍질에 군데군데 가시 또는 그 자국이 있으며, 확인시험 지표성분은 리그난 배당체 **아칸토시드 D(acanthoside D)**이다.",
+        "**우방자(Arctii Fructus, 牛蒡子)**: 국화과 우엉의 잘 익은 열매(긴 도란형, 100개 질량 **약 1.0~1.5g**, 냄새 없고 쓰고 기름 같음)로, 리그난 성분 **arctigenin**(및 arctiin)을 주성분으로 한다.",
+        "**의이인(Coicis Semen, 薏苡仁)**: 벼과 율무의 씨로 **배농·이뇨** 효능(경구용 여드름약·사마귀 제거)이 있으며, 아래쪽 중앙에 **세로로 깊은 홈**이 있고 맛은 약간 달며 **이 사이에 점착**한다. 전분 확인을 위해 **요오드시액**을 사용한다.",
+        "**산초(Zanthoxyli Pericarpium, 山椒)**: 운향과 열매껍질로, 매운맛을 내는 **산아마이드(acid amide)** 계열 성분 **γ-sanshool**을 함유한다(capsanthin: 고추 색소, loganin: 산수유, sinigrin: 개자, amygdalin: 행인·도인)."
+      ],
+      "mnemonics": "천마 기생·가스트로딘, 숙지황 현삼과 술·사인·진피, 향부자 사초과, 오가피 두릅과 가시·아칸토시드D, 우방자 1.0~1.5g 악티게닌, 의이인 세로홈·요오드, 산초 산아마이드 산술!",
+      "questionIds": [
+        28,
+        30,
+        252,
+        253,
+        256,
+        472,
+        473
+      ],
+      "summary": "천마·숙지황·향부자·오가피·우방자·의이인·산초 등 과명, 성상, 포제법 및 특이 지표성분(gastrodin, acanthoside D, arctigenin, γ-sanshool)을 정리한다.",
+      "title": "포제·리그난·산아마이드 및 주요 특용 생약"
+    },
+    {
+      "category": "알칼로이드·동물성 생약",
+      "keyPoints": [
+        "**카라발두(Physostigmatis Semen, 칼라바르콩)**: 콩과 *Physostigma venenosum*의 종자로 indole alkaloid인 **physostigmine(eserine)**을 함유하며, 가역적 콜린에스터레이스 억제를 통해 **장운동 촉진 및 동공 수축(축동)** 등 **부교감신경 흥분작용**을 나타낸다.",
+        "**섬수(Bufonis Venenum, 蟾酥)**: 두꺼비의 피부샘·귀밑샘 분비물을 건조한 동물성 생약으로, **납작한 원형의 덩어리 또는 조각** 형태이며 **비린내**가 난다. 맛은 처음에는 달콤하나 나중에는 **톡톡 쏘는 듯하며 지속적인 마비감**이 있고, 잘린 면은 **적갈색·반투명**이며, 가루는 후각을 자극해 **재채기**를 일으킨다(bufadienolide계 강심성분·bufotenine 함유)."
+      ],
+      "mnemonics": "카라발두 피조스티그민 부교감흥분(동공수축·장운동), 섬수 두꺼비 반투명 적갈색 재채기·마비감!",
+      "questionIds": [
+        258,
+        723
+      ],
+      "summary": "부교감신경 흥분성 인돌 알칼로이드 생약 카라발두와 동물성 독성 생약 섬수의 성상·약리작용을 정리한다.",
+      "title": "특수 알칼로이드(카라발두) 및 동물성 생약(섬수)"
+    }
+  ],
+  "explanations": {
+    "25": {
+      "answer": "1",
+      "explanation": "원지(Polygalae Radix)는 원지과 식물의 뿌리로 보통 목심을 제거(거심)하여 사용하며, triterpenoid saponin인 tenuifolin을 함유한다. 세네가도 같은 원지과이지만 목심 제거 성상은 원지의 대표적 특징이다."
+    },
+    "26": {
+      "answer": "4",
+      "explanation": "황금(Scutellariae Radix)의 주된 flavonoid 계열 성분은 wogonin, baicalin, baicalein 등이다. palmatine과 berberine은 황련·황백의 isoquinoline alkaloid이며, capsaicine은 고추(번초)의 신미성분이다."
+    },
+    "27": {
+      "answer": "2",
+      "explanation": "건강(Zingiberis Rhizoma)의 매운맛(신미) 성분은 6-gingerol, 6-shogaol, zingerone 등이다. zingiberol, camphene, borneol, zingiberene은 모두 정유(방향) 성분이다."
+    },
+    "28": {
+      "answer": "2",
+      "explanation": "천마(Gastrodiae Rhizoma)는 난초과의 다년생 기생(공생)초본으로 덩이줄기를 약용하며, 편압된 원주형~방추형이고 페놀 배당체인 gastrodin을 주성분으로 함유한다."
+    },
+    "29": {
+      "answer": "5",
+      "explanation": "대황(Rhei Rhizoma)은 sennoside 및 aloe-emodin, rhein, chrysophanol 등 anthraquinone 유도체를 주성분으로 함유한다. mangiferin(망기페린)은 백합과 지모(Anemarrhenae Rhizoma)에 함유된 xanthone 배당체이다."
+    },
+    "30": {
+      "answer": "1",
+      "explanation": "산초(Zanthoxyli Pericarpium)의 매운맛을 내는 산아마이드(acid amide) 계열 성분은 γ-sanshool이다. capsanthin은 고추의 카로티노이드 색소, loganin은 이리도이드, sinigrin은 유황배당체, amygdalin은 청산배당체이다."
+    },
+    "250": {
+      "answer": "2",
+      "explanation": "대황 등에 함유된 anthraquinone 유도체인 emodin은 알칼리 시액(KOH, NaOH, NH₄OH)을 가하면 적색~자적색을 나타내는 Bornträger 반응으로 확인한다. berberine은 알칼로이드 시약, platycodin은 Liebermann-Burchard 반응, hesperidin은 Mg-HCl 반응으로 확인한다."
+    },
+    "251": {
+      "answer": "3",
+      "explanation": "황련(Coptidis Rhizoma)의 주성분인 berberine은 물 추출여액에 염산 1mL와 과산화수소시액 1~2방울을 넣어 흔들어 섞으면 액이 적자색을 나타내는 확인시험법이 대한약전에 규정되어 있다."
+    },
+    "252": {
+      "answer": "4",
+      "explanation": "숙지황(Rehmanniae Radix Preparata)은 현삼과 지황의 잘 정제된 뿌리를 술, 사인, 진피를 보료로 하여 찌고 햇볕에 말리기를 반복(구증구포)해 포제가공한 생약이다."
+    },
+    "253": {
+      "answer": "1",
+      "explanation": "향부자(Cyperi Rhizoma)는 사초과(Cyperaceae)에 속하는 다년생 초본의 뿌리줄기로, 털뿌리를 제거한 것은 비교적 매끈하고 그대로 말린 것은 잘린 면이 흰색이며 가루성이 뚜렷하다."
+    },
+    "254": {
+      "answer": "2",
+      "explanation": "건강(Zingiberis Rhizoma)의 신미성분은 6-shogaol과 6-gingerol 등이다. zingiberol, camphene, borneol, zingiberene은 방향성 정유 성분이다."
+    },
+    "255": {
+      "answer": "2",
+      "explanation": "치자(Gardeniae Fructus)는 꼭두서니과 Gardenia jasminoides의 열매로 달걀 모양에 5~7개의 날개 모양 세로 능선이 뚜렷하며, crocin·geniposide를 함유해 담즙 분비 촉진 작용을 한다."
+    },
+    "256": {
+      "answer": "5",
+      "explanation": "오가피(Acanthopanacis Cortex)는 두릅나무과(Araliaceae)에 속하는 피류생약으로 줄기껍질에 가시나 가시 자국이 있으며, 확인시험에서 지표성분인 아칸토시드 D(acanthoside D)를 확인한다."
+    },
+    "257": {
+      "answer": "3",
+      "explanation": "정향(Caryophylli Flos)은 꽃봉오리를 약용하며, 정유의 주성분인 eugenol은 국소마취제로도 사용되고 대한약전 확인시험의 표준품으로 쓰인다."
+    },
+    "258": {
+      "answer": "4",
+      "explanation": "섬수(Bufonis Venenum)는 두꺼비 분비물을 건조한 납작한 원형 덩어리·조각으로, 잘린 면은 적갈색·반투명하며 비린내가 나고 맛은 처음엔 달콤하나 나중엔 톡톡 쏘며 지속적 마비감이 있고 가루는 재채기를 일으킨다."
+    },
+    "471": {
+      "answer": "1",
+      "explanation": "복분자(Rubi Fructus)는 작은 핵과가 모인 취합과로 아미노산과 비타민류가 풍부해 강장·이뇨 활성이 있고, 맛은 시고 달며 플라보노이드 확인을 위해 마그네슘-염산(Mg-HCl) 시액을 사용한다."
+    },
+    "472": {
+      "answer": "2",
+      "explanation": "우방자(Arctii Fructus)는 국화과 우엉의 잘 익은 열매로 긴 도란형(100개 질량 약 1.0~1.5g)이며 냄새가 없고 맛은 쓰고 기름 같으며, 리그난 성분인 arctigenin을 주성분으로 함유한다."
+    },
+    "473": {
+      "answer": "1",
+      "explanation": "의이인(Coicis Semen)은 배농·이뇨 효능으로 여드름·사마귀 제거에 쓰이며 아래쪽 중앙에 세로로 깊은 홈이 있고 이 사이에 점착하며, 다량의 전분을 함유해 확인시험 시 요오드시액을 사용한다."
+    },
+    "474": {
+      "answer": "1",
+      "explanation": "길경(Platycodonis Radix)은 초롱꽃과 도라지(Platycodon grandiflorum)의 뿌리를 약용하며(진해·거담·배농), 사포닌인 platycodin A 등을 확인하기 위해 물과 흔들어 미세지속성 거품이 생성되는지 확인한다."
+    },
+    "475": {
+      "answer": "1",
+      "explanation": "생강과 강황과 온울금의 덩이뿌리 주성분 중 노란색을 띠는 diphenylheptanoid(diarylheptanoid) 골격의 성분은 curcumin이다. tumerone은 정유 성분이고 cnidilide는 천궁의 성분이다."
+    },
+    "476": {
+      "answer": "1",
+      "explanation": "Vitali 반응(발연질산 처리 후 알코올성 KOH로 자색 정색)은 tropane alkaloid 확인시험으로, hyoscyamine·scopolamine을 함유한 만다라엽(Daturae Folium)의 확인에 쓰인다."
+    },
+    "477": {
+      "answer": "3",
+      "explanation": "구기자(Lycii Fructus)는 가지과(Solanaceae) 구기자나무의 열매로 carotenoid 계열 성분인 zeaxanthin(지아잔틴)을 함유한다. 치자는 꼭두서니과, 오미자는 오미자과, 지실과 산초는 운향과이다."
+    },
+    "478": {
+      "answer": "3",
+      "explanation": "진한 황산과 무수초산에 의한 Liebermann-Burchard 반응은 스테로이드 및 트리테르페노이드 사포닌 확인법으로, 인삼의 dammarane계 사포닌인 ginsenoside를 확인하는 데 사용한다."
+    },
+    "479": {
+      "answer": "3",
+      "explanation": "황기(Astragali Radix)는 콩과에 속하며 isoflavonoid(formononetin 등)와 사포닌을 함유하고 강장·고표지한(지한) 작용을 나타내는 대표 생약이다. 갈근도 콩과·isoflavonoid를 함유하나 강장·지한 작용은 황기의 특징이다."
+    },
+    "480": {
+      "answer": "2",
+      "explanation": "Dragendorff 시약은 대표적인 알칼로이드 정색·침전 시약이므로, 보기 중 isoquinoline alkaloid인 berberine을 확인하는 데 사용한다."
+    },
+    "721": {
+      "answer": "2",
+      "explanation": "현호색(Corydalis Tuber)은 corydaline 등 알칼로이드를 주성분으로 함유하므로, 알칼로이드 침전 확인 시약인 마이야(Mayer) 시액으로 확인할 수 있다."
+    },
+    "722": {
+      "answer": "4",
+      "explanation": "건강(Zingiberis Rhizoma)은 잘린 면이 섬유성·가루성의 황백색~회백색이며 횡단면 내피층 고리 무늬와 유관속·노란색 유점이 뚜렷하고, 대한약전 기준상 6-gingerol을 0.4% 이상 함유한다."
+    },
+    "723": {
+      "answer": "3",
+      "explanation": "카라발두(Physostigmatis Semen)는 indole alkaloid인 physostigmine을 함유하여 가역적 콜린에스터레이스 억제를 통해 장운동 촉진 및 동공 수축 등 부교감신경 흥분작용을 나타낸다."
+    },
+    "724": {
+      "answer": "5",
+      "explanation": "산형과 시호(Bupleuri Radix)의 주된 oleanane계 사포닌 성분은 saikosaponin A이며, 대한약전 정량 규격상 건조물 환산 시 0.3% 이상 함유해야 한다."
+    },
+    "725": {
+      "answer": "3",
+      "explanation": "잇꽃(홍화, Carthami Flos)의 약용 부위인 관상화에 함유된 붉은색 C-배당체 퀴노칼콘 색소 성분은 carthamin이다. shikonin은 자근의 적색 나프토퀴논 색소, wogonin은 황금의 플라보노이드이다."
+    },
+    "726": {
+      "answer": "3",
+      "explanation": "Liebermann-Burchard 반응(무수초산+진한 황산)은 사포닌·스테로이드 확인시험으로, 길경의 triterpenoid saponin인 platycodin 확인에 사용된다."
+    }
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "batchId": "lr_48",
+  "subject": "약물학",
+  "part": 2,
+  "totalParts": 4,
+  "concepts": [
+    {
+      "category": "약물학 - 약력학·자율신경계",
+      "keyPoints": [
+        "**여분(잉여) 수용체(Spare receptors)**: 최대 약효(Emax)를 나타내는 데 전체 수용체의 일부만 점유되어도 충분한 경우로, **비가역적 길항약**으로 β-수용체의 90%를 차단해도 **카테콜아민 투여 시 최대 반응(근수축 촉진)이 여전히 유지**됨(단, 용량-반응 곡선은 우측 이동하여 EC50 증가).",
+        "**효력(Potency) vs 효능(Efficacy)**: 로그 용량-반응 곡선에서 곡선이 **왼쪽(낮은 EC50)**에 있을수록 **효력(potency)**이 크고, 곡선의 **최대 높이(Emax)**가 높을수록 **효능(efficacy)**이 큼.",
+        "**선택적 α1-수용체 차단제(doxazosin, prazosin, terazosin)**: 혈관 평활근 이완(**고혈압** 치료)과 전립선·방광경부 평활근 이완(**양성전립선비대증, BPH**)을 동시에 개선하므로 두 질환 병존 환자에게 동시 사용 가능.",
+        "**α1-차단제 대표 부작용**: 동맥·정맥 이완으로 인한 **기립성 저혈압** 및 **초회 투여 현상(first-dose phenomenon)** 발생(acebutolol은 β1 선택적 차단제, pilocarpine/edrophonium은 콜린성 약물).",
+        "**MAO 억제제와 Tyramine(치즈 반응)**: 우울증약인 **MAO 억제제** 복용 중 **티라민(tyramine)** 다량 함유 식품(숙성 치즈, 말린 소시지 등)을 섭취하면 장·간에서 티라민이 분해되지 않고 흡수되어 교감신경 말단에서 노르에피네프린을 대량 유리시켜 **악성고혈압(고혈압성 위기)** 유발."
+      ],
+      "mnemonics": "잉여수용체는 90% 막아도 Emax OK! 효력은 좌(EC50↓), 효능은 상(Emax↑)! 독사(doxazosin)는 전립선·혈압 두 마리 토끼 잡고 기립성 저혈압! MAO+치즈(티라민)=악성고혈압!",
+      "questionIds": [
+        1388,
+        1391,
+        934,
+        1390,
+        1389
+      ],
+      "summary": "수용체 약력학의 핵심 개념(여분수용체, 효력·효능)과 자율신경계 약물(α1-차단제, MAO 억제제 상호작용)의 임상 적응증 및 치명적 부작용을 정리한다.",
+      "title": "약물역학(수용체·용량반응) 및 자율신경계 약물"
+    },
+    {
+      "category": "약물학 - 중추신경계",
+      "keyPoints": [
+        "**파킨슨병(Levodopa + Carbidopa 병용)**: **carbidopa**는 혈액뇌장벽(BBB)을 통과하지 못하는 말초 **DOPA 탈탄산효소(decarboxylase) 억제제**로, **레보도파의 말초 대사(도파민 전환)를 억제**하여 뇌 이행량을 늘리고 말초 부작용(오심·구토·기립성 저혈압) 감소 및 혈중 반감기 연장.",
+        "**GABA 작용 항진 항경련제(Valproic acid)**: **발프로산(valproic acid)**은 GABA 분해효소(GABA transaminase) 억제 및 합성효소(GAD) 활성화를 통해 **GABA 농도·작용을 항진**시키고 Na+ 채널 및 T-type Ca2+ 채널도 차단하는 광범위 항경련제.",
+        "**항경련제 기전 비교 함정**: **gabapentin**은 이름은 GABA 유사체이나 실제로는 전압의존성 **Ca2+ 채널(α2δ 소단위)**에 결합해 흥분성 신경전달물질 방출을 억제하며, **phenytoin·carbamazepine**은 주로 **Na+ 채널 차단**(bupropion은 NDRI 항우울제).",
+        "**소발작(Absence seizure) 1차 선택약(Ethosuximide)**: **ethosuximide**는 시상의 **T-type Ca2+ 채널**을 차단하여 **전신성 대발작에는 효과가 없으나 소발작(결신발작)의 1차 선택약**으로 쓰임(valproic acid는 대발작·소발작 모두 유효, carbamazepine·phenobarbital·primidone은 소발작에 부적합)."
+      ],
+      "mnemonics": "카르비도파=말초 레보도파 보호막! 가바펜틴은 이름만 가바(실제론 칼슘), 진짜 가바 항진은 발프로산! 소발작 외길 1차약=에토숙시마이드(T-Ca2+ 차단)!",
+      "questionIds": [
+        935,
+        1179,
+        1180
+      ],
+      "summary": "파킨슨병 치료의 레보도파-카르비도파 병용 원리와 항경련제(valproic acid, ethosuximide 등)의 작용기전 및 발작 유형별 선택약 기준을 정리한다.",
+      "title": "중추신경계 약물: 파킨슨병 및 항경련제"
+    },
+    {
+      "category": "약물학 - 심혈관계",
+      "keyPoints": [
+        "**항부정맥제 Vaughan-Williams 분류**: **Class IA(Na+ 채널 차단, APD 연장)**는 **Quinidine, Procainamide, Disopyramide**, **Class IB(APD 단축)**는 **Lidocaine, Mexiletine**, **Class II(β-차단제)**는 **Propranolol, Esmolol, Metoprolol, Acebutolol**, **Class III(K+ 채널 차단, APD 연장)**는 **Amiodarone, Sotalol**, **Class IV(Ca2+ 채널 차단제)**는 **Verapamil, Diltiazem**.",
+        "**이중 작용 항부정맥제 Sotalol(soltalol)**: 비선택적 **β-수용체 차단작용(Class II)**과 K+ 채널 차단을 통한 **활동전위 기간(APD) 연장 작용(Class III)**을 모두 보유한 약물.",
+        "**강심배당체 Digoxin 작용기전**: 심근 세포막의 **Na+/K+-ATPase를 억제**하여 세포 내 Na+ 증가 → Na+/Ca2+ 교환체(NCX)를 통한 Ca2+ 유출 감소 → 세포 내(근소포체) **Ca2+ 농도 증가**로 심근 수축력 증강(양성 변력작용).",
+        "**고혈압·심혈관약 대표 부작용 매칭**: **hydrochlorothiazide**(티아지드 이뇨제)는 **고혈당**, 고지혈증, 고요산혈증, 저칼륨혈증 유발 / **verapamil**은 서맥(빈맥 X) / **nitroprusside**는 저혈압·시안화물 독성(심부전 치료제) / **losartan**은 고칼륨혈증·태아독성(다모증은 minoxidil) / **atenolol**은 서맥·기관지수축(용혈성빈혈은 methyldopa)."
+      ],
+      "mnemonics": "1A는 퀴프로디(Quinidine·Procainamide·Disopyramide), 1B는 리멕(Lidocaine·Mexiletine), 4는 베딜(Verapamil·Diltiazem)! 소탈롤=베타차단+활동전위 연장! 티아지드는 3고1저(고혈당·고지혈·고요산·저칼륨)!",
+      "questionIds": [
+        933,
+        1392,
+        1184,
+        938
+      ],
+      "summary": "항부정맥제의 Vaughan-Williams 분류와 sotalol·digoxin의 고유 기전, 심혈관계 주요 약물들의 특이 부작용 감별 포인트를 정리한다.",
+      "title": "심혈관계 약물: 항부정맥·강심배당체·부작용"
+    },
+    {
+      "category": "약물학 - 신장·이뇨제",
+      "keyPoints": [
+        "**이뇨제 작용부위 총정리**: **근위세뇨관**은 탄산탈수효소 억제제(**acetazolamide**), **근위세뇨관 및 헨레고리 하행각**은 삼투성 이뇨제(**mannitol**), **헨레고리 굵은 상행각**은 고리 이뇨제(**furosemide, ethacrynic acid**), **원위세뇨관**은 티아지드계(**hydrochlorothiazide, chlorothiazide, chlorthalidone**), **집합관**은 칼륨 보존성 이뇨제(**spironolactone, amiloride**).",
+        "**고칼륨혈증 금기 약물(Spironolactone)**: **spironolactone**은 칼륨 보존성 이뇨제로 K+ 배설을 감소시켜 **고칼륨혈증을 유발하므로 고칼륨혈증 환자에서 금기**(반면 acetazolamide, thiazide계, ethacrynic acid 등 고리 이뇨제는 모두 저칼륨혈증 유발).",
+        "**간경화 부종·복수 1차 선택약**: **spironolactone**은 **알도스테론(aldosterone) 수용체 길항제**로, 이차성 알도스테론증이 동반된 **간경화로 인한 부종 및 복수 치료**의 핵심 약물."
+      ],
+      "mnemonics": "만니톨=근위+헨레하행 삼투! 스피로노락톤=알도스테론 길항제, 간경화 부종 1차약이자 고칼륨혈증 절대 금기!",
+      "questionIds": [
+        941,
+        942,
+        1185
+      ],
+      "summary": "이뇨제의 네프론 부위별 작용 기전, 칼륨(K+) 균형에 미치는 영향, 그리고 spironolactone의 금기 및 간경화 부종 적응증을 정리한다.",
+      "title": "이뇨제: 작용부위·전해질 이상·적응증"
+    },
+    {
+      "category": "약물학 - 혈액·독성학",
+      "keyPoints": [
+        "**Heparin 기전 및 해독제**: **heparin**은 혈장 **antithrombin III(AT-III)와 결합해 활성을 증강**시켜 **thrombin(IIa) 및 Xa 인자를 불활성화**하는 주사용 항응고제. 과량 투여 시 강염기성 단백질인 **protamine(sulfate)**이 음전하 헤파린을 정전기적으로 중화하는 해독제로 사용됨.",
+        "**Warfarin 약물상호작용**: 비타민 K 길항제인 **warfarin**은 **amiodarone**(CYP 대사효소 억제)과 병용 시 혈중 농도가 상승하여 **항응고효과 항진 및 출혈 위험 증가**. 반면 **rifampin·phenobarbital**(CYP 유도), **vitamin K**(길항), **cholestyramine**(장내 흡수 저해)은 와파린 효과를 **감소**시킴. (참고: 와파린 해독제는 Vitamin K1=phytonadione).",
+        "**혈전용해제 vs 항섬유소용해제**: **streptokinase**는 **plasminogen을 plasmin으로 전환을 촉진**해 피브린 혈전을 용해(출혈 시 **aminocaproic acid**가 plasminogen 활성화 억제로 지혈). 참고로 **hirudin**은 AT-III 비의존적 직접 트롬빈 억제제.",
+        "**급성 철 중독 해독약(Deferoxamine)**: 급성 **철(Fe) 중독** 시 **deferoxamine**을 투여하여 유리 철(Fe3+)과 킬레이트 복합체를 형성해 소변으로 배설시킴."
+      ],
+      "mnemonics": "헤파린=AT-III+프로타민 해독! 와파린+아미오다론=대사억제로 출혈↑(리팜핀·페노바비탈·비타민K·콜레스티라민은 감소)! 혈전녹이는 스트렙토키나제, 철 중독엔 데페록사민!",
+      "questionIds": [
+        939,
+        940,
+        1183,
+        1186,
+        1189
+      ],
+      "summary": "항응고제(heparin, warfarin)의 기전·상호작용·해독제, 혈전용해제(streptokinase), 그리고 급성 철 중독 해독제(deferoxamine)를 정리한다.",
+      "title": "혈액계 약물(항응고·혈전용해) 및 주요 해독제"
+    },
+    {
+      "category": "약물학 - 오타코이드·진통소염제",
+      "keyPoints": [
+        "**오타코이드(Autacoid) 정의 및 구분**: 생성 부위 국소에서 작용 후 빠르게 대사되는 자가유래 생리활성 물질로 **histamine, serotonin, prostaglandin(PG), leukotriene, angiotensin, bradykinin** 등이 해당. **norepinephrine**은 교감신경 신경전달물질 및 부신수질 카테콜아민 호르몬으로 오타코이드가 아님.",
+        "**Prostaglandin/Thromboxane 작용 비교**: **PGI2(Prostacyclin)**는 **혈관 평활근 이완 및 혈소판 응집 억제** 작용으로 **폐고혈압(폐동맥고혈압)** 치료에 유용. **PGF2α**는 **호흡기(기관지)·자궁 평활근 수축** 및 혈관 수축 유발. **TXA2**는 혈관수축·혈소판 응집 촉진, **PGE2**는 혈관이완·발열·통증 매개, **PGD2**는 기관지 수축·염증 매개. (참고: angiotensin II·ergotamine은 혈관수축).",
+        "**COX-2 선택적 억제제(Celecoxib)**: 일반 NSAID(aspirin, indomethacin, sulindac, piroxicam)는 COX-1/2를 비선택적으로 저해해 위장관 궤양 위험이 크나, **celecoxib**은 **COX-2만 선택적으로 억제**하여 위장관 부작용을 줄인 **관절염** 치료약."
+      ],
+      "mnemonics": "PGI2=이완·폐고혈압! PGF2α=호흡기·자궁 수축! TXA2=혈전·수축! 오타코이드 아닌 건 노르에피네프린! COX-2 선택 관절염약=셀레콕시브!",
+      "questionIds": [
+        1181,
+        936,
+        1394,
+        1182
+      ],
+      "summary": "국소호르몬(autacoid)의 개념과 프로스타노이드(PGI2, PGF2α, TXA2 등)의 평활근·혈관 작용, 그리고 COX-2 선택적 억제제(celecoxib)를 정리한다.",
+      "title": "오타코이드(프로스타글란딘) 및 소염진통제(NSAIDs)"
+    },
+    {
+      "category": "약물학 - 호흡기계",
+      "keyPoints": [
+        "**류코트리엔 수용체 길항제(Montelukast)**: **montelukast**(zafirlukast 포함 -lukast계)는 **leukotriene(CysLT1) 수용체를 차단**하여 류코트리엔에 의한 기관지 수축·점액 분비·기도 염증을 억제하는 **천식** 예방·치료제.",
+        "**천식 치료제 기전 감별**: **albuterol**(속효성 β2 효현제, 기관지 확장), **cromolyn**(비만세포 안정화제), **theophylline**(PDE 억제·아데노신 수용체 길항), **triamcinolone**(스테로이드, 항염증).",
+        "**비마약성 중추성 진해제(Dextromethorphan)**: 코데인의 d-이성질체 유도체로 **코데인과 유사한 기침 억제(진해) 효과**가 있으나 **진통효과는 없고**, 코데인·hydrocodone에 비해 **졸음, 변비, 위장장애, 호흡억제 및 의존성 부작용이 거의 없음**(fentanyl·pentazocine은 진통제, acetylcysteine은 거담제)."
+      ],
+      "mnemonics": "류코트리엔 막는 천식약=몬테루카스트(-lukast)! 진통·변비·졸음 없이 기침만 잡는 건 덱스트로메토르판!",
+      "questionIds": [
+        1393,
+        937,
+        1395
+      ],
+      "summary": "기관지천식에 사용하는 류코트리엔 길항제(montelukast) 등 주요 천식약 기전과 비마약성 진해제 dextromethorphan의 약리 특성을 정리한다.",
+      "title": "호흡기계 약물: 천식 치료제 및 진해제"
+    },
+    {
+      "category": "약물학 - 소화기·내분비계",
+      "keyPoints": [
+        "**프로톤 펌프 억제제(PPI, Omeprazole)**: 벽세포의 **H+/K+-ATPase(양성자 펌프)를 비가역적으로 억제**해 기초 및 자극성 위산 분비를 가장 강력히 차단하는 위궤양·역류성 식도염 치료제(aluminum hydroxide는 제산제, domperidone은 D2 차단 위장관운동촉진제, loperamide는 지사제).",
+        "**H2 수용체 길항제(Famotidine, Cimetidine)**: 벽세포의 **히스타민 H2 수용체를 경쟁적·가역적으로 차단**해 위산 분비를 억제하는 위궤양 치료제(**-tidine** 접미사). (감별: cetirizine·diphenhydramine은 H1 항히스타민제, captopril은 ACEi, losartan은 ARB).",
+        "**갑상선 기능 항진증 임상 증상**: 갑상선 호르몬 과잉으로 기초대사율과 교감신경 반응성이 증가하여 **식욕은 증가하나 체중감소**, **빈맥(심계항진)**, **따뜻하고 습한 피부(발한 증가)**, **더위를 못 참음(열 불내성)** 발생. (반면 서맥, 건조·푸석한 피부, 식욕저하, 추위 탐은 갑상선 기능 저하증 증상)."
+      ],
+      "mnemonics": "PPI(-prazole)=H+/K+-ATPase 비가역 억제(오메프라졸)! H2차단(-tidine)=파모티딘·시메티딘! 갑상선 항진=더위타고 땀나고 식욕↑인데 체중↓·빈맥!",
+      "questionIds": [
+        1178,
+        1187,
+        1192
+      ],
+      "summary": "위산 분비 억제제(PPI omeprazole, H2 차단제 famotidine)의 기전 감별과 갑상선 기능 항진증의 대사·자율신경 증상을 정리한다.",
+      "title": "소화기·내분비계: 위궤양 치료제 및 갑상선 질환"
+    },
+    {
+      "category": "약물학 - 항감염제",
+      "keyPoints": [
+        "**항생제 기전별 분류**: **세포벽(펩티도글리칸) 합성 억제**는 β-lactam계(**amoxicillin**, ticarcillin, cefminox 등) 및 vancomycin. **단백합성 억제**는 30S 리보솜 결합(**tetracycline, doxycycline**, 아미노글리코시드계 streptomycin·kanamycin) 및 50S 리보솜 결합(마크로라이드계 **erythromycin**, **linezolid**). **핵산(DNA gyrase) 억제**는 퀴놀론계(**ofloxacin**).",
+        "**VRSA(반코마이신 내성 황색포도알균) 치료 신약(Linezolid)**: **linezolid**는 **옥사졸리디논(oxazolidinone)계** 항생제로 **50S 리보솜 23S rRNA**에 결합해 단백질 합성 개시복합체 형성을 억제하며, **VRSA·MRSA·VRE** 등 다제내성 그람양성균 감염 치료에 사용됨.",
+        "**Isoniazid(INH) 말초신경염 예방(Pyridoxine)**: 결핵 1차 치료제 **isoniazid**는 체내 비타민 B6(**pyridoxine**) 결핍(pyridoxal phosphate 소변 배설 촉진)을 일으켜 **말초 신경염**을 유발하므로 반드시 **pyridoxine(비타민 B6)**을 병용 투여함."
+      ],
+      "mnemonics": "세포벽=아목시실린(β-lactam)! VRSA 잡는 신약=리네졸리드(50S)! 결핵약 INH 말초신경염엔 비타민 B6 피리독신!",
+      "questionIds": [
+        1188,
+        1190,
+        1191
+      ],
+      "summary": "세포벽·단백·핵산 합성 억제 항생제의 분류와 VRSA 치료제 linezolid, 항결핵제 isoniazid의 신경독성 예방(pyridoxine)을 정리한다.",
+      "title": "항균제 및 항결핵제"
+    }
+  ],
+  "explanations": {
+    "933": {
+      "answer": "1",
+      "explanation": "sotalol(문항 표기 soltalol)은 비선택적 β-수용체 차단작용(Class II)과 K+ 채널 차단을 통한 활동전위 기간 연장 작용(Class III)을 모두 갖는 항부정맥제다. esmolol·propranolol·metoprolol은 순수 β-차단제이며, amiodarone은 주 작용이 Class III다."
+    },
+    "934": {
+      "answer": "2",
+      "explanation": "doxazosin은 선택적 α1-아드레날린 수용체 차단제로, 혈관 평활근을 이완시켜 고혈압을 치료하고 전립선 및 방광경부 평활근을 이완시켜 양성전립선비대증의 배뇨 증상도 개선한다."
+    },
+    "935": {
+      "answer": "4",
+      "explanation": "carbidopa는 혈액뇌장벽(BBB)을 통과하지 못하는 말초 DOPA 탈탄산효소 억제제로, 레보도파의 말초 대사(도파민 전환)를 억제하여 뇌로 들어가는 레보도파의 양을 늘리고 말초 부작용을 줄인다."
+    },
+    "936": {
+      "answer": "4",
+      "explanation": "Prostacyclin(PGI2)은 강력한 혈관 평활근 이완 및 혈소판 응집 억제 작용을 나타내어 폐고혈압(폐동맥고혈압) 치료에 유용하다. angiotensin II, ergotamine, PGF2α, thromboxane(TXA2)은 모두 혈관 수축을 유발한다."
+    },
+    "937": {
+      "answer": "5",
+      "explanation": "dextromethorphan은 코데인의 d-이성질체 유도체인 비마약성 중추성 진해제로, 코데인과 유사한 기침 억제 효과를 보이지만 진통효과는 없고 졸음·변비·위장장애 등의 부작용이 거의 없다."
+    },
+    "938": {
+      "answer": "4",
+      "explanation": "티아지드계 이뇨제인 hydrochlorothiazide는 인슐린 분비 감소 및 감수성 저하로 고혈당을 유발할 수 있다. nitroprusside는 급성 심부전 치료제, 용혈성빈혈은 methyldopa, 다모증은 minoxidil, verapamil은 서맥이 특징이다."
+    },
+    "939": {
+      "answer": "3",
+      "explanation": "amiodarone은 간 대사효소(CYP2C9 등)를 억제하여 warfarin의 대사를 저해하므로 혈중 농도와 항응고효과를 항진시켜 출혈 위험을 높인다. 반면 rifampin·phenobarbital(효소 유도), vitamin K(길항), cholestyramine(흡수 저해)은 와파린 효과를 감소시킨다."
+    },
+    "940": {
+      "answer": "2",
+      "explanation": "heparin은 혈중 항트롬빈 III(antithrombin III)와 결합하여 활성을 크게 높여 트롬빈(IIa)과 Xa 인자를 억제하는 항응고제다. hirudin은 AT-III 비의존적 직접 트롬빈 억제제이며, warfarin은 비타민 K 길항제, streptokinase는 혈전용해제다."
+    },
+    "941": {
+      "answer": "5",
+      "explanation": "spironolactone은 집합관에서 알도스테론 수용체를 길항하는 칼륨 보존성 이뇨제로 고칼륨혈증을 유발할 수 있어 고칼륨혈증 환자에게는 피해야 한다. acetazolamide, thiazide계(chlorthalidone, chlorothiazide), 고리 이뇨제(ethacrynic acid)는 모두 칼륨 배설을 증가시킨다."
+    },
+    "942": {
+      "answer": "4",
+      "explanation": "spironolactone은 알도스테론 수용체 길항제로서 이차성 알도스테론증이 항진된 간경화로 인한 부종 및 복수 치료에 1차적으로 사용된다."
+    },
+    "1178": {
+      "answer": "1",
+      "explanation": "omeprazole은 위 벽세포의 H+/K+-ATPase를 비가역적으로 억제하여 위산 분비를 강력히 차단하는 프로톤 펌프 억제제(PPI)다. cimetidine은 H2 수용체 길항제, aluminum hydroxide는 제산제, domperidone은 위장관운동촉진제, loperamide는 지사제다."
+    },
+    "1179": {
+      "answer": "3",
+      "explanation": "valproic acid는 GABA 분해효소(GABA transaminase)를 억제하고 합성을 촉진하여 GABA 작용을 항진시킴으로써 발작을 억제한다. gabapentin은 Ca2+ 채널(α2δ)에 작용하며, phenytoin과 carbamazepine은 Na+ 채널 차단제다."
+    },
+    "1180": {
+      "answer": "1",
+      "explanation": "ethosuximide는 시상의 T-type Ca2+ 채널을 차단하여 전신성 대발작에는 효과가 없으나 소발작(결신발작) 치료의 일차 선택약으로 사용된다. valproic acid는 대발작·소발작에 모두 효과적이다."
+    },
+    "1181": {
+      "answer": "2",
+      "explanation": "autacoid는 국소에서 생성·작용 후 신속히 불활성화되는 생리활성 물질(histamine, leukotrienes, angiotensin, prostaglandin 등)을 말하며, norepinephrine은 교감신경 신경전달물질이자 부신수질 호르몬으로 autacoid가 아니다."
+    },
+    "1182": {
+      "answer": "3",
+      "explanation": "celecoxib은 COX-2를 선택적으로 억제하여 위장관 궤양 등 COX-1 저해 부작용을 줄인 소염진통제로 관절염 치료에 널리 쓰인다. 나머지 보기는 비선택적 COX 억제제다."
+    },
+    "1183": {
+      "answer": "2",
+      "explanation": "streptokinase는 plasminogen을 plasmin으로 전환하는 과정을 촉진하여 피브린 혈전을 용해하는 혈전용해제다. aminocaproic acid는 plasminogen 활성화를 억제하는 항섬유소용해제(지혈제)다."
+    },
+    "1184": {
+      "answer": "1",
+      "explanation": "Digoxin은 심근 세포막의 Na+/K+-ATPase를 억제하여 세포 내 Na+ 농도를 높이고, 이로 인해 Na+/Ca2+ 교환체를 통한 Ca2+ 유출이 감소해 세포 내 칼슘 농도가 증가함으로써 심근 수축력을 강화한다."
+    },
+    "1185": {
+      "answer": "5",
+      "explanation": "삼투성 이뇨제인 mannitol은 사구체로 여과된 후 재흡수되지 않고 수분 투과성이 높은 근위세뇨관 및 헨레고리 하행각에서 삼투압 차이로 수분 재흡수를 억제한다. furosemide는 헨레고리 상행각, acetazolamide는 근위세뇨관, spironolactone·amiloride는 집합관에 작용한다."
+    },
+    "1186": {
+      "answer": "5",
+      "explanation": "protamine(sulfate)은 강염기성 단백질로 음전하를 띤 산성 heparin과 정전기적으로 결합해 항응고 활성을 중화하는 해독제다. phytonadione(Vitamin K1)은 와파린 과량 시 해독제다."
+    },
+    "1187": {
+      "answer": "1",
+      "explanation": "famotidine은 히스타민 H2 수용체 길항제로 위산 분비를 억제해 위궤양 치료에 쓰인다. cetirizine과 diphenhydramine은 H1 수용체 길항제, captopril은 ACE 억제제, losartan은 안지오텐신 II 수용체 차단제다."
+    },
+    "1188": {
+      "answer": "2",
+      "explanation": "amoxicillin은 β-lactam 페니실린계 항생제로 페니실린 결합단백(PBP)에 결합하여 세균 세포벽(펩티도글리칸) 합성을 억제한다. ofloxacin은 DNA gyrase 억제, tetracycline·doxycycline은 30S 리보솜, erythromycin은 50S 리보솜을 억제한다."
+    },
+    "1189": {
+      "answer": "3",
+      "explanation": "deferoxamine은 급성 철 중독 시 유리 철(Fe3+)과 결합해 킬레이트 복합체를 형성하여 소변으로 배설시키는 특이 해독제다. Vitamin K는 와파린, protamine sulfate는 헤파린의 해독제다."
+    },
+    "1190": {
+      "answer": "4",
+      "explanation": "linezolid는 oxazolidinone계 항생제로 50S 리보솜의 23S rRNA에 결합해 단백질 합성 개시를 억제하며, 반코마이신 내성 황색포도알균(VRSA), MRSA, VRE 치료에 사용된다."
+    },
+    "1191": {
+      "answer": "1",
+      "explanation": "결핵 치료제 isoniazid는 체내 pyridoxal phosphate 배설을 촉진해 비타민 B6 결핍성 말초 신경염을 유발하므로 pyridoxine(비타민 B6)을 함께 복용해야 예방할 수 있다."
+    },
+    "1192": {
+      "answer": "2",
+      "explanation": "갑상선 기능 항진증은 기초대사율 항진으로 인해 식욕은 증가함에도 체중감소가 나타나며, 빈맥, 발한 및 더위를 못 참는 증상이 동반된다. 서맥, 건조하고 푸석한 피부, 식욕저하, 추위를 많이 타는 증상은 갑상선 기능 저하증의 특징이다."
+    },
+    "1388": {
+      "answer": "5",
+      "explanation": "여분(잉여) 수용체가 존재할 경우 최대 반응(Emax)을 얻는 데 전체 수용체의 일부만 점유되어도 충분하므로, 비가역적 길항약으로 β-수용체의 90%가 차단되어도 카테콜아민에 의한 최대 심근 수축 반응은 그대로 나타난다."
+    },
+    "1389": {
+      "answer": "3",
+      "explanation": "MAO 억제제 복용 중 치즈·말린 소시지 등 tyramine이 풍부한 식품을 섭취하면 티라민이 장과 간에서 분해되지 않고 전신 순환에 들어가 교감신경 말단에서 노르에피네프린을 대량 유리시켜 악성고혈압(고혈압성 위기)을 유발한다."
+    },
+    "1390": {
+      "answer": "2",
+      "explanation": "α1-수용체 차단약은 동맥과 정맥의 평활근을 모두 이완시켜 정맥 환류량 감소 및 반사성 혈관수축 억제를 초래하므로 초회 투여 현상과 기립성 저혈압을 잘 일으킨다."
+    },
+    "1391": {
+      "answer": "5",
+      "explanation": "로그 용량-반응 곡선에서 곡선이 왼쪽(EC50이 작음)에 위치할수록 효력(potency)이 크고, 최대 반응 높이(Emax)가 높을수록 효능(efficacy)이 크다. 제시된 그림 기준 B 약물은 C 약물보다 왼쪽에 있어 효력이 크고, A 약물보다 최대 반응이 높아 효능이 크다."
+    },
+    "1392": {
+      "answer": "1",
+      "explanation": "Vaughan-Williams 분류상 Procainamide와 Quinidine은 Class IA에 해당한다. Diltiazem은 Class IV, Amiodarone과 Sotalol은 Class III, Acebutolol은 Class II, Mexiletine은 Class IB에 속한다."
+    },
+    "1393": {
+      "answer": "3",
+      "explanation": "montelukast는 CysLT1 류코트리엔 수용체 길항제로서 leukotriene에 의한 기관지 수축 및 기도 염증을 억제하여 천식 치료에 사용된다. albuterol은 β2 효현제, cromolyn은 비만세포 안정화제, theophylline은 메틸잔틴계, triamcinolone은 스테로이드다."
+    },
+    "1394": {
+      "answer": "2",
+      "explanation": "PGF2α는 호흡기(기관지) 평활근 및 자궁 평활근을 수축시킨다. PGE2는 혈관이완, PGI2는 혈관이완 및 혈소판 응집 억제, TXA2는 혈소판 응집 및 혈관·기관지 수축, PGD2는 비만세포에서 유리되어 기관지 수축과 염증을 매개한다."
+    },
+    "1395": {
+      "answer": "5",
+      "explanation": "dextromethorphan은 코데인과 동등한 진해 효과를 가지면서도 진통 작용이 없고, 졸음·변비·위장장애·의존성 등 마약성 부작용이 거의 없는 중추성 진해제다."
+    }
+  }
+}

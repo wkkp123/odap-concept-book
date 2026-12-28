@@ -1,0 +1,285 @@
+{
+  "batchId": "lr_64",
+  "subject": "생화학",
+  "part": 2,
+  "totalParts": 3,
+  "concepts": [
+    {
+      "category": "단백질 구조·기능과 질환",
+      "keyPoints": [
+        "**미오글로빈(Myoglobin)**: **3차 구조**의 단량체로 **협동성이 없으며**, 산소 결합 곡선이 **쌍곡선(hyperbolic curve)**을 이루고 동일 산소분압에서 헤모글로빈보다 포화도가 높다. (산소는 운반을 위해 Heme에 일시적·느슨하게 결합)",
+        "**헤모글로빈(Hemoglobin, Hb)**: **4차 구조($\\alpha_2\\beta_2$)**의 알로스테릭 구형 단백질로 **양성적 협동성(positive cooperativity)**을 가지며 산소 결합 곡선은 **S자형(시그모이드, sigmoidal)**이다.",
+        "**보어 효과(Bohr effect) & 2,3-BPG**: **$\\text{H}^+$ 증가(pH 감소)** 시 Hb의 산소 친화도가 **감소**한다. 태아 **Hb F**는 성인 **Hb A**보다 **bisphosphoglycerate(BPG)**와 약하게 결합하여 산소 친화력이 더 높다.",
+        "**겸상적혈구빈혈증(HbS)**: 정상 HbA의 **$\\beta$-사슬 6번째 아미노산**인 **글루탐산(Glutamic acid, Glu)**이 **발린(Valine, Val)**으로 치환되어 발생한다.",
+        "**콜라겐(Collagen)과 괴혈병(Scurvy)**: 알도스 산화 경로 등으로 생성되는 비타민 C(**ascorbic acid**) 부족 시 **prolyl hydroxylase** 활성이 저하되어 콜라겐 삼중나선 입체구조가 약화된다(**1차 구조 변화 아님**). 이로 인해 피부 손상과 혈관 약화가 나타난다."
+      ],
+      "mnemonics": "미3쌍·헤4시(미오글로빈 3차 쌍곡선, 헤모글로빈 4차 시그모이드) / 6번 글루→발(겸상적혈구) / 괴혈병=콜라겐 프롤린 수산화 장애(1차 구조 불변)",
+      "questionIds": [
+        782,
+        1029,
+        1275,
+        1276,
+        1482,
+        1485
+      ],
+      "summary": "산소 운반 단백질인 미오글로빈과 헤모글로빈의 구조·산소 결합 특성 차이 및 겸상적혈구빈혈증, 콜라겐 수산화 결함으로 발생하는 괴혈병의 생화학적 기전을 정리한다.",
+      "title": "단백질 구조와 질환 (헤모글로빈·미오글로빈·콜라겐)"
+    },
+    {
+      "category": "탄수화물 대사 및 조절",
+      "keyPoints": [
+        "**해당과정(Glycolysis) 반응 유형**: **인산화(phosphorylation)**, **이성화(isomerization)**, **산화(oxidation)**, **탈수(dehydration)**는 일어나지만, **가인산 분해(phosphorolysis)**는 글리코겐 분해 반응이므로 해당과정에서 일어나지 않는다.",
+        "**오탄당 인산 경로(Pentose Phosphate Pathway, HMP shunt)**: 2대 핵심 생성물은 **NADPH**와 **ribose-5-phosphate**다. 여기서 생성된 **NADPH**는 **지방산 합성, 스테로이드 합성, 약물 대사, 글루타티온 환원**에 공통 환원력으로 쓰인다.",
+        "**유당불내증(Lactose intolerance)**: 유당분해효소 부족으로 우유·유제품 섭취 시 복부 팽창과 설사를 유발하며, 북유럽인보다 아시아·아프리카계에 흔하다.",
+        "**글리코겐 축적병(Glycogen storage disease)**: 탄수화물 대사 효소 결손으로 글리코겐 분해가 저해되는 질환은 **폰 기에르케병(von Gierke)**, **폼페병(Pompe)**, **코리병(Cori)**, **맥아들 증후군(McArdle)** 등이다. (**고셰병**은 스핑고지질 대사 질환)",
+        "**금식 초기 대사 조절**: 생화학 기전상 금식 초기에는 **인슐린 분비 감소**, **글루카곤 분비 증가**로 **cAMP-PKA 활성 증가**가 일어나 **glycogen synthase 억제** 및 **glycogen phosphorylase 활성화**로 글리코겐 분해가 촉진된다. (기출 Q781 정답표는 4번으로 표기)"
+      ],
+      "mnemonics": "오탄당 2대 산물 = 나드리(NADPH + Ribose-5-P) / 글리코겐병(폰·폼·코·맥) vs 지질병(고셰) / 해당과정엔 가인산 분해 없음",
+      "questionIds": [
+        781,
+        783,
+        1023,
+        1024,
+        1273,
+        1274
+      ],
+      "summary": "해당과정의 반응 유형, 오탄당 인산 경로의 산물(NADPH·R5P)과 역할, 유당불내증, 글리코겐 축적병 감별 및 금식 초기 호르몬 신호전달을 정리한다.",
+      "title": "탄수화물 대사 (해당과정·PPP·글리코겐 축적병)"
+    },
+    {
+      "category": "에너지 대사 및 생체에너지학",
+      "keyPoints": [
+        "**시트르산 회로(TCA cycle) 중간물질**: Citrate, Isocitrate, $\\alpha$-Ketoglutarate, Succinyl-CoA, **Succinate**, Fumarate, Malate, Oxaloacetate가 해당한다. (**Pyruvate**와 **2-phosphoglycerate**는 해당과정, **ornithine**과 **citrulline**은 요소회로 중간체)",
+        "**산화적 인산화(Oxidative phosphorylation) 저해**: **Valinomycin**, **gramicidin A** 같은 이온 운반체(ionophore)는 미토콘드리아 내막에 통로를 형성해 **양성자 기울기**를 소실시킴으로써 동반작용을 푸는 짝풀림제로 작용해 **산화적 인산화**를 억제한다."
+      ],
+      "mnemonics": "시(Citrate)-이(Isocitrate)-아(α-KG)-숙(Succinyl-CoA)-숙(Succinate)-푸(Fumarate)-말(Malate)-옥(OAA) / 발리노·그라미시딘 = 양성자 기울기 붕괴(산화적 인산화 억제)",
+      "questionIds": [
+        1025,
+        1481
+      ],
+      "summary": "시트르산 회로의 정확한 중간물질 감별과 미토콘드리아 내막 양성자 기울기를 무너뜨려 산화적 인산화를 억제하는 이온 운반체 기전을 정리한다.",
+      "title": "TCA 회로와 산화적 인산화"
+    },
+    {
+      "category": "효소 반응속도론 및 지질 약물 표적",
+      "keyPoints": [
+        "**고콜레스테롤혈증 치료제(스타틴계)**: **lovastatin**, **simvastatin** 등 스타틴계 약물은 콜레스테롤 생합성 효소인 **HMG-CoA reductase**를 표적으로 억제한다.",
+        "**경쟁적 저해(Competitive inhibition)**: 스타틴계 약물은 HMG-CoA reductase의 **경쟁적 저해제**로 작용하여 **$V_{\\max}$에는 영향이 없고 $K_m$은 증가**시킨다(Lineweaver-Burk 도표에서 기울기 변하고 y절편 동일, 기질 농도 증가로 극복 가능).",
+        "**비경쟁적 저해(Noncompetitive inhibition)**: 저해제가 기질과 다른 자리에 동시에 결합해 활성부위를 변형시켜 반응을 저해하며, **기질 농도를 높여도 저해를 극복하기 어렵다**($V_{\\max}$ 감소).",
+        "**기타 저해제 구분**: **무경쟁적 저해(uncompetitive inhibition)**는 ES 복합체에만 결합하며, **비가역적 저해**는 효소 활성이 영구 소실되어 재생되지 못한다."
+      ],
+      "mnemonics": "스타틴 = HMG-CoA reductase 경쟁적 저해(Vmax 불변·Km 증가) / 비경쟁적 = 다른 자리 결합·기질로 극복 불가",
+      "questionIds": [
+        780,
+        1027,
+        1028,
+        1278
+      ],
+      "summary": "스타틴계 고콜레스테롤혈증 치료제의 표적 효소(HMG-CoA reductase)와 효소 속도론적 특성(경쟁적 vs 비경쟁적·무경쟁적·비가역적 저해)을 비교 정리한다.",
+      "title": "효소 저해 기전과 스타틴(HMG-CoA reductase)"
+    },
+    {
+      "category": "지질 대사 및 지질 축적 질환",
+      "keyPoints": [
+        "**필수지방산(Essential fatty acid)**: 인체 내 생합성 효소 부재로 합성하지 못하는 지방산은 **리놀레산(Linoleic acid)** 등이며, **oleic acid, palmitoleic acid, stearic acid, palmitic acid**는 체내 합성이 가능하다.",
+        "**케톤체(Ketone bodies) 생성**: 저탄수화물-고지질 식단 시 과도한 **acetyl-CoA**가 생성되나 **oxaloacetate**가 부족해 TCA 회로로 반응하지 못하면 **$\\beta$-hydroxybutyrate** 등 케톤체가 생성된다.",
+        "**니만-피크병(Niemann-Pick disease)**: **sphingomyelinase** 결핍으로 **sphingomyelin**이 축적되어 간·비장 비대와 신경변성을 일으킨다. (단순 콜레스테롤 축적이나 다발성 경화증이 아님)",
+        "**테이-삭스병(Tay-Sachs disease) 및 효소 결핍 감별**: **Tay-Sachs disease**는 **hexosaminidase A** 결핍 질환이다. (cf. **Gaucher disease**: $\\beta$-glucocerebrosidase 결핍, **Krabbe disease**: $\\beta$-galactosidase 결핍, **Lesch-Nyhan 증후군**: **HGPRT** 결핍, **용혈성 빈혈**: **G6PD** 결핍)"
+      ],
+      "mnemonics": "체내 합성 불가 = 리놀레산 / 저탄고지→OAA 고갈→β-hydroxybutyrate / 니만=스핑고마이엘리나아제, 테이삭스=헥소사미니다아제 A",
+      "questionIds": [
+        1026,
+        1277,
+        1486,
+        1487
+      ],
+      "summary": "체내 합성 불가 필수지방산, 저탄고지 시 케톤체 생성 기전, 그리고 스핑고지질·효소 결핍 유전질환의 원인 효소를 정리한다.",
+      "title": "지질 대사 (필수지방산·케톤체)와 리소좀 축적병"
+    },
+    {
+      "category": "아미노산 대사 및 유전질환",
+      "keyPoints": [
+        "**타이로신(Tyrosine)의 역할**: **DOPA**의 생합성 전구물질이며, 이후 카테콜아민 신경전달물질과 멜라닌 합성의 출발점이 된다.",
+        "**백색증(Albinism)**: **tyrosinase** 결핍으로 멜라닌이 생성되지 않아 색소가 결핍되며, 햇빛 노출 시 화상·피부암 위험이 큰 페닐알라닌-타이로신 대사이상증이다.",
+        "**아미노산 대사 이상 감별**: **페닐케톤뇨증(PKU)**은 **phenylalanine hydroxylase**, **알캅톤뇨증**은 **homogentisate 1,2-dioxygenase**, **타이로신혈증 1형**은 **fumarylacetoacetase**, **타이로신혈증 3형**은 **hydroxyphenylpyruvate dioxygenase** 결핍으로 발생한다."
+      ],
+      "mnemonics": "타이로신 → DOPA·멜라닌 / 백색증 = 타이로시나아제 결핍 / PKU = 페닐알라닌 수산화효소, 알캅톤 = 호모겐티세이트 이산소화효소",
+      "questionIds": [
+        1032,
+        1279,
+        1484
+      ],
+      "summary": "타이로신에서 DOPA 및 멜라닌으로 이어지는 대사 경로와 백색증 등 주요 페닐알라닌-타이로신 대사 이상 질환의 결핍 효소를 정리한다.",
+      "title": "아미노산(타이로신) 대사와 관련 유전질환"
+    },
+    {
+      "category": "핵산 대사와 유전정보 전달",
+      "keyPoints": [
+        "**중증복합면역결핍증(SCID)**: 핵산(퓨린) 대사 효소인 **adenosine deaminase(ADA)** 결핍 시 림프구 감소로 SCID가 발생하며 치료받지 못하면 2세 이전에 사망할 수 있다. (HGPRT 결핍은 Lesch-Nyhan 증후군)",
+        "**DNA 복제(Replication)**: DNA 합성용 primer로 작용하는 짧은 **RNA 조각**을 합성하는 효소는 **primase**다. (helicase 이중나선 풀기, DNA gyrase 초나선 해소, DNA polymerase 신장, DNA ligase 연결)",
+        "**전사(Transcription)와 RNA 가공**: **RNA polymerase**는 진핵세포의 **핵(nucleus)**에서 활성을 나타낸다. 전사된 RNA에서 **intron을 제거하고 exon을 연결**하는 과정은 **splicing**이다. (cf. capping, polyadenylation)",
+        "**HIV 역전사**: RNA를 유전물질로 가지는 HIV(AIDS 유발)는 RNA로부터 DNA를 합성하기 위해 **역전사효소(Reverse transcriptase)**가 필요하다."
+      ],
+      "mnemonics": "SCID = ADA 결핍 / 복제 RNA 프라이머 = primase / RNA pol = 핵 / 인트론 제거 = splicing / HIV = 역전사효소",
+      "questionIds": [
+        784,
+        1280,
+        1281,
+        1483,
+        1488
+      ],
+      "summary": "핵산 분해 이상 질환(SCID), DNA 복제 시 RNA 프라이머 합성, 핵 내 RNA 전사 및 스플라이싱, HIV의 역전사효소 기전을 정리한다.",
+      "title": "핵산 대사(SCID)와 DNA 복제·전사·역전사"
+    },
+    {
+      "category": "유전자 발현 조절 기전",
+      "keyPoints": [
+        "**오페론(Operon)**: **원핵생물**에만 존재하는 단백질 합성(전사) 조절기구로 **프로모터(promoter)**, **작동유전자(operator)**, **구조유전자(structural genes)**로 구성된다.",
+        "**siRNA (small interfering RNA)**: **Dicer**에 의해 절단·활성화되는 짧은 RNA로, 표적 mRNA와 **염기서열이 완전히 일치**하여 **아르고노트(Argonaute, Ago)** 단백질이 slicer로서 표적 **mRNA를 절단**해 발현을 억제한다.",
+        "**miRNA (microRNA)**: **Drosha**와 **Dicer**에 의해 순차 가공된 후, **RISC**와 함께 표적 mRNA에 결합하여 유전자 발현을 조절한다."
+      ],
+      "mnemonics": "원핵 조절 = 오페론(프-작-구) / siRNA = Dicer+완전일치+Ago 절단 / miRNA = Drosha+Dicer+RISC",
+      "questionIds": [
+        1030,
+        1031,
+        1282
+      ],
+      "summary": "원핵생물 특유의 오페론 조절 구조와 진핵생물의 RNA 간섭 인자인 siRNA 및 miRNA의 생성·작용 기전 차이를 정리한다.",
+      "title": "유전자 발현 조절 (오페론과 siRNA·miRNA)"
+    }
+  ],
+  "explanations": {
+    "780": {
+      "answer": "4",
+      "explanation": "고콜레스테롤혈증 치료제인 스타틴계 약물은 콜레스테롤 생합성의 속도조절효소인 HMG-CoA reductase(④)를 경쟁적으로 억제한다."
+    },
+    "781": {
+      "answer": "4",
+      "explanation": "제시된 정답표 기준 정답은 ④번이나, 실제 생화학 기전상 금식 초기에는 인슐린 감소 및 글루카곤 증가로 cAMP-dependent PKA(⑤)가 활성화되어 glycogen synthase는 억제되고 glycogen phosphorylase는 활성화된다(④는 글리코겐 분해 효소 활성 억제로 반대로 기술되어 있어 문항 발문 또는 정답표 확인이 필요함)."
+    },
+    "782": {
+      "answer": "3",
+      "explanation": "헤모글로빈은 4차 구조를 가진 알로스테릭 단백질로서 양성적 협동성을 나타내므로 산소 결합 곡선이 쌍곡선이 아니라 S자형(sigmoidal curve)을 그린다. 반대로 단량체인 미오글로빈이 쌍곡선(hyperbolic curve)을 나타낸다."
+    },
+    "783": {
+      "answer": "4",
+      "explanation": "유당분해효소(lactase)가 결핍되어 우유 및 유제품 섭취 시 복부 팽창과 설사를 일으키는 질환은 유당불내증(lactose intolerance, ④)이며, 북유럽인보다 아시아와 아프리카계에서 흔하다."
+    },
+    "784": {
+      "answer": "1",
+      "explanation": "DNA 복제 시 DNA 중합효소가 신장을 시작할 수 있도록 짧은 RNA primer를 합성하는 효소는 primase(①)이다. DNA helicase는 이중나선을 풀고, DNA gyrase는 초나선을 해소하며, DNA ligase는 절편을 연결한다."
+    },
+    "1023": {
+      "answer": "4",
+      "explanation": "폰 기에르케병(①), 맥아들 증후군(②), 폼페병(③), 코리병(⑤)은 모두 글리코겐 대사 효소 결손에 의한 글리코겐 축적병이다. 반면 고셰병(Gaucher disease, ④)은 β-glucocerebrosidase 결핍으로 스핑고지질이 축적되는 지질 대사 이상 질환이다."
+    },
+    "1024": {
+      "answer": "5",
+      "explanation": "오탄당 인산 경로(Pentose Phosphate Pathway)를 통해 얻어지는 두 가지 핵심 생성물은 환원력인 NADPH와 핵산 합성에 쓰이는 ribose-5-phosphate(⑤)이다."
+    },
+    "1025": {
+      "answer": "3",
+      "explanation": "Valinomycin과 gramicidin A 같은 이온 운반체는 미토콘드리아 내막에 이온 통로를 형성해 양성자 기울기를 감소시킴으로써 전자전달과 ATP 합성의 동반작용을 풀어 산화적 인산화(③)를 억제한다."
+    },
+    "1026": {
+      "answer": "1",
+      "explanation": "저탄수화물-고지질 식단 지속 시 지방산 분해로 과도한 acetyl-CoA가 생성되지만 당질 부족으로 oxaloacetate가 고갈되어 TCA 회로로 들어가지 못하면, 간에서 β-hydroxybutyrate(①) 등 케톤체가 생성된다."
+    },
+    "1027": {
+      "answer": "2",
+      "explanation": "lovastatin, simvastatin 등 스타틴계 약물은 콜레스테롤 생합성 경로의 속도조절효소인 HMG-CoA reductase(②)를 억제하여 혈중 콜레스테롤을 낮춘다."
+    },
+    "1028": {
+      "answer": "3",
+      "explanation": "저해제가 기질과 다른 자리에 동시에 결합하여 활성부위를 변형시키는 경우는 비경쟁적 저해(noncompetitive inhibition)로, 기질과 경쟁하지 않으므로 기질 농도를 높여도 저해를 극복하기 어렵다(③). ①은 ES 복합체에만 결합하는 무경쟁적 저해, ②·⑤는 경쟁적 저해, ④는 비가역적 저해에 대한 설명이다."
+    },
+    "1029": {
+      "answer": "4",
+      "explanation": "헤모글로빈 β-사슬 6번째 아미노산인 글루탐산이 발린으로 치환되면 겸상적혈구빈혈증이 발생한다(④). H+ 증가는 산소 결합력을 낮추며(①), 산소 결합 곡선은 S자형(②)이고 4차 구조 단백질(③)이며, 태아 Hb F는 성인 Hb A보다 BPG와 약하게 결합해 산소 친화력이 높다(⑤)."
+    },
+    "1030": {
+      "answer": "4",
+      "explanation": "Dicer에 의해 절단되어 활성화되고, 표적 mRNA와 염기서열이 완전히 일치하여 Argonaute(Ago) 단백질이 mRNA를 직접 절단함으로써 발현을 억제하는 짧은 RNA는 siRNA(④)이다."
+    },
+    "1031": {
+      "answer": "3",
+      "explanation": "원핵생물에만 존재하며 프로모터(promoter), 작동유전자(operator), 구조유전자(structural genes)로 구성된 전사·단백질 합성 조절 단위는 오페론(operon, ③)이다."
+    },
+    "1032": {
+      "answer": "1",
+      "explanation": "백색증(albinism)은 타이로신으로부터 멜라닌을 합성하는 효소인 tyrosinase(①)의 결핍으로 발생한다. ②는 타이로신혈증 1형, ③은 페닐케톤뇨증, ④는 알캅톤뇨증, ⑤는 타이로신혈증 3형과 관련된다."
+    },
+    "1273": {
+      "answer": "2",
+      "explanation": "해당과정에서는 인산화, 이성화, 산화, 탈수 반응이 일어나며, 가인산 분해(phosphorolysis, ②)는 무기인산을 이용해 글리코겐을 분해하는 glycogen phosphorylase 반응으로 해당과정에서는 일어나지 않는다."
+    },
+    "1274": {
+      "answer": "5",
+      "explanation": "지방산 합성, 스테로이드 합성, 약물 대사, 글루타티온 환원에서 공통적으로 필요한 환원성 조효소는 NADPH이며, 이는 오탄당 인산 경로(pentose phosphate pathway, HMP shunt, ⑤)에서 생성된다."
+    },
+    "1275": {
+      "answer": "3",
+      "explanation": "괴혈병은 비타민 C(아스코르브산) 결핍으로 프롤린 수산화 효소 활성이 떨어져 콜라겐(Collagen, ③)의 삼중나선 구조가 정상적으로 안정화되지 못해 발생하는 질환이다."
+    },
+    "1276": {
+      "answer": "2",
+      "explanation": "겸상적혈구성 빈혈 환자의 헤모글로빈(HbS)은 정상 HbA β-사슬 6번 위치의 친수성 글루탐산(Glutamic acid)이 소수성인 발린(Valine, ②)으로 치환된 것이다."
+    },
+    "1277": {
+      "answer": "5",
+      "explanation": "sphingomyelinase 결핍으로 sphingomyelin이 축적되어 간·비장 비대와 신경변성을 유발하는 리소좀 축적병은 니만-피크병(Niemann-Pick disease, ⑤)이다."
+    },
+    "1278": {
+      "answer": "3",
+      "explanation": "스타틴계 약물은 HMG-CoA와 구조가 유사해 HMG-CoA reductase에 경쟁적 저해제로 결합하므로, 최대반응속도 Vmax에는 영향이 없고 기질에 대한 겉보기 Km은 증가한다(③)."
+    },
+    "1279": {
+      "answer": "2",
+      "explanation": "카테콜아민과 멜라닌 합성의 중간체인 L-DOPA는 아미노산인 타이로신(tyrosine, ②)에 수산기가 도입되어 생합성된다."
+    },
+    "1280": {
+      "answer": "3",
+      "explanation": "핵산 대사 효소인 adenosine deaminase(ADA, ③)가 결핍되면 dATP가 축적되어 림프구 증식이 저해되고, 이로 인해 중증복합면역결핍증(SCID)이 발병한다."
+    },
+    "1281": {
+      "answer": "3",
+      "explanation": "전사로 생성된 전구 mRNA(pre-mRNA)에서 비암호화 부위인 intron을 제거하고 암호화 부위인 exon을 서로 연결하는 전사 후 가공 반응은 splicing(③)이다."
+    },
+    "1282": {
+      "answer": "1",
+      "explanation": "핵 내 Drosha와 세포질 Dicer에 의해 순차적으로 가공된 뒤 RISC와 결합하여 표적 mRNA의 발현을 조절하는 비암호화 RNA는 miRNA(①)이다."
+    },
+    "1481": {
+      "answer": "4",
+      "explanation": "시트르산 회로(TCA cycle)의 중간물질에 해당하는 것은 숙신산(Succinate, ④)이다. Pyruvate(①)와 2-phosphoglycerate(⑤)는 해당과정, ornithine(②)과 citrulline(③)은 요소회로의 중간물질이다."
+    },
+    "1482": {
+      "answer": "5",
+      "explanation": "괴혈병은 아스코르브산 부족으로 prolyl hydroxylase 활성이 저하되어 콜라겐 입체구조가 약화되면서 피부 손상과 혈관 약화를 일으키는 질환이다. 이는 번역 후 수식 과정의 장애일 뿐 아미노산 서열인 단백질의 1차 구조 변화(⑤)와는 관련이 없다."
+    },
+    "1483": {
+      "answer": "1",
+      "explanation": "진핵세포에서 DNA를 주형으로 RNA를 합성하는 전사 효소인 RNA polymerase는 유전물질인 DNA가 존재하는 핵(①) 내에서 활성을 나타낸다."
+    },
+    "1484": {
+      "answer": "3",
+      "explanation": "제시된 문항의 지문 일부가 누락되어 정확한 질환명이 생략되어 있으나, 보기 중 아미노산 대사 효소 결함 질환(백색증, 알캅톤뇨증, 타이로신혈증 등)으로 생화학 기출에서 가장 빈번히 다루어지는 대상은 타이로신(tyrosine, ③)이다."
+    },
+    "1485": {
+      "answer": "2",
+      "explanation": "겸상적혈구성 빈혈(HbS)은 지문 일부가 생략되었으나 Q1276과 동일한 문항으로, 정상 HbA β-사슬 6번 위치의 글루탐산 잔기가 발린(valine, ②)으로 치환되어 발생한다."
+    },
+    "1486": {
+      "answer": "2",
+      "explanation": "리놀레산(Linoleic acid, ②)은 인체가 Δ9 위치 이후에 이중결합을 도입하는 효소를 가지지 못해 체내에서 생합성할 수 없는 필수지방산이다. 반면 oleic, palmitoleic, stearic, palmitic acid는 모두 체내 생합성이 가능하다."
+    },
+    "1487": {
+      "answer": "5",
+      "explanation": "테이-삭스병(Tay-Sachs disease)은 hexosaminidase A 결핍으로 GM2 강글리오시드가 축적되는 질환으로 옳게 연결되어 있다(⑤). Niemann-Pick은 sphingomyelinase 결핍, Lesch-Nyhan 증후군은 HGPRT 결핍, 용혈성 빈혈은 G6PD 등의 결핍과 관련된다."
+    },
+    "1488": {
+      "answer": "3",
+      "explanation": "RNA를 유전물질로 가지는 레트로바이러스인 HIV는 숙주세포 내에서 RNA를 주형으로 상보적 DNA를 합성하기 위해 역전사효소(Reverse transcriptase, ③)가 필수적이다."
+    }
+  }
+}

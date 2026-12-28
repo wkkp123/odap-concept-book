@@ -1,0 +1,255 @@
+{
+  "batchId": "lr_36",
+  "subject": "약품분석학",
+  "part": 4,
+  "totalParts": 5,
+  "concepts": [
+    {
+      "category": "약품분석학",
+      "keyPoints": [
+        "**농도의 정의 구분**: **퍼센트농도(w/w%)**는 용액 100 g 중 용질 g수, **몰농도(M)**는 용액 1 L 중 용질 mol수, **몰랄농도(m)**는 **용매 1 kg** 중 용질 mol수, **노르말농도(N)**는 용매가 아닌 **용액 1 L** 중 용질의 g당량수이다.",
+        "**진한 산의 몰농도(M) 및 몰랄농도(m) 환산**: 비중 $d(\\text{g/mL})$, 퍼센트농도 $P(\\text{w/w\\%})$, 분자량 $MW$일 때 $M = \\frac{10 \\times P \\times d}{MW}$이며, 몰랄농도 $m = \\frac{P / MW}{(100 - P) / 1000}$로 용매 질량(g)을 kg으로 환산해 구한다. (예: 37.0% HCl, $d=1.188$, $MW=36.46 \\implies M \\approx 12.1\\text{ M},\\ m \\approx 16.1\\text{ m}$)",
+        "**희석 공식**: 용액 희석 전후 용질의 몰수는 변하지 않으므로 **$M_1 V_1 = M_2 V_2$**를 적용하며, 가하는 물의 부피는 최종 부피 $V_2$에서 초기 부피 $V_1$을 뺀 값($V_2 - V_1$)이다.",
+        "**이온세기($I$) 계산**: **$I = \\frac{1}{2} \\sum C_i z_i^2$** ($C_i$: 각 이온의 몰농도, $z_i$: 이온의 전하량). 혼합 전해질 용액에서는 공통이온($\\text{SO}_4^{2-}$ 등)의 농도를 모두 합산하여 대입한다."
+      ],
+      "mnemonics": "몰랄만 용매(kg), 나머진 용액(L/g)! 이온세기는 1/2 시그마 Cz제곱!",
+      "questionIds": [
+        1647,
+        1648,
+        1655,
+        1893,
+        1895
+      ],
+      "summary": "약품분석학의 기초가 되는 각종 농도 표시법의 정확한 정의와 환산 공식, 용액의 희석 및 조제 계산, 전해질 혼합 용액의 이온세기 계산을 다룬다.",
+      "title": "용액의 농도 표시법, 희석 및 이온세기"
+    },
+    {
+      "category": "약품분석학",
+      "keyPoints": [
+        "**Henderson-Hasselbalch 식**: 일양성자성 약산 $\\text{HA}$의 완충용액에서 **$\\text{pH} = \\text{p}K_a + \\log \\frac{[\\text{A}^-]}{[\\text{HA}]}$**가 성립한다. (예: $\\text{p}K_a=5.0$, $\\text{pH}=6.00$이면 $[\\text{A}^-]:[\\text{HA}] = 10:1$)",
+        "**약산의 해리분율($\\alpha_1$)**: 전체 농도 중 짝염기($\\text{A}^-$) 형태로 해리된 분율은 **$\\alpha_1 = \\frac{[\\text{A}^-]}{[\\text{HA}]+[\\text{A}^-]} = \\frac{K_a}{[\\text{H}^+] + K_a}$**이다.",
+        "**양쪽성 염($\\text{NaHA}$)의 pH**: 이양성자성 산 $\\text{H}_2\\text{A}$의 중간염 $\\text{NaHA}$ 용액은 농도와 무관하게 근사적으로 **$[\\text{H}^+] = \\sqrt{K_{a1} K_{a2}}$**, 즉 **$\\text{pH} = \\frac{1}{2}(\\text{p}K_{a1} + \\text{p}K_{a2})$**로 계산한다.",
+        "**약산-강염기 염($\\text{NaAc}$)의 가수분해**: 짝염기 $\\text{Ac}^-$의 가수분해($K_h = \\frac{K_w}{K_a}$)로 염기성을 띠며, **$[\\text{OH}^-] = \\sqrt{\\frac{K_w}{K_a} C}$**이므로 수소이온 농도는 **$[\\text{H}^+] = \\sqrt{\\frac{K_w K_a}{C}}$**로 구한다."
+      ],
+      "mnemonics": "양쪽성 염 pH는 (pKa1+pKa2)/2, 약산-강염기 염 [H+]는 루트(Kw*Ka/C)!",
+      "questionIds": [
+        1406,
+        1407,
+        1650,
+        1657
+      ],
+      "summary": "완충용액의 짝염기/약산 비율, 약산의 해리분율, 양쪽성 염 및 약산-강염기 염의 가수분해 pH와 수소이온 농도 계산 원리를 정리한다.",
+      "title": "산-염기 평형, 완충용액 및 염의 가수분해"
+    },
+    {
+      "category": "약품분석학",
+      "keyPoints": [
+        "**공통이온효과와 $K_{sp}$ 지수 영향**: 난용성 염 $\\text{Ag}_2\\text{CrO}_4$의 용해도곱은 **$K_{sp} = [\\text{Ag}^+]^2[\\text{CrO}_4^{2-}]$**이다. 공통이온인 $\\text{AgNO}_3$를 가하면 $[\\text{CrO}_4^{2-}]$가 감소하며, 특히 $[\\text{Ag}^+]$는 **제곱**으로 작용하므로 같은 몰농도일 때 $\\text{K}_2\\text{CrO}_4$보다 $\\text{AgNO}_3$ 용액에서 용해도가 훨씬 작다. (반면 $\\text{HNO}_3$ 등 산을 가하면 $\\text{CrO}_4^{2-}$가 양성자화되어 용해도 증가)",
+        "**양쪽성 수산화물 $\\text{Pb(OH)}_2$의 염기 용해**: $\\text{Pb(OH)}_2 + \\text{OH}^- \\rightleftharpoons \\text{HPbO}_2^- + \\text{H}_2\\text{O}$ 반응에서 필요한 총 $\\text{KOH}$ 몰수는 **착이온($\\text{HPbO}_2^-$) 형성에 소비되는 $\\text{OH}^-$ 양**과 **평형 상태 유지에 필요한 유리 $\\text{OH}^-$ 양**($[\\text{OH}^-] = \\frac{K_w}{[\\text{H}^+]}$)을 합산하여 구한다.",
+        "**$\\text{H}_2\\text{S}$ 포화 용액의 분별침전**: 산성 용액에서는 $[\\text{S}^{2-}] = \\frac{[\\text{H}^+]^2[\\text{S}^{2-}]}{[\\text{H}^+]^2}$로 황화이온 농도가 조절된다. $Q_{sp} = [\\text{M}^{2+}][\\text{S}^{2-}] > K_{sp}$이면 침전되어 잔류 농도는 $\\frac{K_{sp}}{[\\text{S}^{2-}]}$가 되고, $Q_{sp} < K_{sp}$이면 침전되지 않고 초기 농도 그대로 남는다.",
+        "**침전의 용해 조건**: ① **약산의 난용성 염**은 그 약산보다 강한 산에 용해, ② **난용성 염기**는 강산에 용해, ③ **난용성 산**은 강염기에 용해, ④ **$\\text{Mg(OH)}_2$** 침전에 **$\\text{NH}_4\\text{Cl}$**을 가하면 $\\text{NH}_4^+$가 $\\text{OH}^-$와 결합해 $\\text{NH}_3$를 형성하므로 $\\text{OH}^-$ 농도가 감소하여 용해된다."
+      ],
+      "mnemonics": "Ag2CrO4는 Ag+ 제곱 효과로 AgNO3에서 최소 용해! Pb(OH)2는 반응 소비량+평형 잔존량 합산!",
+      "questionIds": [
+        1408,
+        1409,
+        1652,
+        1653,
+        1654
+      ],
+      "summary": "난용성 염의 용해도곱 평형에서 공통이온의 영향, 양쪽성 수산화물 용해 계산, 황화물의 분별침전 및 침전 용해의 일반 원리를 정리한다.",
+      "title": "용해도곱(Ksp), 공통이온효과 및 침전의 용해"
+    },
+    {
+      "category": "약품분석학",
+      "keyPoints": [
+        "**중화적정의 지시약 선택**: 약염기($\\text{NH}_3$)를 강산($\\text{HCl}$)으로 적정하면 당량점이 약산성이므로 **M.O.(메틸오렌지)**를 사용한다. 인산($\\text{H}_3\\text{PO}_4$)을 **제1당량점**($\\text{H}_2\\text{PO}_4^-$, $\\text{pH}\\approx 4.6$)까지 중화할 때도 **M.O.**가 적합하다. (제2당량점은 P.P. 또는 T.P.)",
+        "**$\\text{NaOH}$ 표준액의 표정용 시약**: 알칼리 표정에는 산성 1차 표준물질인 **프탈산수소칼륨($\\text{C}_6\\text{H}_4(\\text{COOK})\\text{COOH}$)**, **설파민산($\\text{HOSO}_2\\text{NH}_2$)**, **옥살산($\\text{H}_2\\text{C}_2\\text{O}_4\\cdot 2\\text{H}_2\\text{O}$)** 및 이미 표정된 **$\\text{HCl}$ 표준액**이 사용되며, 약염기인 **$\\text{KHCO}_3$**는 산 표준액 표정용이므로 부적합하다.",
+        "**$\\text{NaOH} + \\text{Na}_2\\text{CO}_3$ 혼합알칼리 적정**: ① **Winkler법**에서는 별도 시료에 M.O.로 총 알칼리($\\text{NaOH}+\\text{Na}_2\\text{CO}_3$)를 적정하고, 다른 시료에 $\\text{BaCl}_2$를 가해 $\\text{BaCO}_3$ 침전 후 P.P.로 $\\text{NaOH}$만 적정하므로 $\\text{Na}_2\\text{CO}_3$ 전량(2당량) 소비량은 **(M.O. 소비량 $-$ P.P. 소비량)**이다($\\text{Na}_2\\text{CO}_3$ $1\\text{ eq} = 106/2 = 53\\text{ g}$). ② **Warder법**으로 P.P. 무색까지 적정 후 계속 M.O. 등적색까지 적정하면 최종적으로 **$\\text{Na}_2\\text{CO}_3$과 $\\text{NaOH}$ 전부**가 중화된다.",
+        "**중화적정 당량 계산**: **$N_1 V_1 = N_2 V_2$**를 이용하며, 2가산인 $\\text{H}_2\\text{SO}_4$의 노르말농도는 몰농도의 2배($N = 2M$)임을 주의한다."
+      ],
+      "mnemonics": "NH3+HCl·인산 1당량점은 산성 변색 M.O.! Winkler법은 M.O.-P.P. 차이에 당량 53g!",
+      "questionIds": [
+        1410,
+        1411,
+        1412,
+        1651,
+        1656,
+        1894
+      ],
+      "summary": "중화적정의 당량점 pH에 따른 지시약 선택, NaOH 표정 시약, Winkler법 및 연속지시약법에 의한 혼합알칼리 정량, 당량 부피 계산을 다룬다.",
+      "title": "중화적정(지시약, 표정, 혼합알칼리 및 당량 계산)"
+    },
+    {
+      "category": "약품분석학",
+      "keyPoints": [
+        "**$\\text{AgNO}_3$ 표준액 표정**: 은적정에 쓰이는 $\\text{AgNO}_3$ 표준액을 표정할 때 1차 표준물질로 고순도 **$\\text{NaCl}$**을 사용한다.",
+        "**Mohr법(모어법)**: **$\\text{AgNO}_3$** 표준액과 **$\\text{K}_2\\text{CrO}_4$** 지시약을 이용해 중성~약염기성($\\text{pH } 6.5\\sim 10$)에서 $\\text{Cl}^-, \\text{Br}^-, \\text{CN}^-$을 직접적정한다. 단, **$\\text{KI}$($\\text{I}^-$)**나 $\\text{SCN}^-$은 침전에 지시약이 강하게 흡착되어 종말점이 불명확하므로 적정할 수 없다.",
+        "**Volhard법(볼하드법)**: **$\\text{NH}_4\\text{SCN}$(또는 $\\text{KSCN}$)** 표준액과 **$\\text{NH}_4\\text{Fe(SO}_4)_2$($\\text{Fe}^{3+}$)** 지시약을 사용하여 **$\\text{HNO}_3$ 산성**($\\text{NaOH}$ 등 알칼리성 불가)에서 적정(직접 또는 과량 $\\text{AgNO}_3$ 후 역적정)한다. 종말점의 적갈색 변색성분은 **$\\text{Fe[Fe(SCN)}_6]$**이다.",
+        "**Fajans법(파잔스법)**: 침전 표면의 전하 변화에 따른 **흡착지시약**을 사용하며, **중성**에서 **$\\text{Cl}^-$**을 $0.1\\text{ M-AgNO}_3$로 적정할 때는 **fluorescein**을 사용한다. (eosine은 약산성에서 $\\text{Br}^-, \\text{I}^-$ 적정용)"
+      ],
+      "mnemonics": "모어는 K2CrO4·중성·I-불가, 볼하드는 NH4SCN·강산성·Fe[Fe(SCN)6], 파잔스 중성 Cl-은 플루오레세인!",
+      "questionIds": [
+        1413,
+        1414,
+        1644,
+        1645,
+        1646
+      ],
+      "summary": "침전적정법(Mohr법, Volhard법, Fajans법)의 표준액, 지시약, 액성 조건, 변색성분 및 적용 가능한 할로겐 이온의 차이를 비교 정리한다.",
+      "title": "침전적정법(Mohr법, Volhard법, Fajans법) 비교"
+    },
+    {
+      "category": "약품분석학",
+      "keyPoints": [
+        "**EDTA 1차 표준물질 및 몰비**: EDTA와 금속이온은 항상 **1 : 1 몰비**로 반응하며, $0.1\\text{ M-EDTA}$ 표준액의 표정을 위한 대표적인 1차 표준물질은 **금속아연($\\text{Zn}$)**과 탄산칼슘($\\text{CaCO}_3$)이다.",
+        "**물의 총경도 정량**: $\\text{pH } 10$($\\text{NH}_3\\text{-NH}_4\\text{Cl}$ 완충액)에서 **EBT** 지시약으로 적정할 때, $0.01\\text{ M EDTA}$ 표준액 $1\\text{ mL}$($0.01\\text{ mmol}$)에 대응하는 $\\text{CaCO}_3$($MW=100$)의 양은 **$1\\text{ mg}$**이다.",
+        "**조건생성상수($K'_{MY}$)**: **겉보기안정도상수**와 같은 의미이며, 금속과 EDTA의 실제 착물 형성 정도를 나타낸다. EDTA의 해리도는 **pH**에 따라 크게 변하고 금속이온은 **보조리간드**($\\text{NH}_3$ 등)와 부반응을 하므로 둘 다의 영향을 받으나, **지시약**의 영향은 받지 않는다."
+      ],
+      "mnemonics": "0.01M EDTA 1mL = CaCO3 1mg! 표정은 금속아연! 조건생성상수는 pH·보조리간드 영향(지시약 X)!",
+      "questionIds": [
+        1415,
+        1416,
+        1658
+      ],
+      "summary": "EDTA 킬레이트 적정의 1차 표준물질, 물의 경도 정량 당량 관계, 조건생성상수(겉보기안정도상수)에 영향을 미치는 요인을 정리한다.",
+      "title": "킬레이트(EDTA) 적정과 조건생성상수"
+    },
+    {
+      "category": "약품분석학",
+      "keyPoints": [
+        "**$\\text{KMnO}_4$ 표준액의 표정**: $0.1\\text{ M-KMnO}_4$ 표준액의 1차 표준물질로 **$\\text{Na}_2\\text{C}_2\\text{O}_4$(옥살산나트륨)**를 사용하며, 초기 반응속도가 느리므로 황산 산성에서 **55 ~ 60℃**로 가온하여 적정한다. (옥살산 수화물 $\\text{H}_2\\text{C}_2\\text{O}_4\\cdot 2\\text{H}_2\\text{O}$은 결정수 불안정으로 부적합)",
+        "**과망간산칼륨 산화환원 당량 관계**: 산성 용액에서 $\\text{MnO}_4^- + 8\\text{H}^+ + 5e^- \\to \\text{Mn}^{2+} + 4\\text{H}_2\\text{O}$로 **$n=5$**($0.1\\text{ M} = 0.5\\text{ N}$)이다. $\\text{C}_2\\text{O}_4^{2-} \\to 2\\text{CO}_2 + 2e^-$($n=2$) 등과의 반응 시 몰비 **$2\\text{MnO}_4^- : 5\\text{C}_2\\text{O}_4^{2-}$**를 이용해 $n_1 M_1 V_1 = n_2 M_2 V_2$로 부피를 계산한다."
+      ],
+      "mnemonics": "KMnO4 표정은 옥살산나트륨(Na2C2O4) 55~60℃! KMnO4(5e-) : 옥살산(2e-) = 2 : 5!",
+      "questionIds": [
+        1417,
+        1649
+      ],
+      "summary": "과망간산칼륨(KMnO4) 산화환원 적정의 1차 표준물질 및 적정 온도 조건과 전자이동수(n=5)에 따른 당량 계산을 다룬다.",
+      "title": "산화환원(KMnO4) 적정 및 표정 조건"
+    }
+  ],
+  "explanations": {
+    "1406": {
+      "answer": "2",
+      "explanation": "Henderson-Hasselbalch 식 $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{A}^-]}{[\\text{HA}]}$에 대입하면 $6.00 = 5.0 + \\log\\frac{[\\text{A}^-]}{[\\text{HA}]}$이다. 따라서 $\\log\\frac{[\\text{A}^-]}{[\\text{HA}]} = 1.0$이므로 $[\\text{A}^-]:[\\text{HA}] = 10:1$이다."
+    },
+    "1407": {
+      "answer": "3",
+      "explanation": "양쪽성 염 $\\text{NaHA}$ 용액의 $\\text{pH}$는 근사적으로 $\\frac{1}{2}(\\text{p}K_{a1} + \\text{p}K_{a2})$로 계산한다. $K_{a1} = 1\\times 10^{-4}$($\\text{p}K_{a1}=4$), $K_{a2} = 1\\times 10^{-8}$($\\text{p}K_{a2}=8$)이므로 $\\text{pH} = \\frac{4+8}{2} = 6$이다. (⑤가 8인 선지 구성상 4, 5, 6, 7, 8 순의 ③에 해당)"
+    },
+    "1408": {
+      "answer": "4",
+      "explanation": "$\\text{Ag}_2\\text{CrO}_4$의 $K_{sp} = [\\text{Ag}^+]^2[\\text{CrO}_4^{2-}]$에서 $[\\text{Ag}^+]$는 제곱으로 작용하므로 공통이온 $\\text{Ag}^+$가 $\\text{CrO}_4^{2-}$보다 용해도 감소 효과가 훨씬 크다. $1.0\\text{ M AgNO}_3$에서는 $s = K_{sp}$로, $1.0\\text{ M K}_2\\text{CrO}_4$($s = \\sqrt{K_{sp}/4}$)나 $0.1\\text{ M AgNO}_3$($s = 100 K_{sp}$)보다 용해도가 가장 작다."
+    },
+    "1409": {
+      "answer": "2",
+      "explanation": "$\\text{Pb(OH)}_2(s) + \\text{OH}^- \\rightleftharpoons \\text{HPbO}_2^- + \\text{H}_2\\text{O}$에서 $0.1\\text{ mol}$을 $1\\text{ L}$로 녹이면 $[\\text{HPbO}_2^-] = 0.1\\text{ M}$이 되며, 이때 반응 소비량으로 $0.1\\text{ mol}$의 $\\text{OH}^-$가 필요하다. 또한 $[\\text{H}^+][\\text{HPbO}_2^-] = 5\\times 10^{-15}$에서 $[\\text{H}^+] = 5\\times 10^{-14}\\text{ M}$이므로 평형 잔존 $[\\text{OH}^-] = \\frac{10^{-14}}{5\\times 10^{-14}} = 0.2\\text{ M}$($0.2\\text{ mol}$)이 필요해 총 $\\text{KOH}$는 $0.1 + 0.2 = 0.3\\text{ M}$($0.3\\text{ mol}$)이다."
+    },
+    "1410": {
+      "answer": "2",
+      "explanation": "약염기($\\text{NH}_3$)를 강산($\\text{HCl}$)으로 중화적정하면 당량점에서 $\\text{NH}_4\\text{Cl}$이 생성되어 용액이 약산성($\\text{pH}\\approx 5.3$)을 띤다. 따라서 산성 영역($\\text{pH } 3.1\\sim 4.4$)에서 변색하는 M.O.(메틸오렌지)가 가장 적합하다."
+    },
+    "1411": {
+      "answer": "5",
+      "explanation": "$\\text{NaOH}$ 표준액 표정에는 산성 1차 표준물질인 설파민산($\\text{HOSO}_2\\text{NH}_2$), 프탈산수소칼륨(KHP), 옥살산($\\text{H}_2\\text{C}_2\\text{O}_4\\cdot 2\\text{H}_2\\text{O}$) 또는 factor가 알려진 $\\text{HCl}$ 표준액을 사용한다. $\\text{KHCO}_3$는 약염기이므로 산 표준액($\\text{HCl}$, $\\text{H}_2\\text{SO}_4$) 표정에 쓰이며 $\\text{NaOH}$ 표정용으로 적합하지 않다."
+    },
+    "1412": {
+      "answer": "2",
+      "explanation": "Winkler법에서 M.O. 소비량($90\\text{ mL}$)은 $\\text{NaOH}+\\text{Na}_2\\text{CO}_3$ 총량, $\\text{BaCl}_2$ 첨가 후 P.P. 소비량($50\\text{ mL}$)은 $\\text{NaOH}$ 단독량이므로 $\\text{Na}_2\\text{CO}_3$ 전량에 소비된 $1\\text{ M-HCl}$은 $90 - 50 = 40\\text{ mL}$이다. $\\text{Na}_2\\text{CO}_3$은 2가염기(당량 $106.0/2 = 53.0$)이므로 질량은 $0.04\\text{ L} \\times 1\\text{ eq/L} \\times 53.0\\text{ g/eq} = 2.12\\text{ g}$이며, 시료 $100\\text{ mL}$ 중 $2.12\\text{ w/v\\%}$이다."
+    },
+    "1413": {
+      "answer": "2",
+      "explanation": "은적정에 사용하는 $\\text{AgNO}_3$ 표준액을 조제·표정할 때는 순도가 높고 건조하여 무게를 정확히 달 수 있는 1차 표준물질인 $\\text{NaCl}$을 사용한다. $\\text{HCl}$은 휘발성 액체, $\\text{NH}_4\\text{SCN}$은 흡습성, $\\text{K}_2\\text{CrO}_4$는 Mohr법 지시약이다."
+    },
+    "1414": {
+      "answer": "3",
+      "explanation": "$\\text{NH}_4\\text{SCN}$(또는 $\\text{KSCN}$)을 표준액으로 하고 철명반($\\text{Fe}^{3+}$)을 지시약으로 하여 질산 산성에서 적정하는 침전적정법은 Volhard법이다. Mohr법과 Liebig법은 $\\text{AgNO}_3$를 표준액으로 사용한다."
+    },
+    "1415": {
+      "answer": "2",
+      "explanation": "EDTA와 $\\text{Ca}^{2+}$($\\text{CaCO}_3$)는 1:1 몰비로 반응한다. $0.01\\text{ M EDTA } 1\\text{ mL}$는 $0.01\\text{ mmol}$($10^{-5}\\text{ mol}$)이므로 대응하는 $\\text{CaCO}_3$($MW=100$)의 질량은 $10^{-5}\\text{ mol} \\times 100\\text{ g/mol} = 10^{-3}\\text{ g} = 1\\text{ mg}$이다."
+    },
+    "1416": {
+      "answer": "2",
+      "explanation": "$0.1\\text{ M-EDTA}$ 표준용액을 표정할 때 가장 널리 사용되는 1차 표준물질은 순수한 금속아연($\\text{Zn}$) 또는 $\\text{CaCO}_3$이다. 옥살산은 $\\text{NaOH}$·$\\text{KMnO}_4$ 표정에, 염화나트륨은 $\\text{AgNO}_3$ 표정에 사용된다."
+    },
+    "1417": {
+      "answer": "3",
+      "explanation": "문항 원문 일부가 누락되었으나 선지 구성($10, 20, 25, 30, 50\\text{ mL}$)상 대표적인 $\\text{KMnO}_4$ 적정 대상인 $0.1\\text{ M}$ 옥살산/옥살산나트륨($n=2$) 또는 $\\text{H}_2\\text{O}_2$ 기준일 때 $5 \\times 0.1\\text{ M} \\times 10\\text{ mL} = 2 \\times 0.1\\text{ M} \\times V$에서 $V = 25\\text{ mL}$(3번)가 된다. (단, $0.1\\text{ M Fe}^{2+}$ 등 $n=1$ 또는 $0.1\\text{ N}$ 용액 기준이라면 $50\\text{ mL}$에 해당한다.)"
+    },
+    "1644": {
+      "answer": "3",
+      "explanation": "Fajans법에서 중성~약염기성($\\text{pH } 7\\sim 10$) 조건으로 $\\text{Cl}^-$을 $\\text{AgNO}_3$로 적정할 때 사용하는 흡착지시약은 fluorescein이다. eosine은 약산성에서 $\\text{Br}^-, \\text{I}^-, \\text{SCN}^-$ 적정에 사용되며 $\\text{Cl}^-$에는 부적합하다."
+    },
+    "1645": {
+      "answer": "4",
+      "explanation": "Volhard법에서 과량의 $\\text{SCN}^-$이 지시약 $\\text{Fe}^{3+}$과 반응하여 생성되는 적갈색 변색성분은 $\\text{Fe[Fe(SCN)}_6]$이다. ① $\\text{NH}_4\\text{Fe(SO}_4)_2$는 $\\text{SCN}^-$ 적정용 지시약이며, ② Volhard법은 $\\text{NaOH}$가 아닌 $\\text{HNO}_3$ 산성에서, ③ 표준액은 $\\text{NH}_4\\text{SCN}$을 사용한다."
+    },
+    "1646": {
+      "answer": "4",
+      "explanation": "$\\text{KI}$($\\text{I}^-$)와 $\\text{SCN}^-$은 생성된 침전($\\text{AgI}$, $\\text{AgSCN}$)이 지시약인 $\\text{CrO}_4^{2-}$ 이온을 강하게 흡착하여 종말점 판정이 부정확해지므로 Mohr법으로 적정하기 적당하지 않다. $\\text{Cl}^-, \\text{Br}^-, \\text{CN}^-$ 등은 Mohr법 적용이 가능하다."
+    },
+    "1647": {
+      "answer": "2",
+      "explanation": "희석 공식 $M_1 V_1 = M_2 V_2$에 따라 $0.3 \\times 120 = 0.2 \\times (120 + x)$이다. $36 = 24 + 0.2x$에서 가해야 할 물의 양 $x = 60\\text{ mL}$이다."
+    },
+    "1648": {
+      "answer": "1",
+      "explanation": "퍼센트농도(w/w%), 몰랄농도(용매 1 kg 기준), 몰농도(용액 1 L 기준) 설명은 모두 옳다. 라의 노르말농도(N)는 '용매 1 L 중 용질의 몰수'가 아니라 '용액 1 L 중 용질의 g당량수'이므로 틀렸다."
+    },
+    "1649": {
+      "answer": "1",
+      "explanation": "$0.1\\text{ M-KMnO}_4$ 표준액은 일차표준물질로 $\\text{Na}_2\\text{C}_2\\text{O}_4$(옥살산나트륨)를 사용하며, 초기 반응속도가 느리므로 황산 산성에서 $55\\sim 60^\\circ\\text{C}$로 가온하여 표정한다. $\\text{H}_2\\text{C}_2\\text{O}_4\\cdot 2\\text{H}_2\\text{O}$은 결정수 때문에 부적합하다."
+    },
+    "1650": {
+      "answer": "4",
+      "explanation": "$\\text{pH}=9$이므로 $[\\text{H}^+] = 10^{-9}\\text{ M}$이고, 해리분율 $\\alpha_1 = \\frac{K_a}{[\\text{H}^+] + K_a} = \\frac{1.0\\times 10^{-10}}{10^{-9} + 1.0\\times 10^{-10}} = \\frac{1}{11} \\approx 0.091$($9.1\\%$)이다. (원문 선지가 누락되었으나 정답표 4에 해당한다.)"
+    },
+    "1651": {
+      "answer": "3",
+      "explanation": "P.P. 종말점까지 적정하면 $\\text{NaOH}$ 전량과 $\\text{Na}_2\\text{CO}_3$의 제1당량점($\\text{HCO}_3^-$)까지 중화되고, 계속 M.O.로 적정하면 남은 $\\text{HCO}_3^-$가 $\\text{H}_2\\text{CO}_3$로 완전히 중화된다. 따라서 적정 종료 시 $\\text{Na}_2\\text{CO}_3$과 $\\text{NaOH}$ 전부가 중화된다."
+    },
+    "1652": {
+      "answer": "4",
+      "explanation": "$[\\text{H}^+] = 0.1\\text{ M}$이므로 $[\\text{S}^{2-}] = \\frac{1\\times 10^{-23}}{(0.1)^2} = 10^{-21}\\text{ M}$이다. $\\text{CuS}$는 $Q_{sp} = 10^{-3}\\times 10^{-21} = 10^{-24} > K_{sp}(10^{-43})$로 침전되어 $[\\text{Cu}^{2+}] = \\frac{10^{-43}}{10^{-21}} = 1.0\\times 10^{-22}\\text{ M}$만 남고, $\\text{ZnS}$는 $Q_{sp} = 10^{-24} < K_{sp}(10^{-23})$로 침전되지 않아 $[\\text{Zn}^{2+}] = 1.0\\times 10^{-3}\\text{ M}$이 그대로 남는다."
+    },
+    "1653": {
+      "answer": "5",
+      "explanation": "약산의 난용성염은 더 강한 산에, 난용성 염기는 강산에, 난용성 산은 강염기에 각각 용해된다. 또한 $\\text{Mg(OH)}_2$ 침전에 $\\text{NH}_4\\text{Cl}$을 가하면 $\\text{NH}_4^+$가 $\\text{OH}^-$를 소모시켜 침전이 용해되므로 가, 나, 다, 라 모두 옳다."
+    },
+    "1654": {
+      "answer": "5",
+      "explanation": "$\\text{Ag}_2\\text{CrO}_4$ 포화용액에 공통이온인 $\\text{Ag}^+$($\\text{AgNO}_3$)를 첨가하면 용해도곱 평형이 침전 생성 쪽으로 이동하여 $\\text{CrO}_4^{2-}$의 농도가 감소한다. 이는 공통이온의 영향(공통이온효과)으로 설명된다."
+    },
+    "1655": {
+      "answer": "4",
+      "explanation": "용액 $1\\text{ L}$($1188\\text{ g}$) 중 $\\text{HCl}$ 질량은 $1188 \\times 0.37 = 439.56\\text{ g}$이므로 몰농도 $M = \\frac{439.56}{36.46} \\approx 12.1\\text{ M}$이다. 또한 용액 $100\\text{ g}$ 중 용질 $37.0\\text{ g}$, 용매 $63.0\\text{ g}$($0.063\\text{ kg}$)이므로 몰랄농도 $m = \\frac{37.0/36.46}{0.063} \\approx 16.1\\text{ m}$이다."
+    },
+    "1656": {
+      "answer": "3",
+      "explanation": "인산($\\text{H}_3\\text{PO}_4$)의 제1당량점($\\text{NaH}_2\\text{PO}_4$)은 $\\text{pH} \\approx \\frac{\\text{p}K_{a1}+\\text{p}K_{a2}}{2} \\approx 4.6$의 산성이므로 산성 변색 지시약인 M.O.(메틸오렌지)가 적합하다. (제2당량점은 P.P. 또는 T.P. 사용)"
+    },
+    "1657": {
+      "answer": "2",
+      "explanation": "$\\text{NaAc}$은 약산($\\text{HAc}$)과 강염기의 염이므로 가수분해에 의해 $[\\text{H}^+] = \\sqrt{\\frac{K_w K_a}{C}} = \\sqrt{\\frac{1.0\\times 10^{-14} \\times 1.8\\times 10^{-5}}{0.25}} = \\sqrt{7.2\\times 10^{-19}} \\approx 8.49\\times 10^{-10}\\text{ M}$이다. (원문 선지가 누락되었으나 정답표 2에 해당한다.)"
+    },
+    "1658": {
+      "answer": "2",
+      "explanation": "조건생성상수(겉보기안정도상수)는 EDTA의 해리에 영향을 주는 pH와 금속이온과 경쟁하는 보조리간드의 영향을 받는다. 지시약과는 무관하며 pH에 무관하다는 나 보기는 틀렸다."
+    },
+    "1893": {
+      "answer": "4",
+      "explanation": "$0.5\\text{ M H}_2\\text{SO}_4\\ 500\\text{ mL}$에 필요한 황산은 $0.25\\text{ mol}$($24.5\\text{ g}$)이다. 진한 황산($98\\%,\\ d=2\\text{ g/mL}$)의 몰농도는 $\\frac{10\\times 98\\times 2}{98} = 20\\text{ M}$이므로 필요한 부피는 $\\frac{0.25\\text{ mol}}{20\\text{ mol/L}} = 12.5\\text{ mL}$이다."
+    },
+    "1894": {
+      "answer": "4",
+      "explanation": "$\\text{H}_2\\text{SO}_4$은 2가산이므로 $0.2\\text{ M H}_2\\text{SO}_4 = 0.4\\text{ N}$이다. 당량 관계 $N_1 V_1 = N_2 V_2$에 따라 $0.4 \\times 100 = 0.1 \\times V_2$이므로 필요한 $0.1\\text{ M NaOH}$($0.1\\text{ N}$)는 $400\\text{ mL}$이다."
+    },
+    "1895": {
+      "answer": "2",
+      "explanation": "$1\\text{ L}$ 중 $\\text{K}_2\\text{SO}_4$($0.1\\text{ M}$)에서 $\\text{K}^+$ $0.2\\text{ M}$($z=1$), $\\text{SO}_4^{2-}$ $0.1\\text{ M}$($z=-2$)이, $\\text{CuSO}_4$($0.1\\text{ M}$)에서 $\\text{Cu}^{2+}$ $0.1\\text{ M}$($z=2$), $\\text{SO}_4^{2-}$ $0.1\\text{ M}$($z=-2$)이 생성된다. 총 $[\\text{SO}_4^{2-}]=0.2\\text{ M}$이므로 이온세기 $I = \\frac{1}{2}[0.2(1)^2 + 0.1(2)^2 + 0.2(-2)^2] = \\frac{1.4}{2} = 0.7$이다."
+    }
+  }
+}

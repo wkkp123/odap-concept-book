@@ -1,0 +1,263 @@
+{
+  "batchId": "lr_63",
+  "subject": "생화학",
+  "part": 1,
+  "totalParts": 3,
+  "concepts": [
+    {
+      "category": "탄수화물 대사",
+      "keyPoints": [
+        "**해당과정(Glycolysis) ATP 소모 단계(투자 단계)**: ① **Glucose → Glucose-6-phosphate** (Hexokinase/Glucokinase, ATP 1분자 소모), ② **Fructose-6-phosphate → Fructose-1,6-bisphosphate** (Phosphofructokinase-1, ATP 1분자 소모)이다.",
+        "**해당과정 비가역 조절 효소 3종**: **Hexokinase(Glucokinase)**, **Phosphofructokinase-1(PFK-1)**, **Pyruvate kinase(PK)**이며, Aldolase·Phosphoglycerate kinase·Phosphoglycerate mutase·Enolase·Triose phosphate isomerase·Phosphoglucose isomerase는 가역 단계 효소다.",
+        "**해당과정 반응 유형 vs 비해당과정 반응**: 해당과정에서는 **인산화(phosphorylation)**, **이성화(isomerization)**, **산화(oxidation, GAPDH)**, **탈수(dehydration, Enolase)**가 일어나지만, **가인산분해(phosphorolysis)**는 글리코겐 분해(glycogen phosphorylase) 과정의 반응이므로 해당과정에서 일어나지 않는다.",
+        "**포도당 완전 산화 최대 ATP 수율 (1 NADH = 2.5 ATP, 1 FADH2 = 1.5 ATP 기준)**: 세포질 NADH를 미토콘드리아로 전달하는 셔틀에 따라 다르다. **글리세롤-인산 셔틀(glycerol-3-phosphate shuttle)** 이용 시 세포질 NADH 2분자가 FADH2로 전환되어 **총 30 ATP**(구 교과서 3/2 환산 기준 36 ATP)를 생성하며, **말산-아스파르트산 셔틀(malate-aspartate shuttle)** 이용 시 **총 32 ATP**(구 기준 38 ATP)를 생성한다.",
+        "**렉틴(Lectin)**: 세포 간 인지, 신호전달 및 부착에 관여하는 단백질로, 생리활성은 **탄수화물(당쇄)**과의 특이적 결합에 기인한다."
+      ],
+      "mnemonics": "해당과정 비가역 효소: '헥피파(Hexokinase - PFK-1 - Pyruvate kinase)' / ATP 소모는 '헥·피(1단계·3단계)' 2번, 가인산분해는 글리코겐 분해 전용! / 셔틀 ATP: '글30·말32(글리세롤 30, 말산 32)'",
+      "questionIds": [
+        76,
+        77,
+        298,
+        526,
+        775,
+        300
+      ],
+      "summary": "세포질에서 일어나는 해당과정의 반응 유형, ATP 소모 및 비가역 조절 단계, 전자전달 셔틀에 따른 포도당 완전 산화의 최대 ATP 수율, 탄수화물 결합 단백질인 렉틴의 기능을 정리한다.",
+      "title": "해당과정 조절·ATP 수율 및 렉틴의 탄수화물 결합"
+    },
+    {
+      "category": "아미노산·비타민 대사",
+      "keyPoints": [
+        "**아미노산 곁사슬(R기) 분류**: **Ser(세린)**, Thr, Cys, Asn, Gln, Tyr는 **전기적 중성(비전하) 극성** 곁사슬을 가진다. 반면 Phe·Gly·Ala·Val·Leu·Ile·Pro·Met·Trp는 **비극성(소수성)**, Asp·Glu는 **극성 음전하(산성)**, Lys·Arg·His는 **극성 양전하(염기성)**이다.",
+        "**필수 아미노산 9종 vs 비필수 아미노산**: 체내 합성이 안 되어 식이로 섭취해야 하는 필수 아미노산은 **Thr, Val, Leu, Ile, Lys, Met, Phe, Trp, His**(성장기)이며, **Alanine(알라닌)**·Gly·Ser·Asp·Glu 등은 비필수 아미노산이다.",
+        "**페닐알라닌-타이로신 대사 이상 질환**: **페닐케톤뇨증(PKU)**은 Phenylalanine hydroxylase 결핍으로 발생하며, **백색증(Albinism)**은 **타이로신(tyrosine)**으로부터 멜라닌을 합성하는 tyrosinase 결핍으로, **타이로신혈증(Tyrosinemia)**은 페닐알라닌→타이로신 분해 경로 효소 결핍으로, **알캅톤뇨증(Alkaptonuria)**은 homogentisate oxidase 결핍으로 발생한다. (참고: **단풍당밀뇨증(MSUD)**은 분지쇄 아미노산 Val·Leu·Ile 대사 이상)",
+        "**호모시스틴뇨증(Homocystinuria)**: 메티오닌으로부터 **시스테인(cysteine)**을 생성할 때 관여하는 **cystathionine β-synthase** 결핍으로 혈중 **메티오닌(Met)**과 **호모시스틴(homocystine)**이 증가하는 황 함유 아미노산 대사 장애다.",
+        "**콜라겐 수산화와 비타민 C(아스코브산)**: **prolyl hydroxylase**가 콜라겐의 프롤린을 수산화할 때 조효소로 **아스코브산(비타민 C)**이 필수적이며, 결핍 시 콜라겐 삼중나선의 수소결합이 약해져 피부·혈관 출혈을 일으키는 **괴혈병(scurvy)**이 발생한다.",
+        "**산화환원 보조효소 NAD+와 FAD**: **NAD+/NADP+**는 **니아신(niacin, 비타민 B3)**으로부터, **FAD/FMN**은 **리보플라빈(riboflavin, 비타민 B2)**으로부터 합성된다. (참고: Thiamine B1→TPP, Pantothenic acid B5→CoA, Biotin B7→카르복실화 반응)"
+      ],
+      "mnemonics": "필수 아미노산 9종: '트발류이 라메페트히(Thr·Val·Leu·Ile·Lys·Met·Phe·Trp·His)' / 비타민-조효소: '리(B2)→FAD, 니(B3)→NAD+' / 괴혈병 = 비타민 C 부족 → Prolyl hydroxylase 저하",
+      "questionIds": [
+        78,
+        532,
+        85,
+        303,
+        779,
+        530,
+        535
+      ],
+      "summary": "아미노산의 극성·필수 여부 분류, 페닐알라닌·타이로신 및 함황 아미노산 대사 이상 질환, 콜라겐 합성과 비타민 C, NAD+/FAD 전구체 비타민을 정리한다.",
+      "title": "아미노산 분류·대사 질환 및 비타민 보조효소"
+    },
+    {
+      "category": "단백질 및 효소학",
+      "keyPoints": [
+        "**샤페론(Chaperone)**: 새로 합성되거나 변성된 단백질의 **올바른 접힘(folding) 및 풀림(unfolding)**을 돕고, 다른 단백질과 부적절하게 결합·응집되는 것을 막아주는 단백질이다. (참고: amyloid β, tau, prion은 잘못 접혀 병적 응집체를 형성하는 단백질)",
+        "**미카엘리스-멘텐(Michaelis-Menten) 반응속도식**: $V_0 = \\frac{V_{\\max}[S]}{K_m + [S]}$ 이며, $V_0$는 초기속도, $V_{\\max}$는 최대반응속도, $[S]$는 기질 농도, $K_m$은 반응속도가 $\\frac{1}{2}V_{\\max}$가 될 때의 기질 농도(기질 친화도와 반비례)다.",
+        "**경쟁적 저해제(Competitive inhibitor)**: 기질과 구조가 유사해 효소의 **활성 부위(동일 자리)**에 경쟁적으로 결합하므로, 기질 농도 $[S]$를 높이면 저해를 극복할 수 있다. 따라서 **$V_{\\max}$는 변하지 않고(영향 없음), $K_m$(겉보기 $K_m$)은 증가**한다.",
+        "**비경쟁적 저해제(Noncompetitive inhibitor)**: 효소(E) 또는 효소-기질 복합체(ES)의 **다른 자리(알로스테릭 부위)**에 결합하므로, **기질 농도를 높여도 저해를 극복할 수 없다**. 순수 비경쟁적 저해에서는 **$V_{\\max}$가 감소하고 $K_m$은 불변**한다. (참고: ES 복합체에만 결합하는 것은 Uncompetitive inhibitor, 공유결합은 비가역적 저해제)"
+      ],
+      "mnemonics": "경쟁적 저해 = 기질과 자리 다툼 → 기질 많이 주면 극복 가능 → Vmax 불변, Km 증가('경V불K증') / 비경쟁적(noncompetitive) = 다른 자리 결합 → 기질 늘려도 극복 불가, Vmax 감소",
+      "questionIds": [
+        777,
+        528,
+        301,
+        778,
+        79
+      ],
+      "summary": "단백질 접힘을 보조하는 샤페론의 기능과 미카엘리스-멘텐 속도식, 경쟁적·비경쟁적 저해제의 결합 부위 및 Vmax·Km 변화를 정리한다.",
+      "title": "단백질 접힘(샤페론)과 효소 반응속도론·저해제"
+    },
+    {
+      "category": "지질 대사 및 지질 질환",
+      "keyPoints": [
+        "**중성지방(Triglyceride, TG)과 지방산 β-산화**: 포유류의 주요 에너지 저장 형태는 **중성지방(triglyceride)**으로 주로 피하 지방조직에 저장된다. 지방산의 **β-산화(β-oxidation)**는 **미토콘드리아 기질(mitochondrial matrix)**에서 일어나 다량의 Acetyl-CoA, NADH, FADH2를 생성한다.",
+        "**케톤체(Ketone bodies) 생성**: 저탄수화물·고지질 식단이나 기아·당뇨 시 지방산 산화가 항진되어 Acetyl-CoA가 과도하게 생성되고 포도당신생합성으로 **옥살로아세트산(oxaloacetate, OAA)**이 고갈되면, Acetyl-CoA가 TCA 회로에 들어가지 못하고 간에서 케톤체(**acetoacetate**, **β-hydroxybutyrate**, acetone)로 전환된다. (참고: 글리코겐 저장병 I형 **von Gierke disease**는 **glucose-6-phosphatase** 결핍으로 발생)",
+        "**가족성 고콜레스테롤혈증(제2형 고지혈증, Familial hypercholesterolemia)**: **LDL 수용체(LDL receptor) 유전자 결핍**으로 혈중 LDL 콜레스테롤이 세포 내로 흡수되지 못해 고콜레스테롤혈증과 조기 죽상경화증(atherosclerosis)이 발생한다.",
+        "**에이코사노이드(Eicosanoids)와 아라키돈산**: 프로스타글란딘(PG), 류코트리엔(LT), 트롬복산(TX)의 공통 전구체는 탄소 20개 불포화지방산인 **아라키돈산(arachidonic acid)**이며, 항염증제(스테로이드·NSAIDs)의 억제 표적이다.",
+        "**류코트리엔(Leukotriene)**: **백혈구(leukocyte)**에서 처음 발견되었으며, 분자 내 **3개의 공액(징검다리식) 이중결합(conjugated triene)**을 지니고 강력한 **기관지 평활근 수축** 및 염증 매개 작용을 한다."
+      ],
+      "mnemonics": "β-산화 = 미토콘드리아 기질 / 케톤체 3형제 = '아아베(Acetoacetate, Acetone, β-hydroxybutyrate)' / 제2형 고지혈증 = LDL 수용체 결핍 / 류코트리엔 = '백혈구(Leuko) + 3중결합(triene) + 기관지 수축'",
+      "questionIds": [
+        531,
+        534,
+        80,
+        299,
+        533,
+        81,
+        304
+      ],
+      "summary": "중성지방의 저장, 미토콘드리아 기질의 β-산화, OAA 부족 시 케톤체 합성, LDL 수용체 결핍 고지혈증, 아라키돈산 유래 에이코사노이드(류코트리엔)를 정리한다.",
+      "title": "지질 저장·β-산화·케톤체 및 에이코사노이드"
+    },
+    {
+      "category": "분자생물학 및 유전자 발현",
+      "keyPoints": [
+        "**원핵생물 DNA 복제**: 복제분기점(replication fork)에 결합하여 이중나선 DNA의 수소결합을 끊고 풀어주는 효소는 **DNA helicase**다. (Primase는 RNA primer 합성, SSB 단백질은 풀린 단일가닥 안정화)",
+        "**진핵생물 vs 원핵생물 번역(단백질 합성) 차이**: 인간(진핵생물)은 **80S 리보솜(40S+60S)**, **eIF(진핵 개시인자)**, **메티오닌-tRNA(Met-tRNA)**를 사용하며, **Shine-Dalgarno 서열**, **30S 리보솜**, **IF-3**, **RF3**, fMet-tRNA는 원핵생물(세균)의 특징이다.",
+        "**대장균 젖당 오페론(lac operon)**: 원핵생물 특유 조절 기구로 프로모터·작동유전자(operator)·구조유전자로 구성된다. 1순위 에너지원은 **포도당(glucose)**이므로 **포도당이 없고 젖당(lactose)이 충분할 때** 활성화되며, 포도당 존재 시에는 cAMP 감소로 lac 단백질 합성이 억제된다.",
+        "**진핵생물 mRNA 가공(Splicing)**: 전사 후 pre-mRNA에서 **인트론(intron)을 제거하고 엑손(exon)을 연결**하는 과정으로, 글로빈 유전자 인트론에 돌연변이가 생겨 스플라이싱 이상이 일어나면 **지중해성 빈혈(thalassemia)**이 발생할 수 있다. (참고: **miRNA**는 Drosha·Dicer로 가공된 후 RISC와 결합해 표적 mRNA 발현을 억제)",
+        "**중합효소연쇄반응(PCR, Polymerase Chain Reaction)**: ① 주형 DNA 열변성(단일가닥화), ② 프라이머 결합(annealing), ③ 내열성 DNA 중합효소에 의한 DNA 합성(extension)을 반복해 특정 DNA를 기하급수적으로 증폭하며, 의학적 진단·법의학 수사·진화생물학 연구에 활용된다."
+      ],
+      "mnemonics": "진핵 번역 = '40·60→80S + Met-tRNA' (원핵: 30·50→70S, Shine-Dalgarno, IF-3, RF3) / lac 오페론 = '포도당 無 + 젖당 有'일 때 ON! / 인트론 제거·엑손 연결 = 스플라이싱(이상 시 지중해성 빈혈)",
+      "questionIds": [
+        82,
+        83,
+        527,
+        529,
+        84
+      ],
+      "summary": "DNA 복제 효소(helicase), 진핵생물 번역 특징, 대장균 lac 오페론의 음성·양성 조절, mRNA 스플라이싱과 PCR 증폭 원리를 정리한다.",
+      "title": "DNA 복제·유전자 발현 조절(lac 오페론·스플라이싱) 및 PCR"
+    },
+    {
+      "category": "대사 및 유전 질환",
+      "keyPoints": [
+        "**스핑고지질 리소좀 축적 질환 비교**: **크라베병(Krabbe disease)**은 **β-galactosidase** 결핍으로 **galactocerebroside**가 축적되어 탈수초화 및 정신발달지연을 일으킨다. (비교: **고셰병(Gaucher)**=glucocerebrosidase 결핍, **테이-삭스병(Tay-Sachs)**=hexosaminidase A 결핍/GM2 축적, **잔트호프병(Sandhoff)**=hexosaminidase A·B 결핍, **니만-픽병(Niemann-Pick)**=sphingomyelinase 결핍)",
+        "**신생아 황달과 빌리루빈 대사**: 헴(heme)이 heme oxygenase와 biliverdin reductase에 의해 비포합 빌리루빈으로 분해된 뒤, 간에서 **UDP-glucuronosyltransferase(UGT)**에 의해 글루쿠론산과 포합되어 담즙으로 배설된다. 미숙아·신생아는 간의 **UDP-glucuronosyltransferase** 활성이 낮아 비포합 고빌리루빈혈증(신생아 황달)이 발생하며 청색광 광치료를 시행한다.",
+        "**낭포성 섬유증(Cystic fibrosis)**: 백인에게 호발(약 1/2,500)하는 상염색체 열성 유전질환으로, **CFTR 염소 이온(Cl-) 채널 유전자 돌연변이**로 상피세포 이온 수송에 이상이 생겨 땀에 다량의 Na+·Cl-가 배출되고 기도와 소화관에 끈적한 점액이 축적되어 폐 기능 저하 및 반복 감염을 일으킨다. (참고: **miRNA**는 **Drosha, Dicer**에 의해 가공되어 **RISC**와 함께 표적 mRNA 발현을 조절)"
+      ],
+      "mnemonics": "크라베 = 갈락(β-galactosidase / galactocerebroside) / 신생아 황달 = 간 UGT(UDP-glucuronosyltransferase) 미성숙 / 낭포성 섬유증 = CFTR 염소(Cl-) 채널 이상 → 짠 땀 + 끈적한 점액",
+      "questionIds": [
+        776,
+        302,
+        305
+      ],
+      "summary": "스핑고지질 축적 질환(크라베병), 빌리루빈 포합 장애에 의한 신생아 황달, CFTR 염소 이온 통로 이상에 의한 낭포성 섬유증을 정리한다.",
+      "title": "리소좀 축적병·신생아 황달 및 낭포성 섬유증"
+    }
+  ],
+  "explanations": {
+    "76": {
+      "answer": "2",
+      "explanation": "현대 생화학 기준(1 NADH = 2.5 ATP, 1 FADH2 = 1.5 ATP)으로 글리세롤-인산 셔틀을 이용하면 세포질 NADH 2분자가 FADH2로 전환되어 해당과정 5 ATP, 피루브산 탈수소효소 5 ATP, TCA 회로 20 ATP로 총 30 ATP를 생성한다. (말산-아스파르트산 셔틀은 32 ATP)"
+    },
+    "77": {
+      "answer": "1",
+      "explanation": "해당과정에서 ATP를 소모하는 투자 단계는 1단계(Glucose → Glucose-6-phosphate, hexokinase)와 3단계(Fructose-6-phosphate → Fructose-1,6-bisphosphate, PFK-1) 두 곳이다. ④는 NADH를 생성하고 ⑤는 기질수준 인산화로 ATP를 생성한다."
+    },
+    "78": {
+      "answer": "4",
+      "explanation": "Ser(세린)은 하이드록시기(-OH)를 가져 극성을 띠지만 생리적 pH에서 전하를 띠지 않는 중성·극성 곁사슬 아미노산이다. Phe와 Gly는 비극성, Asp는 산성(음전하), His는 염기성(양전하) 곁사슬을 가진다."
+    },
+    "79": {
+      "answer": "2",
+      "explanation": "비경쟁적 저해제(noncompetitive inhibitor)는 기질과 다른 부위에 결합하므로 기질 농도를 높여도 저해를 극복할 수 없으며 Vmax가 감소한다. ①·③은 경쟁적 저해제, ⑤는 비가역적 저해제에 대한 설명이고, ④처럼 ES 복합체에만 결합하는 것은 uncompetitive inhibitor에 해당한다."
+    },
+    "80": {
+      "answer": "4",
+      "explanation": "저탄고지 식단 시 지방산 산화로 과도한 Acetyl-CoA가 생성되지만 포도당신생합성 등으로 옥살로아세트산(OAA)이 부족해져 TCA 회로로 들어가지 못하고 케톤체인 acetoacetate 등으로 전환된다."
+    },
+    "81": {
+      "answer": "3",
+      "explanation": "프로스타글란딘, 류코트리엔, 트롬복산 등 에이코사노이드의 공통 전구체는 세포막 인지질에서 유리되는 아라키돈산(arachidonic acid)이며, 항염증 약물의 주요 표적이다."
+    },
+    "82": {
+      "answer": "1",
+      "explanation": "대장균의 DNA 복제 시 복제분기점에 결합해 이중나선 가닥을 풀어주는 효소는 DNA helicase(DnaB)이다. Primase는 RNA 프라이머를 합성하고, SSB 단백질은 풀린 단일가닥이 다시 결합하지 않도록 안정화한다."
+    },
+    "83": {
+      "answer": "2",
+      "explanation": "인간을 포함한 진핵생물은 단백질 합성 개시 시 fMet이 아닌 일반 메티오닌(methionine-tRNA)을 사용한다. Shine-Dalgarno 서열, 30S 리보솜, RF3, IF-3는 원핵생물 번역계의 특징이다."
+    },
+    "84": {
+      "answer": "5",
+      "explanation": "주형 DNA의 열변성, 프라이머 결합(annealing), DNA 중합효소에 의한 합성(extension)을 반복해 특정 DNA 절편을 증폭하는 기법은 중합효소연쇄반응(PCR)이다."
+    },
+    "85": {
+      "answer": "2",
+      "explanation": "타이로신혈증(tyrosinemia)은 페닐알라닌이 타이로신으로 전환된 뒤 이어지는 대사 경로의 효소 결핍으로 발생한다. 단풍당밀뇨증은 분지쇄 아미노산, 테이-삭스·잔트호프병은 강글리오사이드(지질), 폰 기에르케병은 글리코겐 대사 이상 질환이다."
+    },
+    "298": {
+      "answer": "2",
+      "explanation": "가인산분해(phosphorolysis)는 글리코겐 포스포릴라아제가 글리코겐을 분해해 G1P를 생성할 때 일어나는 반응으로 해당과정에는 포함되지 않는다. 해당과정에서는 인산화, 이성화, 산화, 탈수 반응이 일어난다."
+    },
+    "299": {
+      "answer": "1",
+      "explanation": "저탄수화물·고지질 식단으로 Acetyl-CoA가 과잉 축적되고 옥살로아세트산이 부족해지면 케톤체인 β-hydroxybutyrate(및 acetoacetate, acetone)가 생성된다. (참고: 문항 말미에 함께 붙은 2023년 #83 glucose 6-phosphatase 결핍 질환의 정답은 ④ von Gierke disease이다.)"
+    },
+    "300": {
+      "answer": "2",
+      "explanation": "렉틴(lectin)은 세포 표면의 당단백질·당지질 등에 존재하는 탄수화물(당쇄)과 특이적으로 결합하여 세포 간 인지, 부착, 신호전달에 관여하는 단백질이다."
+    },
+    "301": {
+      "answer": "4",
+      "explanation": "경쟁적 저해제는 기질과 활성 부위를 두고 경쟁하므로 기질 농도를 충분히 높이면 Vmax에 도달할 수 있어 Vmax는 변하지 않고, 겉보기 Km만 증가한다."
+    },
+    "302": {
+      "answer": "4",
+      "explanation": "신생아(특히 미숙아)는 간에서 비포합 빌리루빈에 글루쿠론산을 결합시켜 수용성으로 만드는 UDP-glucuronosyltransferase(UGT)의 활성이 낮아 심한 황달이 발생한다."
+    },
+    "303": {
+      "answer": "3",
+      "explanation": "페닐케톤뇨증(PKU)은 페닐알라닌이 타이로신으로 전환되는 경로의 결함, 백색증(albinism)은 타이로신이 멜라닌으로 전환되는 효소(tyrosinase) 결함으로 발생하므로 모두 타이로신(tyrosine) 대사와 직결된다."
+    },
+    "304": {
+      "answer": "1",
+      "explanation": "류코트리엔(leukotriene)은 백혈구(leukocyte)에서 처음 발견되었고, 3개의 공액 이중결합(triene)을 가지며 강력한 기관지 평활근 수축 및 천식·염증 매개 작용을 나타낸다."
+    },
+    "305": {
+      "answer": "2",
+      "explanation": "낭포성 섬유증(cystic fibrosis)은 CFTR 염소 이온 통로 유전자 변이로 땀에 다량의 Na+·Cl-가 배출되고 호흡기·소화관에 점액이 축적되어 폐 감염을 유발하는 질환이다. (참고: 문항 말미에 함께 붙은 2023년 #90 Drosha·Dicer·RISC 관련 문항의 정답은 ① miRNA이다.)"
+    },
+    "526": {
+      "answer": "2",
+      "explanation": "가인산분해(phosphorolysis)는 글리코겐 분해 효소(glycogen phosphorylase)에 의해 일어나는 반응이며, 해당과정에서는 인산화·이성화·산화·탈수 반응이 일어난다."
+    },
+    "527": {
+      "answer": "3",
+      "explanation": "대장균의 1순위 에너지원은 포도당이므로 포도당이 있으면 cAMP가 감소하여 lac 오페론 전사가 억제된다. lac 단백질 합성은 포도당이 고갈되고 젖당(lactose)이 충분할 때 유도된다."
+    },
+    "528": {
+      "answer": "1",
+      "explanation": "미카엘리스-멘텐 방정식은 효소의 초기 반응속도(Vo)를 최대반응속도(Vmax), 기질 농도([S]), 미카엘리스 상수(Km)로 나타낸 Vo = Vmax[S]/(Km+[S])이다."
+    },
+    "529": {
+      "answer": "3",
+      "explanation": "진핵생물의 pre-mRNA에서 비암호화 부위인 인트론을 제거하고 엑손을 이어 붙이는 과정은 스플라이싱(splicing)이며, 글로빈 유전자 인트론 변이로 스플라이싱에 이상이 생기면 지중해성 빈혈이 유발된다."
+    },
+    "530": {
+      "answer": "5",
+      "explanation": "비타민 C(아스코브산)가 부족하면 prolyl hydroxylase 활성이 저하되어 콜라겐의 프롤린 수산화 및 삼중나선 수소결합이 약화되고, 이로 인해 혈관·피부 출혈이 나타나는 괴혈병이 발생한다."
+    },
+    "531": {
+      "answer": "4",
+      "explanation": "포유류의 주된 에너지 저장 지질 형태는 중성지방(triglyceride)으로, 주로 피하 및 내장 지방세포에 저장된다."
+    },
+    "532": {
+      "answer": "5",
+      "explanation": "Threonine, Valine, Lysine, Leucine은 체내 합성이 불가한 필수 아미노산이며, Alanine은 피루브산으로부터 아미노기 전이반응으로 합성 가능한 비필수 아미노산이다."
+    },
+    "533": {
+      "answer": "2",
+      "explanation": "제2형 가족성 고콜레스테롤혈증(familial hypercholesterolemia)은 LDL 수용체 유전자의 결핍 또는 기능 이상으로 혈중 LDL이 제거되지 않아 콜레스테롤 수치가 급상승하고 조기 죽상경화증이 발생한다."
+    },
+    "534": {
+      "answer": "4",
+      "explanation": "지방산이 아실-CoA 형태로 미토콘드리아 내막(카르니틴 셔틀)을 통과한 뒤, 실제 β-산화 반응이 일어나는 장소는 미토콘드리아 기질(mitochondrial matrix)이다."
+    },
+    "535": {
+      "answer": "2",
+      "explanation": "보조효소 FAD의 전구체 비타민은 리보플라빈(riboflavin, B2)이고, NAD+의 전구체 비타민은 니아신(niacin, B3)이다."
+    },
+    "775": {
+      "answer": "5",
+      "explanation": "해당과정의 비가역 단계 촉매 효소는 hexokinase, phosphofructokinase(PFK-1), pyruvate kinase 3가지이므로 ⑤가 옳다. 나머지 보기의 aldolase, enolase, TPI, PGK, PGI, PGM은 모두 가역 반응 효소다."
+    },
+    "776": {
+      "answer": "1",
+      "explanation": "크라베병(Krabbe disease)은 리소좀 효소인 β-galactosidase(galactocerebrosidase) 결핍으로 galactocerebroside가 축적되어 신경 탈수초화와 발달지연을 일으키는 질환이다."
+    },
+    "777": {
+      "answer": "3",
+      "explanation": "샤페론(chaperone)은 단백질이 올바른 3차 구조로 접히거나 풀리는 과정을 보조하고, 다른 단백질과의 비특이적·비정상적 응집을 방지한다."
+    },
+    "778": {
+      "answer": "4",
+      "explanation": "경쟁적 저해제는 기질과 활성 부위에 경쟁 결합하므로 기질 농도를 높이면 최대속도에 도달해 Vmax에는 영향이 없고, 겉보기 Km은 증가한다."
+    },
+    "779": {
+      "answer": "2",
+      "explanation": "호모시스틴뇨증(homocystinuria)은 시스테인 합성 경로의 cystathionine β-synthase 결핍으로 혈중 메티오닌과 호모시스틴이 축적되는 황 함유 아미노산 대사 질환이다."
+    }
+  }
+}

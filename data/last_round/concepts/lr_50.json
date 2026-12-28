@@ -1,0 +1,262 @@
+{
+  "batchId": "lr_50",
+  "subject": "약물학",
+  "part": 4,
+  "totalParts": 4,
+  "concepts": [
+    {
+      "category": "약물학 - 약동학·약력학 총론 및 약물유전체학",
+      "keyPoints": [
+        "**완전 효능약(효능약, Full agonist)**은 내인성 리간드(예: Epinephrine)와 동일하게 최대 생리적 반응($E_{\\max}$)을 유발하는 약물이다. 반면 **부분효능약**은 $E_{\\max}$가 낮고, **상경적·비가역적 길항약**은 고유 활성이 없으며, **역효능약**은 수용체의 기저 활성을 감소시킨다.",
+        "**용량-반응 곡선(Dose-response curve)**에서 **효력(Potency, $EC_{50}$)**은 곡선의 좌우 위치로 비교하며 곡선이 오른쪽에 위치할수록(예: Drug A가 Drug B의 오른쪽) 효력이 작다. **효능(Efficacy, $E_{\\max}$)**은 곡선의 최대 높이(최대 반응)로 판단한다.",
+        "약동학 용어 구분: **생체이용률(Bioavailability, $F$)**은 투여된 약물 중 전신순환에 도달하는 분획이며, **청소율(Clearance, $CL$)**은 단위 시간당 약물이 제거되는 혈장 부피이다(단, [Q2367] 정답표 기준 정답은 **Clearance**). **초회통과효과**는 간 통과 중 대사 소실, **반감기**는 혈중 농도 반감 시간, **생물학적 동등성**은 동일 성분 제제 간 생체이용률 동등성을 의미한다.",
+        "**약물유전체학 효소-약물 조합**: **CYP2C9-Warfarin**, **CYP2C19-Clopidogrel**(활성 대사체 전환), **CYP2D6-Codeine**(모르핀 전환), **UGT1A1-Irinotecan**(SN-38 포합). 반면 **VKORC1** 다형성은 **Warfarin**의 용량·감수성과 관련되며 **Heparin**과는 무관하다."
+      ],
+      "mnemonics": "효력은 좌우($EC_{50}$), 효능은 높이($E_{\\max}$)! 유전체 짝은 2C9-와파린, 2C19-클로피도그렐, 2D6-코데인, UGT1A1-이리노테칸, VKORC1도 와파린!",
+      "questionIds": [
+        2122,
+        2131,
+        2366,
+        2367
+      ],
+      "summary": "약물-수용체 작용(효능약·길항약), 용량-반응 곡선의 효력과 효능, 주요 약동학 지표, 대사효소 유전적 다형성-약물 짝짓기를 정리한 개념이다.",
+      "title": "약력학(효능약·용량반응)·약동학 및 약물유전체학"
+    },
+    {
+      "category": "약물학 - 자율신경계 신경전달 및 작용약물",
+      "keyPoints": [
+        "**자율신경계 절전섬유(preganglionic fiber)**는 교감·부교감신경 모두 **Acetylcholine(ACh)**을 분비한다. 교감신경 절후섬유는 대개 노르에피네프린(NE)을 유리하지만, **체온 조절 한선(땀샘)**을 지배하는 교감신경 절후섬유는 예외적으로 **Acetylcholine**을 유리한다.",
+        "**무스카린 콜린효능약(Pilocarpine 등)**은 동공괄약근 수축(축동)과 모양체근 수축을 통해 **안방수 배출을 증가**시켜 녹내장 치료에 사용된다. 반면 기관지 수축·장운동 항진·발한 증가를 일으키므로 천식·설사·발한 억제에는 부적합하며, 골격근 이완은 니코틴성($N_M$) 신경근차단제가 담당한다.",
+        "**Clonidine**은 중추신경계의 **$\\alpha_2$ 수용체**를 흥분시켜 교감신경 유출을 억제함으로써 혈압을 강하시키는 고혈압 치료제이다. 비교 약물: **Reserpine**(VMAT 억제), **Prazosin**($\\alpha_1$ 차단), **Captopril**(ACE 억제), **Losartan**($AT_1$ 차단).",
+        "**기관지 확장 작용 비교**: **Albuterol**은 **선택적 $\\beta_2$ 수용체 효능약**으로 천식에 쓰이며, Epinephrine·Ephedrine(비선택적 교감흥분제)과 Atropine·Ipratropium(항콜린제)도 기관지를 확장한다. 반면 **Dobutamine**은 **$\\beta_1$ 선택적 효능약**으로 심근수축력 증가에 쓰이며 기관지 확장을 일으키지 않는다.",
+        "**COMT(catechol-O-methyltransferase)**는 카테콜아민 계열인 **Norepinephrine, Epinephrine, Dopamine, Isoproterenol**을 대사한다. **Serotonin(5-HT)**은 인돌아민 구조로 카테콜 고리가 없어 COMT에 의해 대사되지 않으며 주로 MAO로 대사된다."
+      ],
+      "mnemonics": "절전섬유 전부 ACh, 땀샘(한선) 교감 절후도 예외로 ACh! 도부타민은 베타1(심장1개), 알부테롤은 베타2(폐2개), COMT는 카테콜아민만(세로토닌 제외)!",
+      "questionIds": [
+        1890,
+        2123,
+        2124,
+        2368,
+        2369,
+        2370,
+        2377
+      ],
+      "summary": "자율신경계 신경전달물질의 원칙과 한선 예외, 무스카린 효능약, 중추 α2 효능약, β2 선택성 기관지 확장제, COMT 대사 기질을 정리한 개념이다.",
+      "title": "자율신경 전달물질 및 콜린·아드레날린성 약물"
+    },
+    {
+      "category": "약물학 - 중추신경계 작용약물",
+      "keyPoints": [
+        "**Flumazenil**은 **벤조디아제핀(BDZ) 수용체 길항제**로, BDZ계 정맥마취·진정제인 **Midazolam** 투여에 따른 호흡기 기능 저하를 정상화한다. **Zolpidem**은 BDZ 수용체($\\text{GABA}_A$ $\\alpha_1$)에 결합하여 GABA 억제작용을 강화하는 **단기 불면증 치료약**이다(Buspirone은 $5\\text{-HT}_{1A}$ 부분효능제, Phenobarbital은 바르비투르산계).",
+        "**Chloral hydrate**는 체내에서 활성형 대사체(trichloroethanol)로 변환될 때까지 불활성 상태로 존재하는 **전구약물(prodrug) 수면진정제**이다(Secobarbital·Zaleplon은 직접 활성형, Buspirone은 항불안제).",
+        "정맥마취약 중 **Ketamine**은 NMDA 수용체 차단으로 해리성 마취와 함께 강력한 **진통효과**를 나타낸다. 반면 **Etomidate, Midazolam, Thiopental, Propofol**은 진통효과가 없다.",
+        "**Sertraline**은 **선택적 세로토닌 재흡수 억제제(SSRI)** 계열 항우울약이다. 비교: **Phenelzine**(MAO 억제제), **Bupropion**(NDRI), **Nortriptyline**(삼환계 항우울제 TCA), **Lithium carbonate**(양극성 장애 기분안정제).",
+        "**Carbidopa**는 BBB를 통과하지 않고 말초 **L-aromatic amino acid decarboxylase(AAAD)**를 억제하여, 병용하는 Levodopa가 말초에서 도파민으로 조기 전환되는 것을 막고 뇌 내 이행을 높인다.",
+        "**Codeine**은 **phenanthrene 유도체** 마약성 진통제 중 기침중추를 억제하는 **진해제**로 널리 쓰인다(Papaverine은 진경·혈관확장용 benzylisoquinoline 유도체, Procaine은 국소마취제)."
+      ],
+      "mnemonics": "미다졸람 해독은 플루마제닐! 정맥마취 진통은 케타민만! 말초 DOPA탈탄산효소 억제는 카비도파, 진해 페난트렌은 코데인!",
+      "questionIds": [
+        1891,
+        2128,
+        2129,
+        2371,
+        2372,
+        2373,
+        2374
+      ],
+      "summary": "수면진정제(BDZ 길항제·전구약물·Zolpidem), 정맥마취제의 진통효과, SSRI 항우울약, Carbidopa 기전, Codeine 진해제를 정리한 개념이다.",
+      "title": "수면진정·정맥마취·항우울·파킨슨·진해 아편제"
+    },
+    {
+      "category": "약물학 - 심혈관계·혈액·지질 대사 약물",
+      "keyPoints": [
+        "**Hydrochlorothiazide**(티아지드계 이뇨제)는 대표적인 대사성 부작용으로 **고혈당**, 고지혈증, 고요산혈증, 저칼륨혈증을 유발한다. 비교: Nitroprusside(저혈압·시안화물 독성), Atenolol(서맥), Losartan(고칼륨혈증, 다모증은 Minoxidil), Verapamil(서맥·변비).",
+        "**항부정맥약 작용기전 분류**: **Dronedarone**은 **Class III($K^+$ 통로 차단)** 항부정맥약인 반면, **Tocainide(Trocainide)**(IB), **Disopyramide**(IA), **Propafenone**(IC), **Flecainide**(IC)는 모두 **Class I($Na^+$ 통로 차단)** 약물이다.",
+        "**Enalapril** 등 **ACE 억제제**는 안지오텐신 II 생성 차단과 함께 **bradykinin 분해를 억제**하여 지속적인 **마른기침**을 유발한다(ARB인 Losartan은 마른기침이 드물다). **Acetazolamide**는 **Carbonic anhydrase(탄산탈수효소)**를 억제하는 이뇨제이다.",
+        "**항응고제 해독제**: 음전하 **Heparin**의 항응고 효과는 양전하 펩타이드인 **Protamine sulfate**로 결합·반전시키며, 경구 항응고제 **Warfarin** 중독 시에는 비타민 K 의존성 응고인자 합성을 회복시키는 **Vitamin K**(K1)를 투여한다.",
+        "**지단백질(Lipoprotein) 밀도 순서**: 지질 대비 단백질 비율이 높을수록 밀도가 크므로 **HDL > LDL > IDL > VLDL > Chylomicrons** 순이다."
+      ],
+      "mnemonics": "티아지드는 4고(고혈당·고지질·고요산·고칼슘) 저칼륨! ACEI 마른기침은 브래디키닌! 헤파린-프로타민, 와파린-비타민K! 밀도는 H-L-I-V-C 순!",
+      "questionIds": [
+        2125,
+        2126,
+        2130,
+        2132,
+        2133,
+        2378,
+        2379
+      ],
+      "summary": "고혈압·이뇨제 부작용, 항부정맥약 기전 구분, ACE 억제제 마른기침, 탄산탈수효소 억제제, Heparin·Warfarin 해독제, 지단백질 밀도 순서를 정리한 개념이다.",
+      "title": "심혈관·이뇨제·항응고제 및 지단백질 밀도"
+    },
+    {
+      "category": "약물학 - 오타코이드 및 위장관 약물",
+      "keyPoints": [
+        "**Fexofenadine**은 **BBB를 통과하지 않아** 중추신경계 진정(졸음) 작용이 적은 2세대 **histamine $H_1$ 수용체 차단약**이다. 반면 위벽세포에서 **위액(위산) 분비 증가**와 관련된 수용체는 **histamine $H_2$ 수용체**이다(차단약: Ranitidine 등).",
+        "**신경전달물질 합성 출발물질**: **Serotonin**은 **tryptophan**에서 합성되고, **Dopamine**(및 카테콜아민)은 **tyrosine**에서 합성된다(Histamine은 histidine에서 합성).",
+        "**Prostacyclin($PGI_2$)**은 혈관 평활근 이완과 혈소판 응집 억제를 일으켜 **폐고혈압(폐동맥고혈압)** 치료에 유용하다. 반면 **angiotensin II, ergotamine, $PGF_{2\\alpha}$, thromboxane($TXA_2$)**은 혈관 수축을 유발한다.",
+        "**Senna엽**은 안트라퀴논계 성분으로 장점막의 신경·근육을 직접 자극하여 연동운동을 항진시키는 **자극성 완하제**이다. **Magnesium hydroxide**(염류성)와 **Lactulose**(이당류)는 삼투성 완하제, **Loperamide**는 지사제, **Scopolamine**은 항콜린 진경제이다."
+      ],
+      "mnemonics": "졸음 적은 Fexofenadine은 H1, 위산은 H2! 세로토닌-트립토판, 도파민-타이로신! 폐고혈압 혈관이완은 프로스타사이클린! 자극성 완하제는 센나엽!",
+      "questionIds": [
+        1889,
+        1892,
+        2127,
+        2375,
+        2376
+      ],
+      "summary": "히스타민 H1·H2 수용체 작용약물, 세로토닌·도파민 전구 아미노산, 폐고혈압 혈관이완제(Prostacyclin), 자극성 완하제(Senna엽)를 정리한 개념이다.",
+      "title": "오타코이드(히스타민·세로토닌·PGI2) 및 완하제"
+    },
+    {
+      "category": "약물학 - 내분비계 호르몬 및 대사질환 약물",
+      "keyPoints": [
+        "**부갑상선호르몬(PTH)**은 장관 칼슘 흡수 증가, 신장 칼슘 배설 감소(재흡수 증가), 고용량 지속 시 골흡수로 칼슘 유리 증가를 통해 **혈청 칼슘 농도를 증가**시키나, 신장에서 **인산염(phosphate) 배설을 증가**시켜 혈청 **인산염 농도는 감소**시킨다.",
+        "**Mifepristone**(RU-486)은 **항프로게스테론 제제**로 성교 후 응급 피임 및 초기 임신 중절에 사용된다(Clomiphene은 배란유도제, Metyrapone은 코르티솔 합성 억제제, Calcitonin은 혈청 칼슘 저하 호르몬, Metronidazole은 항원충/항균제).",
+        "**내분비 질환-치료제 조합**: **Propylthiouracil(PTU)**과 **Methimazole**은 갑상선기능항진증(**Grave's disease**) 치료제이며, 갑상선기능저하증인 **Hashimoto disease**에는 갑상선호르몬 보충제를 쓴다. 정합: **Hydrocortisone-Addison's disease**(부신저하), **Tamoxifen-Breast cancer**, **Aminoglutethimide-Cushing syndrome**."
+      ],
+      "mnemonics": "PTH는 칼슘 UP, 인산염은 소변으로 버려 혈중 DOWN! 항프로게스테론 피임은 미페프리스톤! PTU는 그레이브스(항진), 하시모토(저하) 아님!",
+      "questionIds": [
+        2134,
+        2135,
+        2136
+      ],
+      "summary": "PTH의 칼슘·인산염 조절 기전, 항프로게스테론 피임약(Mifepristone), 내분비 질환별 치료약물 짝짓기를 정리한 개념이다.",
+      "title": "PTH 대사·항프로게스테론 및 내분비 치료제"
+    }
+  ],
+  "explanations": {
+    "1889": {
+      "answer": "5",
+      "explanation": "Senna엽은 안트라퀴논 유도체로 장점막의 신경총과 근육을 직접 자극하여 대장 연동운동을 항진시키는 자극성 완하제이다. ① magnesium hydroxide와 ④ lactulose는 삼투성 완하제, ② loperamide는 지사제, ③ scopolamine은 항콜린성 진경제이다."
+    },
+    "1890": {
+      "answer": "4",
+      "explanation": "Clonidine은 중추신경계 연수의 α2 수용체를 자극하여 교감신경 유출을 억제함으로써 혈압을 낮추는 중추성 교감신경억제제이다. ① reserpine은 소포 내 모노아민 고갈제, ② prazosin은 말초 α1 차단제, ③ captopril은 ACE 억제제, ⑤ losartan은 AT1 수용체 차단제이다."
+    },
+    "1891": {
+      "answer": "5",
+      "explanation": "Sertraline은 시냅스 전 뉴런에서 세로토닌의 재흡수를 선택적으로 억제하는 SSRI 계열 항우울약이다. ① phenelzine은 MAO 억제제, ② bupropion은 NDRI, ③ nortriptyline은 삼환계 항우울제(TCA), ④ lithium carbonate는 양극성 장애 치료제이다."
+    },
+    "1892": {
+      "answer": "2",
+      "explanation": "Fexofenadine은 극성이 커서 혈액-뇌 장벽(BBB)을 거의 통과하지 않으므로 중추신경계 진정(졸음) 부작용이 적은 2세대 histamine H1 수용체 차단약이다. ① ranitidine은 H2 차단제, ③ indomethacin은 NSAID, ④ albuterol은 β2 효능약, ⑤ ethosuximide는 항경련제이다."
+    },
+    "2122": {
+      "answer": "1",
+      "explanation": "약물 A는 내인성 효능약인 Epinephrine과 같은 방식으로 최대 반응(최대 심근수축)을 유발하므로 완전 효능약(효능약, agonist)으로 정의된다. 부분효능약은 최대 반응이 더 작으며, 길항약은 수용체 자극에 의한 고유 반응이 없다."
+    },
+    "2123": {
+      "answer": "2",
+      "explanation": "Pilocarpine 같은 무스카린 콜린효능약은 동공괄약근과 모양체근을 수축시켜 안방수 배출을 증가시키므로 녹내장 치료에 사용된다. 반면 기관지 수축(천식 악화), 장운동 증가(설사 유발), 발한 증가를 일으키며 골격근 이완은 니코틴성 길항약의 작용이다."
+    },
+    "2124": {
+      "answer": "2",
+      "explanation": "교감신경 절이후섬유는 대부분 norepinephrine을 유리하지만, 체온 조절에 관여하는 에크린 한선(땀샘)을 지배하는 교감신경 절이후섬유는 예외적으로 acetylcholine을 유리한다."
+    },
+    "2125": {
+      "answer": "4",
+      "explanation": "티아지드계 이뇨제인 hydrochlorothiazide는 인슐린 분비 억제 등으로 인해 고혈당을 유발할 수 있다. ① nitroprusside는 저혈압/시안화물 독성, ② atenolol은 서맥, ③ losartan은 고칼륨혈증(다모증은 minoxidil), ⑤ verapamil은 서맥·변비가 주된 부작용이다."
+    },
+    "2126": {
+      "answer": "1",
+      "explanation": "Dronedarone은 K+ 통로를 차단하는 Class III 항부정맥약이다. 반면 ② tocainide(trocainide, IB), ③ propafenone(IC), ④ disopyramide(IA), ⑤ flecainide(IC)는 모두 Na+ 통로를 차단하는 Class I 항부정맥약이다."
+    },
+    "2127": {
+      "answer": "4",
+      "explanation": "Prostacyclin(PGI2)은 강력한 혈관 이완 및 혈소판 응집 억제 작용을 나타내어 폐고혈압(폐동맥고혈압) 치료에 유용하게 쓰인다. ① angiotensin II, ② ergotamine, ③ PGF2α, ⑤ thromboxane은 모두 혈관 수축을 일으킨다."
+    },
+    "2128": {
+      "answer": "4",
+      "explanation": "Flumazenil은 벤조디아제핀(BDZ) 수용체 특이 길항약이므로, BDZ계 정맥마취·진정제인 midazolam으로 유발된 호흡억제 및 과진정을 역전시킨다. ① desflurane(흡입마취제), ② fentanyl(아편유사제, naloxone으로 역전), ③ ketamine, ⑤ thiopental은 BDZ 수용체 작용약이 아니다."
+    },
+    "2129": {
+      "answer": "2",
+      "explanation": "Ketamine은 NMDA 수용체 길항제로 해리성 마취를 유도하며, 정맥마취약 중 유일하게 강력한 진통효과를 함께 가진다. Etomidate, midazolam, thiopental, propofol은 진정·수면 및 마취 유도 효과는 있으나 진통효과는 없다."
+    },
+    "2130": {
+      "answer": "1",
+      "explanation": "ACE 억제제인 enalapril은 안지오텐신 전환효소를 억제하면서 bradykinin 분해를 함께 차단하여 기관지 자극에 의한 지속적인 마른기침을 유발한다. 안지오텐신 수용체 차단제(ARB)인 losartan은 bradykinin 축적이 없어 마른기침 발생이 드물다."
+    },
+    "2131": {
+      "answer": "3",
+      "explanation": "VKORC1(비타민 K 에폭사이드 환원효소)의 유전적 다형성은 경구 항응고제인 Warfarin의 감수성과 용량에 영향을 미치며, Heparin과는 관련이 없다. ① CYP2C9-Warfarin, ② CYP2C19-Clopidogrel, ④ CYP2D6-Codeine, ⑤ UGT1A1-Irinotecan은 모두 올바른 조합이다."
+    },
+    "2132": {
+      "answer": "2",
+      "explanation": "Acetazolamide는 근위세뇨관 및 안구의 carbonic anhydrase(탄산탈수효소)를 억제하여 중탄산염 재흡수와 안방수 생성을 감소시키는 이뇨제·녹내장 치료제이다."
+    },
+    "2133": {
+      "answer": "2",
+      "explanation": "음전하를 띤 Heparin 과다 투여 시 강한 양전하를 띤 펩타이드인 Protamine sulfate를 투여하면 정전기적 결합으로 복합체를 형성해 항응고 효과를 즉시 반전시킨다. ③ Vitamin K1은 warfarin의 해독제이다."
+    },
+    "2134": {
+      "answer": "5",
+      "explanation": "부갑상선호르몬(PTH)은 신장에서 칼슘 재흡수와 장관 칼슘 흡수를 늘려 혈청 칼슘 농도를 높이지만, 신장에서 인산염 배설을 증가시키므로 혈청 인산염 농도는 감소시킨다. 따라서 혈청 칼슘과 인산염 농도가 모두 증가한다는 ⑤번은 옳지 않다."
+    },
+    "2135": {
+      "answer": "2",
+      "explanation": "Mifepristone은 프로게스테론 수용체를 차단하는 항프로게스테론 제제로 성교 후 응급 피임 및 초기 임신 중절에 사용된다. ① clomiphene은 배란유도제, ③ metyrapone은 코르티솔 합성 억제제, ④ calcitonin은 혈청 칼슘 저하 호르몬, ⑤ metronidazole은 항원충·항균제이다."
+    },
+    "2136": {
+      "answer": "1",
+      "explanation": "Propylthiouracil(PTU)은 갑상선호르몬 합성을 억제하는 항갑상선제로 갑상선기능항진증인 Grave's disease에 사용되며, 갑상선기능저하증인 Hashimoto disease에는 적합하지 않다. 나머지 ②~⑤는 각 질환에 사용되는 올바른 약물 조합이다."
+    },
+    "2366": {
+      "answer": "1",
+      "explanation": "제시된 정답표(①) 기준 용량-반응 곡선에서 Drug A가 Drug B보다 오른쪽에 위치(EC50이 큼)하므로 Drug A는 Drug B보다 효력(potency)이 작다. 두 약물의 최대 높이(Emax)가 같을 때 효능(efficacy)은 동일하다."
+    },
+    "2367": {
+      "answer": "5",
+      "explanation": "제시된 정답표 기준 정답은 ⑤ Clearance이다. (참고: 약동학 정의상 투여 약물 중 전신순환에 들어가는 분획은 ③ bioavailability이며, ⑤ clearance는 단위 시간당 약물이 완전히 제거되는 혈장 부피를 뜻한다.)"
+    },
+    "2368": {
+      "answer": "4",
+      "explanation": "자율신경계의 교감신경 및 부교감신경 절전섬유는 모두 신경전달물질로 acetylcholine을 분비하여 절후신경세포의 니코틴 수용체에 작용한다."
+    },
+    "2369": {
+      "answer": "3",
+      "explanation": "Dobutamine은 심장의 β1 수용체에 선택적으로 작용하여 심근수축력을 증가시키는 약물로, 기관지 평활근(β2) 이완을 일으키지 않는다. ① atropine과 ④ ipratropium은 항콜린 작용으로, ② ephedrine과 ⑤ epinephrine은 β2 자극으로 기관지 확장을 유발한다."
+    },
+    "2370": {
+      "answer": "3",
+      "explanation": "COMT(catechol-O-methyltransferase)는 카테콜 고리를 가진 norepinephrine, epinephrine, isoproterenol, dopamine을 대사한다. 반면 serotonin(5-HT)은 인돌아민 구조여서 COMT의 기질이 되지 않으며 주로 MAO에 의해 대사된다."
+    },
+    "2371": {
+      "answer": "2",
+      "explanation": "제시된 정답표 기준 chloral hydrate는 체내에서 알코올탈수소효소에 의해 활성형 대사체인 trichloroethanol로 전환된 뒤 수면·진정 효과를 나타내는 전구약물이다."
+    },
+    "2372": {
+      "answer": "5",
+      "explanation": "Zolpidem은 벤조디아제핀 수용체(GABA_A 수용체의 α1 아형)에 선택적으로 결합하여 GABA의 억제작용을 강화하는 비벤조디아제핀계 단기 불면증 치료약이다. ③ buspirone은 항불안제, ④ phenobarbital은 바르비투르산계 약물이다."
+    },
+    "2373": {
+      "answer": "3",
+      "explanation": "Carbidopa는 혈액-뇌 장벽을 통과하지 않고 말초의 L-aromatic amino acid decarboxylase를 억제하여, 병용 투여된 levodopa가 말초에서 도파민으로 대사되는 것을 막고 뇌 내 도달량을 높인다."
+    },
+    "2374": {
+      "answer": "4",
+      "explanation": "Codeine은 phenanthrene 유도체 아편알칼로이드계 약물로 진통 작용뿐 아니라 기침중추 억제 작용이 뛰어나 진해제로 널리 사용된다. ③ morphine과 ② heroin은 주로 강한 진통·남용 약물이며, ⑤ papaverine은 benzylisoquinoline 유도체이다."
+    },
+    "2375": {
+      "answer": "2",
+      "explanation": "위벽세포에 존재하는 histamine H2 수용체가 자극되면 cAMP가 증가하여 위산(위액) 분비가 촉진된다. H1 수용체는 주로 알레르기·염증·기관지 수축 등에 관여한다."
+    },
+    "2376": {
+      "answer": "1",
+      "explanation": "Serotonin(5-HT)은 아미노산 tryptophan으로부터, dopamine(및 노르에피네프린·에피네프린)은 아미노산 tyrosine으로부터 각각 합성된다. Histidine은 histamine의 출발물질이다."
+    },
+    "2377": {
+      "answer": "3",
+      "explanation": "Albuterol(살부타몰)은 기관지 평활근의 β2 수용체에 선택적으로 작용하는 β2 효능약으로 천식 발작 시 기관지 확장에 사용된다. ① epinephrine은 비선택적 α/β 효능약, ② isoproterenol은 비선택적 β1/β2 효능약, ④ ipratropium은 항콜린제이다."
+    },
+    "2378": {
+      "answer": "2",
+      "explanation": "Warfarin은 비타민 K 에폭사이드 환원효소를 억제하여 응고인자 합성을 저해하므로, warfarin 중독으로 인한 출혈 시 Vitamin K를 투여해 응고인자 합성을 회복시킨다. ④ deferoxamine은 철 중독 해독제이다."
+    },
+    "2379": {
+      "answer": "2",
+      "explanation": "지단백질은 지질에 비해 단백질 함량이 높을수록 밀도가 크므로, 밀도 순서는 HDL > LDL > IDL > VLDL > Chylomicrons 순이다(입자 크기는 이와 반대)."
+    }
+  }
+}

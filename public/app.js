@@ -8,6 +8,11 @@
     blue: '하늘',
   };
 
+  let BOOKS = {
+    odap: { title: '전과목 오답 개념서', icon: '📘', data: null },
+    lastround: { title: '라스트한바꾸 개념서', icon: '🔥', data: null },
+  };
+  let activeBookKey = 'odap';
   let DATA = { subjects: [], concepts: [], questions: {} };
   let state = loadState();
 
@@ -395,13 +400,18 @@
         const q = DATA.questions[qid];
         if (!q) return '';
         const isSolved = !!state.solved[qid];
+        const numLabel = q.displayNum ? escapeHtml(q.displayNum) : `Q${qid}`;
+        const pdfBtn = q.pdfLink
+          ? `<a class="q-source" href="${escapeHtml(q.pdfLink)}" target="_blank" rel="noopener" style="text-decoration:none;color:var(--accent);font-weight:700;" title="원본 모의고사 PDF 해당 페이지 열기">📄 원본 p.${q.pdfPage}</a>`
+          : '';
         return `
           <div class="question-item${isSolved ? ' solved' : ''}" data-qid="${qid}">
             <div class="q-meta">
               <div class="q-meta-left">
-                <span class="q-num">Q${qid}</span>
+                <span class="q-num">${numLabel}</span>
                 <span class="q-source">${escapeHtml(q.source)}</span>
                 ${q.tags ? `<span class="q-source">#${escapeHtml(q.tags)}</span>` : ''}
+                ${pdfBtn}
               </div>
               <button class="q-solve-btn${isSolved ? ' solved' : ''}" data-action="toggle-solve" data-qid="${qid}">
                 ${isSolved ? '✓ 해결함' : '○ 오답 체크'}
@@ -468,7 +478,8 @@
     const filtered = getFilteredConcepts();
     const totalQ = filtered.reduce((acc, c) => acc + c.questionIds.length, 0);
 
-    $('currentSubjectTitle').textContent = activeSubject === 'ALL' ? '전과목 개념서' : activeSubject;
+    const bookTitle = BOOKS[activeBookKey] ? BOOKS[activeBookKey].title : '전과목 개념서';
+    $('currentSubjectTitle').textContent = activeSubject === 'ALL' ? bookTitle : `${activeSubject} (${activeBookKey === 'lastround' ? '라스트한바꾸' : '오답'})`;
     $('currentFilterSummary').textContent =
       `표시 중: 개념 카드 ${filtered.length}개 · 연결 오답 ${totalQ}문항 (카드 클릭 후 키보드 1·2·3으로 중요도 체크, 글자 드래그로 4색 형광펜)`;
 
@@ -516,8 +527,58 @@
     showToast(next ? `중요도 ${next} 체크됨` : '중요도 체크 해제됨');
   }
 
+  function populateSourceFilter() {
+    sourceFilter.innerHTML = '<option value="all">모든 출처</option>';
+    const sources = new Set();
+    Object.values(DATA.questions).forEach((q) => {
+      if (q.source) sources.add(q.source);
+    });
+    [...sources].sort().forEach((src) => {
+      const opt = document.createElement('option');
+      opt.value = src;
+      opt.textContent = src;
+      sourceFilter.appendChild(opt);
+    });
+  }
+
+  function switchBook(bookKey) {
+    if (!BOOKS[bookKey] || !BOOKS[bookKey].data) {
+      showToast('데이터를 불러오는 중입니다...');
+      return;
+    }
+    activeBookKey = bookKey;
+    DATA = BOOKS[bookKey].data;
+    activeSubject = 'ALL';
+    activeImpFilter = 'all';
+    activeSourceFilter = 'all';
+    focusedConceptId = null;
+
+    document.querySelectorAll('.menu-tab').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.book === bookKey);
+    });
+    const brandIcon = document.querySelector('.brand-icon');
+    const brandTitle = document.querySelector('.brand h1');
+    if (brandIcon) brandIcon.textContent = BOOKS[bookKey].icon;
+    if (brandTitle) brandTitle.textContent = BOOKS[bookKey].title;
+
+    $('impFilterGroup').querySelectorAll('.imp-pill').forEach((p) => {
+      p.classList.toggle('active', p.dataset.imp === 'all');
+    });
+
+    populateSourceFilter();
+    renderSidebar();
+    renderCards(true);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    sidebar.classList.remove('open');
+  }
+
   // ===== Event Listeners =====
   function bindEvents() {
+    // Book menu switcher
+    document.querySelectorAll('.menu-tab').forEach((btn) => {
+      btn.addEventListener('click', () => switchBook(btn.dataset.book));
+    });
+
     // Subject navigation
     subjectNav.addEventListener('click', (e) => {
       const btn = e.target.closest('.subject-btn');
@@ -883,29 +944,28 @@
 
     try {
       if (window.__STUDY_DATA__) {
-        DATA = window.__STUDY_DATA__;
+        BOOKS.odap.data = window.__STUDY_DATA__;
       } else {
         const res = await fetch('study_data.json');
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        DATA = await res.json();
+        BOOKS.odap.data = await res.json();
       }
 
-      // Populate source filter
-      const sources = new Set();
-      Object.values(DATA.questions).forEach((q) => {
-        if (q.source) sources.add(q.source);
-      });
-      [...sources].sort().forEach((src) => {
-        const opt = document.createElement('option');
-        opt.value = src;
-        opt.textContent = src;
-        sourceFilter.appendChild(opt);
-      });
+      if (window.__LAST_ROUND_DATA__) {
+        BOOKS.lastround.data = window.__LAST_ROUND_DATA__;
+      } else {
+        try {
+          const res2 = await fetch('last_round_data.json');
+          if (res2.ok) BOOKS.lastround.data = await res2.json();
+        } catch (e) {}
+      }
 
+      DATA = BOOKS.odap.data;
+      populateSourceFilter();
       renderSidebar();
       renderCards(true);
     } catch (err) {
-      cardsContainer.innerHTML = `<div class="empty-state">데이터(study_data.json)를 불러오지 못했습니다: ${escapeHtml(err.message)}</div>`;
+      cardsContainer.innerHTML = `<div class="empty-state">데이터를 불러오지 못했습니다: ${escapeHtml(err.message)}</div>`;
     }
   }
 

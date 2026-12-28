@@ -1,0 +1,258 @@
+{
+  "batchId": "lr_28",
+  "subject": "천연물화학",
+  "part": 1,
+  "totalParts": 5,
+  "concepts": [
+    {
+      "category": "생합성 및 신약개발",
+      "keyPoints": [
+        "**shikimic acid 경로(시킴산 경로)**: 방향족 아미노산(Phe, Tyr, Trp) 및 C6-C3 단위(**phenylpropanoid**)를 생성하며, **lignan**, lignin, **coumarin**, **cinnamic aldehyde**, **myristicin**, **eugenol** 등이 이 경로로 생합성됨",
+        "**mevalonic acid 경로(MVA/MEP 경로)**: C5 이소프렌 단위(IPP/DMAPP)를 거쳐 **monoterpene**(iridoid 포함), **sesquiterpene**, diterpene, **triterpene**, **steroid**, **carotenoid** 등을 생합성함",
+        "**acetate-malonate 경로(아세트산-말론산 경로)**: **fatty acid**(지방산)와 polyketide계 화합물(anthraquinone, phloroglucinol계 등)을 생합성함",
+        "**alkaloid 생합성 전구물질**: **ornithine** → **tropane계**(**hyoscyamine**, atropine, scopolamine, cocaine); **tyrosine** → isoquinoline/morphinan계(codeine, emetine, berberine); **tryptophan** → indole계(lysergic acid, catharanthine)",
+        "**천연 선도물질 → 개발된 합성의약품**: **cocaine** → **procaine**·lidocaine(국소마취제), **l-ephedrine** → **methamphetamine**·salbutamol, **salicin** → **aspirin**, **dicoumarol** → **warfarin**, **khellin** → cromolyn·carbocromene·amiodarone, **physostigmine** → neostigmine, **morphine** → dextromethorphan·pethidine"
+      ],
+      "mnemonics": "시-페닐리그난(Shikimic→Phenylpropanoid/Lignan), 메바-테스카(Mevalonic→테르펜/스테로이드/카로티노이드), 오-트로판(Ornithine→Tropane/Hyoscyamine), 코프-에메(Cocaine→Procaine, Ephedrine→Methamphetamine)",
+      "questionIds": [
+        31,
+        32,
+        33,
+        259,
+        260,
+        261
+      ],
+      "summary": "천연물의 3대 생합성 경로(shikimic acid, mevalonic acid, acetate-malonate)와 알칼로이드 전구 아미노산, 그리고 천연 생리활성 선도물질로부터 유도된 합성의약품을 정리한 핵심 개념이다.",
+      "title": "생합성 경로와 천연물 선도물질"
+    },
+    {
+      "category": "구조분석",
+      "keyPoints": [
+        "**자외선흡수 스펙트럼(UV)**: **HPLC 검출기**(UV/PDA)로 가장 많이 사용되며, 공액 이중결합(발색단)의 흡수를 측정하여 분리된 물질의 **기본 골격** 판별(flavonoid, coumarin 등)에 대한 정보를 제공함",
+        "**적외선흡수 스펙트럼(IR)**: 분자를 구성하는 원자 사이의 **신축진동(stretching)**과 **변각진동(bending)**을 이용하며, **관능기 영역**(4000~1500 cm⁻¹)과 **지문 영역**(1500~400 cm⁻¹)으로 나뉨",
+        "**IR 측정법**: 고체 시료를 KBr과 혼합해 가압 성형하는 **정제법**과 액체 시료(또는 용액)를 NaCl 셀 등에 도포·주입하는 **액체법**이 있음",
+        "**기타 분석법 비교**: **원소분석**(구성 원소 비율·실험식), **질량 스펙트럼(MS)**(분자량·조각이온), **핵자기공명 스펙트럼(NMR)**(수소·탄소 환경 및 입체구조 규명)"
+      ],
+      "mnemonics": "UV는 HPLC 최다 검출기·골격 확인 / IR은 신축·변각진동·관능기/지문영역·정제법/액체법",
+      "questionIds": [
+        38,
+        262
+      ],
+      "summary": "천연물 구조 규명 및 기기분석에서 시험에 빈출되는 UV 스펙트럼(HPLC 검출기 및 골격 정보)과 IR 스펙트럼(진동 방식, 영역 구분, 측정법)의 핵심 원리를 정리한다.",
+      "title": "천연물 구조 분석 (UV 및 IR 스펙트럼)"
+    },
+    {
+      "category": "당류 및 배당체",
+      "keyPoints": [
+        "**6-deoxyhexose(6-데옥시육탄당)**: 6번 탄소의 수산기(-OH)가 수소(-H)로 환원된 단당으로 **rhamnose**(**D-rhamnose** / L-rhamnose), fucose, quinovose 등이 해당함 (D-talose·D-glucose는 aldohexose, D-fructose는 ketohexose, D-apiose는 분지 오탄당)",
+        "**포도당(D-glucose) 동종 이당류 결합 양식**: **gentiobiose** = **β-D-glucopyranosyl-(1→6)-D-glucopyranose**, **cellobiose** = β-D-Glc-(1→4)-D-Glc, **maltose** = α-D-Glc-(1→4)-D-Glc, **sophorose** = β-D-Glc-(1→2)-D-Glc",
+        "**이종 이당류**: **lactose**(유당)는 **β-D-galactopyranosyl-(1→4)-D-glucopyranose**로 갈락토오스와 포도당이 결합하여 포도당만으로 이루어진 sophorose·cellobiose·maltose·gentiobiose와 구성 단당이 다름 (sucrose는 Glc α1↔β2 Fru 비환원당)"
+      ],
+      "mnemonics": "6-데옥시 람노(Rhamnose), 포도당 1→6 베타는 겐티오(Gentiobiose), 소·셀·말·겐은 포-포(Glc-Glc), 락토스만 갈-포(Gal-Glc)!",
+      "questionIds": [
+        39,
+        263,
+        264
+      ],
+      "summary": "배당체 당부(glycone)를 구성하는 특수 단당류(6-deoxyhexose)와 소당류(이당류)의 구성 단당 및 글리코시드 결합 위치 차이를 정리한다.",
+      "title": "단당류 및 소당류의 구조 분류"
+    },
+    {
+      "category": "테르페노이드",
+      "keyPoints": [
+        "**paeoniflorin(파에오니플로린)**: 작약(*Paeonia lactiflora*)의 주성분으로 **pinane형 monoterpene** 골격(변형 cage형) 배당체이며, **benzoic acid와 ester 결합(benzoate 구조)**을 가지고, 동물실험에서 **진정·진경·항염증** 작용을 나타냄",
+        "**α-santonin(알파-산토닌)**: **시나화**(*Artemisia cina*) 꽃봉오리에 함유된 **eudesmane형 sesquiterpene** lactone으로, 고리 내 **1,4-dien-3-one** 부분구조를 지니며 **회충 구제(구충)** 효능이 있음",
+        "**juvabione(주바비온)**: *Abies balsamea*(발삼전나무) 재부에서 분리된 **bisabolane형 sesquiterpene**으로, **todomatuic acid의 methyl ester** 구조이며 곤충 **유약호르몬(juvenile hormone)** 활성을 가짐"
+      ],
+      "mnemonics": "작약 파에오니는 피네인+벤조에이트(진정·진경), 시나화 산토닌은 유데스만 1,4-디엔-3-온(회충 구충)",
+      "questionIds": [
+        265,
+        266
+      ],
+      "summary": "모노테르펜 배당체인 paeoniflorin과 세스퀴테르펜 락톤·에스테르(α-santonin, juvabione)의 기원 식물, 기본 골격, 특징적 부분구조 및 생리활성을 정리한다.",
+      "title": "모노테르펜과 세스퀴테르펜의 대표 성분"
+    },
+    {
+      "category": "테르페노이드 및 스테로이드",
+      "keyPoints": [
+        "**triterpene 기본 골격**: **oleanane계**(**β-amyrin**, oleanolic acid, glycyrrhetic acid, hederagenin) vs **ursane계**(α-amyrin, ursolic acid) vs **dammarane계**(panaxadiol, **panaxatriol**) vs **euphane계**(**euphol**)",
+        "**spirostane 골격 사포닌**: C27 스테로이드 사포닌(steroidal saponin)의 대표 골격으로 **parillin**(사르사파릴라 성분, sarsasapogenin 배당체), diosgenin 등이 이에 속함",
+        "**강심배당체(cardiac glycoside) 분류**: C23 5원 불포화 락톤환인 **cardenolide계**(ouabain, gitoxin, glucogitaloxin, cymarin, lanatoside A, digitoxigenin) vs C24 6원 불포화 락톤환인 **bufadienolide계**(해총의 **scillaren A**, 섬수의 bufalin 등)",
+        "**식물 pregnane(digitanol 배당체)**: 디기탈리스(*Digitalis purpurea*) 잎에는 C23 강심배당체 비당부인 digitoxigenin 외에도 C21 식물 pregnane 골격인 digitanol 배당체 비당부 **diginigenin**이 함유되어 있음 (fucosterol·ergosterol은 sterol, hederagenin은 triterpene)"
+      ],
+      "mnemonics": "베타 아미린은 올레아난(β-O), 알파는 우르산(α-U), 6원 부파-실라렌A(Scillaren A), 스피로-파릴린(Parillin), 식물 프레그난은 디기니게닌(Diginigenin)",
+      "questionIds": [
+        35,
+        37,
+        40,
+        267
+      ],
+      "summary": "트리테르펜의 세부 골격 분류와 스테로이드 사포닌(spirostane), 강심배당체(cardenolide vs bufadienolide), 그리고 디기탈리스의 식물 pregnane(digitanol) 성분을 구분한다.",
+      "title": "트리테르펜·사포닌·강심배당체·식물 프레그난"
+    },
+    {
+      "category": "페놀성 화합물",
+      "keyPoints": [
+        "**lignin(리그닌) vs lignan류**: **lignin**은 육상식물 줄기 목부의 목화된 세포벽에 침착되어 목재의 **20~30%**를 차지하는 **C6-C3 산화중합체**임; **norlignan**은 C18 리그난에서 탄소가 탈락한 **C17 골격**으로 **sugiresinol**, hinokiresinol 등이 속함 (magnolol은 neolignan, gomisin A·furoguaiacin은 lignan)",
+        "**diarylheptanoid**: 두 개의 방향족 고리(aryl)가 탄소 7개 사슬(heptane)로 연결된 C6-C7-C6 구조로 강황의 **curcumin**이 대표적임",
+        "**phloroglucinol계 화합물**: polyketide(acetate-malonate 경로) 유래 페놀성 화합물로 **filicinic acid**, **humulone**(호프), **aspidin**(면마), **rottlerin**(카말라), **kosin**(쿠소)이 공통적으로 이에 속함",
+        "**anthraquinone 이량체(bianthraquinone)**: **skyrin**(emodin 이량체)이 해당함 (tectoquinone, rhein, emodic acid, islandicin은 모두 단량체 anthraquinone)",
+        "**tannin(탄닌) 분류 및 녹차 탄닌**: **가수분해성 탄닌**은 **gallotannin**(**오배자 tannin**)과 **ellagitannin**(tellimagrandin/tellimatrandin, chebulagic acid, geraniin)으로 구분됨; **축합형 탄닌**은 procyanidin 및 카테킨류이며, **녹차에서 가장 함량이 높은 탄닌(카테킨)**은 **(-)-epigallocatechin gallate(EGCG)**임 (theaflavin은 홍차 발효 색소)"
+      ],
+      "mnemonics": "목재 20~30% 중합=리그닌, 노르리그난=스기레시놀, 커큐민=다이아릴헵타노이드, 필-후-아-로-코=플로로글루시놀, 안트라 이량체=스카이린, 갈로=오배자, 녹차 1등=EGCG",
+      "questionIds": [
+        34,
+        36,
+        41,
+        42,
+        43,
+        268,
+        269
+      ],
+      "summary": "C6-C3 중합체(리그닌·노르리그난), 다이어릴헵타노이드(커큐민), 플로로글루시놀계, 안트라퀴논 이량체, 그리고 가수분해성·축합형 탄닌의 대표 성분을 총정리한다.",
+      "title": "페놀성 천연물 (리그난·리그닌·탄닌·폴리케타이드)"
+    },
+    {
+      "category": "플라보노이드",
+      "keyPoints": [
+        "**flavonoid 세부 골격 분류**: **flavonol**(3-OH; **myricetin**, **kaempferol**, quercetin, rutin, icariin), **flavone**(apigenin, baicalein, baicalin), **flavanone**(naringenin, **hesperidin**), dihydroflavonol(aromadendrin), aurone(sulfuretin), flavan-3-ol(L-epicatechin), anthocyanin(shisonin)",
+        "**hesperidin(헤스페리딘)**: **Citrus 속**(진피 등)에서 분리되는 **flavanone 배당체**(hesperetin-7-rutinoside)로, **항모세혈관 투과성 효과**(모세혈관 강화, 비타민 P 활성)를 나타냄",
+        "**isoflavonoid 및 식물성 에스트로겐**: **daidzein**, daidzin, **puerarin**, **rotenone**(rotenoid계) 등이 포함되며, 특히 주로 콩과 식물에 함유된 **daidzein** 등은 호르몬 유사물질(phytoestrogen)로서 **심혈관질환·골다공증 예방 및 유방암 발생도 감소**(호르몬 대체요법)에 활용됨",
+        "**flavonoid 확인 시험법 및 비플라보노이드 구분**: flavonoid 구성환의 **환원력**을 이용한 대표 정색 시험은 **Mg-HCl 반응(Shinoda 반응)**임 (Vitali 반응=tropane 알칼로이드, FeCl₃=페놀성 수산기, Liebermann-Burchard=스테로이드·트리테르펜); **pinane**은 monoterpene 골격으로 flavonoid가 아님"
+      ],
+      "mnemonics": "플라보놀 퀘캠미(Quercetin·Kaempferol·Myricetin), 귤 헤스페리딘은 플라바논 모세혈관, 콩 다이드제인 이소플라보노이드, 환원력 확인은 Mg-HCl(시노다)",
+      "questionIds": [
+        44,
+        45,
+        270,
+        271,
+        481,
+        482
+      ],
+      "summary": "플라보노이드 각 세부 골격(flavonol, flavanone, isoflavonoid 등)의 대표 성분과 hesperidin·daidzein의 생리활성, 그리고 Mg-HCl 환원 정색 반응을 정리한다.",
+      "title": "플라보노이드 골격 분류·대표 성분·확인 시험"
+    }
+  ],
+  "explanations": {
+    "31": {
+      "answer": "4",
+      "explanation": "lignan은 shikimic acid 경로로 생성된 C6-C3 단위(phenylpropanoid)가 이량체화되어 생합성된다. iridoid·triterpene·steroid는 mevalonic acid 경로, fatty acid는 acetate-malonate 경로로 생합성된다."
+    },
+    "32": {
+      "answer": "2",
+      "explanation": "monoterpene(C10), sesquiterpene(C15), carotenoid(C40) 등의 테르페노이드 계열은 이소프렌 단위를 생성하는 mevalonic acid 경로(및 MEP 경로)를 주 생합성 경로로 한다."
+    },
+    "33": {
+      "answer": "5",
+      "explanation": "국소마취작용을 지닌 천연 알칼로이드 cocaine을 선도물질로 하여 procaine이나 lidocaine 같은 합성 국소마취제가 개발되었다. ①은 physostigmine-neostigmine, ②는 morphine-dextromethorphan, ③은 dicoumarol-warfarin, ④는 salicin-aspirin이 바른 짝이다."
+    },
+    "34": {
+      "answer": "3",
+      "explanation": "녹차에 함유된 탄닌(카테킨류) 중 함량이 가장 높고 항산화 등 주요 활성을 나타내는 성분은 (-)-epigallocatechin gallate(EGCG)이다. theaflavin은 홍차 발효 과정에서 생성되는 적색소이며, geraniin은 이질풀의 ellagitannin이다."
+    },
+    "35": {
+      "answer": "4",
+      "explanation": "해총(Urginea maritima)에 함유된 scillaren A는 아글리콘에 6원 불포화 락톤환을 갖는 C24 bufadienolide계 강심배당체이다. ouabain, gitoxin, glucogitaloxin, cymarin은 모두 5원 불포화 락톤환을 갖는 C23 cardenolide계 강심배당체이다."
+    },
+    "36": {
+      "answer": "4",
+      "explanation": "skyrin은 두 분자의 emodin이 C-C 결합으로 연결된 이량체(bianthraquinone) 성분이다. tectoquinone, rhein, emodic acid, islandicin은 모두 단량체 anthraquinone에 해당한다."
+    },
+    "37": {
+      "answer": "5",
+      "explanation": "parillin은 사르사파릴라에 함유된 C27 spirostane 골격의 스테로이드 사포닌 성분이다. ouabain·lanatoside A는 cardenolide 강심배당체, withanolide는 스테로이드 락톤이며, adonilide 등은 강심배당체 계열이다."
+    },
+    "38": {
+      "answer": "2",
+      "explanation": "자외선흡수(UV) 스펙트럼 분석은 HPLC의 검출기(UV/PDA)로 가장 널리 쓰이며, 공액 이중결합 등 발색단 분석을 통해 물질의 기본 골격에 대한 정보를 제공한다. (선지 번호 표기상 ②가 자외선흡수 스펙트럼 분석이다.)"
+    },
+    "39": {
+      "answer": "4",
+      "explanation": "sophorose(β1→2), cellobiose(β1→4), maltose(α1→4), gentiobiose(β1→6)는 모두 2분자의 D-glucose로만 이루어진 동종 이당류이다. 반면 lactose는 D-galactose와 D-glucose(β1→4)로 구성된 이종 이당류이다."
+    },
+    "40": {
+      "answer": "2",
+      "explanation": "β-amyrin은 대표적인 oleanane형 pentacyclic triterpene 성분이다. α-amyrin과 ursolic acid는 ursane형, panaxatriol은 dammarane형, euphol은 euphane형 triterpene이다."
+    },
+    "41": {
+      "answer": "1",
+      "explanation": "filicinic acid, aspidin(면마), humulone(호프), rottlerin(카말라), kosin(쿠소)은 모두 polyketide 경로에서 유래하는 phloroglucinol계 천연물이다."
+    },
+    "42": {
+      "answer": "5",
+      "explanation": "강황의 주성분인 curcumin은 두 개의 페닐 고리가 7탄소 사슬로 연결된 대표적인 diarylheptanoid 성분이다. rottlerin과 filicinic acid는 phloroglucinol계, tetrahydrocannabinol은 대마의 cannabinoid계, hydroxyresveratrol은 stilbene계이다."
+    },
+    "43": {
+      "answer": "5",
+      "explanation": "오배자 tannin은 gallic acid가 중심 당(glucose)에 여러 개 에스테르 결합한 대표적 gallotannin이다. tellimagrandin(tellimatrandin)과 chebulagic acid는 ellagitannin, procyanidin은 축합형 탄닌이며, theaflavin은 홍차의 benzotropolone계 색소이다."
+    },
+    "44": {
+      "answer": "2",
+      "explanation": "myricetin은 C환 3번 위치에 수산기를 갖는 flavonol 골격의 성분이다. apigenin은 flavone, naringenin은 flavanone, aromadendrin은 dihydroflavonol에 해당한다."
+    },
+    "45": {
+      "answer": "3",
+      "explanation": "hesperidin은 Citrus 속(진피 등)에 풍부한 flavanone 배당체(hesperetin-7-rutinoside)로서, 비타민 P 활성을 통해 모세혈관 투과성을 낮추고 모세혈관을 강화하는 효과가 있다."
+    },
+    "259": {
+      "answer": "2",
+      "explanation": "(36번 기준) 천연 알칼로이드 선도물질인 l-ephedrine으로부터 합성의약품 methamphetamine이 개발되었다. ①은 salicin→aspirin 순이 반대이며, ③ khellin→cromolyn/carbocromene, ④ dicoumarol→warfarin, ⑤ morphine→pethidine·pentazocine 등이다. (참고: 하단에 병기된 37번의 shikimic acid 경로 성분은 ② eugenol이다.)"
+    },
+    "260": {
+      "answer": "5",
+      "explanation": "cinnamic aldehyde(계피), coumarin, myristicin(육두구)은 모두 shikimic acid 경로에서 유래하는 C6-C3 기본 골격을 가진 phenylpropanoid 계열 화합물이다."
+    },
+    "261": {
+      "answer": "3",
+      "explanation": "hyoscyamine(atropine, scopolamine, cocaine 등 tropane계 알칼로이드)은 염기성 아미노산인 ornithine을 전구물질로 하여 생합성된다. codeine과 emetine은 tyrosine 유래, lysergic acid와 catharanthine은 tryptophan 유래 알칼로이드이다."
+    },
+    "262": {
+      "answer": "3",
+      "explanation": "원자 간 신축진동과 변각진동을 이용하며, 스펙트럼이 관능기 영역과 지문 영역으로 나뉘고 정제법(KBr법)과 액체법으로 측정하는 분석법은 적외선 흡수 스펙트럼(IR) 분석이다."
+    },
+    "263": {
+      "answer": "5",
+      "explanation": "rhamnose(D/L-rhamnose)는 6탄당(hexose)의 6번 탄소 수산기가 수소로 치환된 6-deoxyhexose에 해당하는 단당이다. D-talose·D-glucose는 aldohexose, D-fructose는 ketohexose, D-apiose는 분지 오탄당이다."
+    },
+    "264": {
+      "answer": "5",
+      "explanation": "gentiobiose는 2분자의 D-glucopyranose가 β-(1→6) 글리코시드 결합을 이룬 소당류이다. maltose는 α-(1→4), cellobiose는 β-(1→4) 결합이며, lactose는 Gal-β(1→4)-Glc, sucrose는 Glc-α(1↔2)β-Fru이다."
+    },
+    "265": {
+      "answer": "4",
+      "explanation": "작약의 주성분인 paeoniflorin은 pinane형 monoterpene 배당체이면서 benzoic acid가 에스테르 결합한 benzoate 구조를 가지며, 진정·진경·항염증 작용을 나타낸다."
+    },
+    "266": {
+      "answer": "4",
+      "explanation": "(44번 기준) α-santonin은 시나화 꽃봉오리에 함유된 eudesmane형 sesquiterpene lactone으로 1,4-dien-3-one 부분구조를 가지며 회충 구제(구충) 효능이 있다. (참고: 하단에 병기된 45번의 bisabolane 골격 유약호르몬 활성 물질은 ③ juvabione이다.)"
+    },
+    "267": {
+      "answer": "1",
+      "explanation": "디기탈리스 잎에는 C23 강심배당체(digitoxigenin 등) 외에도 diginin 같은 digitanol 배당체가 함유되어 있으며, 그 비당부인 diginigenin이 C21 식물 pregnane 골격에 해당한다."
+    },
+    "268": {
+      "answer": "2",
+      "explanation": "lignin은 육상식물 목화된 세포벽에 침착되어 목재의 약 20~30%를 차지하는 C6-C3 단위(페닐프로파노이드)의 고분자 산화중합체이다. lignan과 norlignan 등은 저분자 이량체 계열이다."
+    },
+    "269": {
+      "answer": "5",
+      "explanation": "sugiresinol은 C18 리그난 골격에서 탄소 하나가 탈락한 C17 골격의 norlignan 성분이다. magnolol은 neolignan, coumaric acid는 phenylpropanoid 단량체, furoguaiacin과 gomisin A는 lignan이다."
+    },
+    "270": {
+      "answer": "2",
+      "explanation": "kaempferol(kaemferol)은 3번 위치에 수산기가 있는 flavonol 골격 성분이다. apigenin은 flavone, daidzin은 isoflavone 배당체, naringenin은 flavanone, sulfuretin은 aurone에 해당한다."
+    },
+    "271": {
+      "answer": "2",
+      "explanation": "daidzein은 대두·갈근 등 콩과 식물에 풍부한 isoflavonoid계 식물성 에스트로겐(phytoestrogen)으로 골다공증 및 심혈관질환 예방과 호르몬 대체요법으로 주목받는다."
+    },
+    "481": {
+      "answer": "4",
+      "explanation": "Mg-HCl 반응(Shinoda 반응)은 금속 마그네슘과 진한 염산에서 발생하는 수소의 환원력으로 flavonoid 구성환의 카르보닐기를 환원시켜 적색~자적색 정색을 확인하는 시험법이다. Vitali 반응은 tropane 알칼로이드, FeCl₃ 반응은 페놀성 수산기, Liebermann-Burchard 반응은 스테로이드·트리테르펜 확인법이다."
+    },
+    "482": {
+      "answer": "4",
+      "explanation": "puerarin(isoflavone 배당체), quercetin(flavonol), baicalein(flavone), rotenone(rotenoid/isoflavonoid)은 모두 flavonoid 계열 물질이지만, pinane만 monoterpene 기본 골격에 해당하여 분류가 다르다."
+    }
+  }
+}

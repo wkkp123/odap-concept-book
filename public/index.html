@@ -25,8 +25,8 @@
       </div>
 
       <div class="menu-switcher" role="tablist" aria-label="메인 메뉴">
-        <button class="menu-tab active" data-menu="concepts" role="tab">📘 오답 개념서</button>
-        <button class="menu-tab" data-menu="exams" role="tab">🔥 라스트한바꾸</button>
+        <button class="menu-tab active" data-book="odap" role="tab">📘 오답 개념서</button>
+        <button class="menu-tab" data-book="lastround" role="tab">🔥 라스트한바꾸</button>
       </div>
 
       <div id="conceptsSidebarBody" class="sidebar-body">
@@ -56,17 +56,6 @@
         <div class="section-label">과목 목록</div>
         <nav id="subjectNav" class="subject-nav"></nav>
       </div>
-      </div>
-
-      <div id="examsSidebarBody" class="sidebar-body hidden">
-        <div class="sidebar-section">
-          <div class="section-label">라스트한바꾸 진행 현황</div>
-          <div id="examsOverallStats" class="exams-overall-stats">원광대 모의고사 10회분</div>
-        </div>
-        <div class="sidebar-section subjects-section">
-          <div class="section-label">원광대 모의고사 (2018~2022)</div>
-          <nav id="examListNav" class="subject-nav"></nav>
-        </div>
       </div>
 
       <div class="sidebar-footer">
@@ -130,69 +119,6 @@
         <button id="loadMoreBtn" class="btn-primary">더 보기</button>
       </div>
     </div>
-
-    <!-- Main Workspace (Last Round Mock Exams) -->
-    <div id="examsMainArea" class="main-area exams-main hidden">
-      <header class="topbar exam-topbar">
-        <div class="exam-topbar-left">
-          <button id="openSidebarExamBtn" class="icon-btn mobile-only" title="메뉴 열기">☰</button>
-          <h2 id="examTitleHeading" class="exam-title-heading">원광대 모의고사</h2>
-          <div class="exam-jump-group">
-            <button id="jumpP1Btn" class="btn-ghost small">1교시</button>
-            <button id="jumpP2Btn" class="btn-ghost small">2교시</button>
-            <button id="jumpAnsBtn" class="btn-ghost small">정답표</button>
-            <a id="openPdfNewTab" class="btn-ghost small" href="#" target="_blank" rel="noopener">새 창 ↗</a>
-          </div>
-        </div>
-        <div class="exam-topbar-right">
-          <div class="timer-box">
-            <span id="examTimerDisplay" class="timer-display">00:00:00</span>
-            <button id="timerToggleBtn" class="btn-ghost small">▶ 시작</button>
-            <button id="timerResetBtn" class="btn-ghost small" title="타이머 초기화">↺</button>
-          </div>
-          <div class="layout-toggle">
-            <button class="btn-ghost small active" data-exam-layout="split">분할</button>
-            <button class="btn-ghost small" data-exam-layout="pdf">PDF</button>
-            <button class="btn-ghost small" data-exam-layout="omr">OMR</button>
-          </div>
-          <button id="themeToggleExamBtn" class="icon-btn" title="다크모드 전환">🌙</button>
-        </div>
-      </header>
-
-      <div id="examSplitWorkspace" class="exam-split-workspace">
-        <section class="exam-pdf-pane">
-          <iframe id="examPdfFrame" class="exam-pdf-frame" title="모의고사 시험지 PDF"></iframe>
-        </section>
-
-        <section class="exam-omr-pane">
-          <div class="omr-score-banner" id="omrScoreBanner"></div>
-
-          <div class="omr-controls-top">
-            <div class="omr-period-tabs">
-              <button class="omr-period-tab active" data-period="p1" id="periodTabP1">1교시</button>
-              <button class="omr-period-tab" data-period="p2" id="periodTabP2">2교시</button>
-            </div>
-            <div class="omr-action-btns">
-              <label class="instant-grade-label" title="켜면 답을 찍자마자 정답 여부를 바로 보여줍니다">
-                <input type="checkbox" id="instantGradeChk" />
-                <span>바로채점</span>
-              </label>
-              <button id="gradeExamBtn" class="btn-primary small">채점하기</button>
-              <button id="resetExamBtn" class="btn-ghost small">초기화</button>
-            </div>
-          </div>
-
-          <div class="omr-filter-bar" id="omrFilterBar">
-            <button class="imp-pill active" data-omr-filter="all">전체</button>
-            <button class="imp-pill" data-omr-filter="unanswered">미풀이</button>
-            <button class="imp-pill imp-1" data-omr-filter="wrong">오답만</button>
-            <button class="imp-pill imp-2" data-omr-filter="imp">중요 1·2·3</button>
-          </div>
-
-          <div id="omrList" class="omr-list"></div>
-        </section>
-      </div>
-    </div>
   </div>
 
   <!-- Floating Highlighter Popover (on text drag) -->
@@ -214,8 +140,7 @@
   <div id="toast" class="toast hidden"></div>
 
   <script src="study_data.js"></script>
-  <script src="exams_data.js"></script>
+  <script src="last_round_data.js"></script>
   <script src="app.js"></script>
-  <script src="exams.js"></script>
 </body>
 </html>

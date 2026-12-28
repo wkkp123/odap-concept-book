@@ -1,0 +1,252 @@
+{
+  "batchId": "lr_65",
+  "subject": "생화학",
+  "part": 3,
+  "totalParts": 3,
+  "concepts": [
+    {
+      "category": "단백질 구조와 기능",
+      "keyPoints": [
+        "**이황화 결합(disulfide bond)**을 가지는 아미노산은 두 개의 **cysteine** 잔기가 산화되어 결합한 **cystine**이다(methionine, lysine, glutathione 등과 구분).",
+        "**단백질 변성(denaturation)**은 **1차 구조(펩타이드 결합)**는 유지한 채 2·3·4차 구조를 안정화하는 **수소결합**, **소수성 상호작용**, 이온결합, **이황화 결합** 등이 파괴되는 현상으로, 그 결과 **생리활성 감소** 및 **용해도 감소**(침전·응집)가 초래된다.",
+        "**괴혈병(scurvy)**과 직접 관련된 단백질은 **콜라겐(collagen)**으로, 비타민 C 결핍 시 proline·lysine의 수산화(hydroxylation) 장애로 **콜라겐 삼중나선** 안정화가 저해되어 발병한다.",
+        "**렉틴(lectin)**은 **탄수화물(당질)**에 특이적으로 결합하는 단백질로, 세포 간 인지·신호전달·세포 부착 과정에서 핵심 역할을 수행한다."
+      ],
+      "mnemonics": "씨스틴(-S-S- 이황화 결합 쌍둥이)은 변성되면 생리활성·용해도가 뚝! 괴혈병은 비타민 C 부족한 콜라겐, 렉틴은 탄수화물(당) 짝꿍!",
+      "questionIds": [
+        1970,
+        1972,
+        1973,
+        1975,
+        2217
+      ],
+      "summary": "아미노산의 이황화 결합(cystine), 단백질 변성에 따른 물리화학적 변화, 콜라겐과 괴혈병, 탄수화물 결합 단백질 렉틴의 핵심 성질을 정리한다.",
+      "title": "단백질 구조·변성 및 특수 단백질(콜라겐·렉틴)"
+    },
+    {
+      "category": "단백질 분석 및 효소 반응속도론",
+      "keyPoints": [
+        "**SDS-PAGE**(SDS-폴리아크릴아마이드 겔 전기영동)에서 **SDS**는 단백질의 2·3차 구조를 풀고 균일한 **(-)전하**를 부여하여, 등전점(**pI**)이 아닌 **분자량(크기)**에 따라 분리한다(작은 단백질이 빠르게 이동). **TEMED**는 아크릴아마이드 중합 연쇄반응의 촉매이며, **separating gel의 pH**(약 8.8)가 **stacking gel의 pH**(약 6.8)보다 높다(pI 기반 분리는 등전점 전기영동 IEF).",
+        "**Edman degradation(에드만 분해)**은 펩타이드 사슬의 **N-말단(N-terminal)** 아미노산을 하나씩 순차적으로 절단·표지하여 **아미노산 서열**을 결정하는 방법이다.",
+        "**Michaelis-Menten 식** $V = \\frac{V_{\\max}[S]}{K_m + [S]}$에서 **$K_m$**은 효소 반응속도가 최대속도의 절반($\\frac{1}{2}V_{\\max}$)에 도달할 때의 기질 농도로, **효소와 기질 간 친화성(affinity)**의 지표이다($K_m$이 작을수록 친화성 높음).",
+        "기질 농도가 $[S] = K_m$일 때 효소 반응속도는 **$V = \\frac{1}{2}V_{\\max}$**가 된다."
+      ],
+      "mnemonics": "SDS-PAGE는 크기(분자량) 순, pI는 IEF! 에드만(Edman)은 N-말단부터, Km은 친화성 지표이며 [S]=Km이면 V=1/2 Vmax!",
+      "questionIds": [
+        1971,
+        2219,
+        2220,
+        2221
+      ],
+      "summary": "SDS-PAGE 전기영동의 원리와 구성 요소, Edman 분해법을 통한 단백질 서열 분석, Michaelis-Menten 효소 반응속도론의 Km 개념을 정리한다.",
+      "title": "단백질 분리·서열 분석 및 효소 반응속도론"
+    },
+    {
+      "category": "단백질 구조와 기능",
+      "keyPoints": [
+        "**Myoglobin**은 **3차 구조**의 단량체 산소 저장 단백질이자 **X-선 결정학**으로 구조가 규명된 최초의 단백질로, 산소 포화 곡선이 **쌍곡선형(hyperbolic)**이다. 반면 **Hemoglobin**은 $\\alpha_2\\beta_2$ **4차 구조**의 **알로스테릭(allosteric) 단백질**로 양성 협동성을 보여 산소 분압 증가 시 서서히 증가하다 중간에 급증한 뒤 완만해지는 **S자형(sigmoidal)** 곡선을 나타낸다.",
+        "두 단백질 모두 $O_2$가 **heme의 철($Fe^{2+}$)**에 일시적·가역적으로 결합해 운반·저장하며, 글로빈(단백질 주머니) 구조의 입체장애(원위 히스티딘 등)가 **heme에 대한 일산화탄소(CO)의 친화력을 크게 감소**시킨다.",
+        "**Myoglobin**의 heme 철($Fe^{2+}$) 원자와 직접 배위결합(근위 결합)을 형성하는 아미노산은 **히스티딘(histidine, proximal His F8)**이다.",
+        "**Hb S 질환(겸상적혈구빈혈)**은 Hemoglobin **$\\beta$-소단위체 6번째** 아미노산인 친수성 **glutamate(Glu)**가 소수성 **valine(Val)**으로 치환되는 점돌연변이로 발생한다."
+      ],
+      "mnemonics": "마(Myo)는 3차 단량체·쌍곡선·X선 최초! 헤(Hemo)는 4차 알로스테릭·S자형! 헴 Fe의 짝은 히스티딘, Hb S는 β-6 Glu→Val!",
+      "questionIds": [
+        1489,
+        1728,
+        1974,
+        2218
+      ],
+      "summary": "Myoglobin과 Hemoglobin의 3·4차 구조 및 산소 결합 곡선 차이, heme과 histidine의 결합, CO 친화력 억제 기전, Hb S 유전질환을 비교 정리한다.",
+      "title": "Myoglobin·Hemoglobin 구조 및 산소 결합·Hb S 질환"
+    },
+    {
+      "category": "탄수화물 대사 및 조절",
+      "keyPoints": [
+        "**해당과정(glycolysis)**의 10단계 효소에는 **hexokinase(glucokinase)**, **phosphoglucose isomerase(PGI)**, **phosphofructokinase-1(PFK-1)**, **aldolase**, **enolase**, **pyruvate kinase** 등이 포함되며, **gluconokinase**는 관여하지 않는다.",
+        "해당과정을 조절하는 3대 핵심 효소인 **hexokinase**, **PFK-1**, **pyruvate kinase**는 모두 생리적 조건에서 **비가역반응(단방향 반응)**을 촉매한다.",
+        "**당신생(gluconeogenesis)**의 주요 전구체는 **lactate(젖산)**, **glycerol(글리세롤)**, **oxaloacetate(OAA)**, **$\\alpha$-ketoglutarate**(당원성 아미노산·TCA 중간체) 등이며, **acetate(Acetyl-CoA)**는 포유류에서 순(net) 포도당 신생 전구체가 될 수 없다.",
+        "간에서 지방산 $\\beta$-산화로 생성된 **Acetyl-CoA**는 **pyruvate carboxylase(피루브산 카복실화효소)**를 다른 자리 입체성으로 **활성화**하여 당신생을 촉진한다. 반면 **치료하지 않은 당뇨환자**는 간에서 **포도당 신생성(당신생) 증가**로 **OAA**가 소모되어 **TCA 회로 중간체가 고갈**되므로, 지방산 산화로 생긴 Acetyl-CoA가 TCA 회로에 들어가지 못하고 간에 축적(케톤체 생성 증가)된다.",
+        "오탄당 인산 경로의 **glucose 6-phosphate dehydrogenase(G6PD)** 결핍 시 NADPH 생성이 감소하여 환원형 글루타티온(GSH) 재생이 저하되므로 산화 스트레스에 의해 **적혈구 파괴(용혈)**가 일어난다.",
+        "**유당불내증(lactose intolerance)**은 소장의 lactase 결핍으로 유제품 섭취 시 설사·복부 팽만(가스)이 나타나는 질환으로, **북유럽인에 비해 아시아·아프리카계에서 흔하다**."
+      ],
+      "mnemonics": "해당 조절 3총사(Hexo·PFK1·PK)는 비가역! Gluconokinase는 제외! 당신생은 Acetate 불가, Acetyl-CoA는 Pyruvate carboxylase ON! G6PD 결핍은 적혈구 용혈!",
+      "questionIds": [
+        1724,
+        1725,
+        1726,
+        1976,
+        1977,
+        1978,
+        1979
+      ],
+      "summary": "해당과정의 효소와 비가역 조절 단계, 당신생 기질·활성화 기전 및 당뇨 시 케톤 축적 기전, G6PD 결핍증과 유당불내증을 정리한다.",
+      "title": "해당과정·당신생 조절 및 탄수화물 대사 질환"
+    },
+    {
+      "category": "지질 및 질소 대사",
+      "keyPoints": [
+        "포유류의 주요 **저장지방** 형태로서 주로 피하 지방조직에 축적되는 물질은 **triglyceride(중성지방, triacylglycerol)**이다.",
+        "**Tay-Sachs병(Tay-Sachs disease)**은 리소좀 내 **hexosaminidase A** 효소 결핍으로 뇌세포에 스핑고지질의 일종인 **ganglioside($GM_2$)**가 축적되는 상염색체 열성 유전질환으로, 지적장애·시력상실·근육위축 등을 보인다.",
+        "말초 조직과 근육에서 아미노산 분해로 생성된 암모니아($NH_3$/$NH_4^+$)는 독성을 피해 **요소회로(urea cycle)**가 일어나는 간으로 이동할 때, 주로 **glutamine**(일반 말초조직)과 **alanine**(근육, 포도당-알라닌 회로) 형태로 운반된다.",
+        "신경전달물질 전구체: 생화학적으로 도파민·노르에피네프린(카테콜아민)의 전구체는 **tyrosine**, 세로토닌의 전구체는 **tryptophan**이나, 해당 원광대 모의고사 기출 정답표에서는 **tryptophan**이 정답으로 제시되었음에 유의한다."
+      ],
+      "mnemonics": "저장지방은 중성지방(TG)! 테이삭스는 Hexosaminidase A 결핍→강글리오사이드 축적! 암모니아 간 수송은 글루타민·알라닌(글·알)!",
+      "questionIds": [
+        1727,
+        1729,
+        1730,
+        1731
+      ],
+      "summary": "포유류의 저장지질(triglyceride), 리소좀 축적질환 Tay-Sachs병, 암모니아의 간 운반 형태(glutamine·alanine), 신경전달물질 전구체를 정리한다.",
+      "title": "지질 저장·축적질환 및 아미노산·질소 대사"
+    },
+    {
+      "category": "분자생물학 및 유전정보 흐름",
+      "keyPoints": [
+        "**RNA**는 피리미딘 염기로 **uracil(U)**을 가지지만 **DNA**는 uracil 대신 **thymine(T)**을 가진다(A, G, C는 공통).",
+        "**DNA 복제(replication)**의 정확도(fidelity)를 유지하는 교정(proofreading) 작용은 **DNA polymerase의 $3' \\rightarrow 5'$ exonuclease 활성**이 잘못 짝지어진 뉴클레오타이드를 제거함으로써 수행된다.",
+        "항생제 **Rifampicin**은 원핵생물의 **전사(transcription)** 단계를 억제하며, 표적은 **RNA polymerase의 $\\beta$ subunit($\\beta$ 소단위체)**이다. 반면 바이러스 등이 **RNA로부터 DNA를 합성**하는 과정은 **역전사효소(reverse transcriptase)**에 의해 촉매된다.",
+        "진핵생물 유전자의 **exon**은 **DNA**, **primary RNA transcript(pre-mRNA)**, 스플라이싱 후 **mature RNA** 모두에 존재하는 서열이다(intron은 splicing으로 제거됨). **점돌연변이**로 **종결코돈 UAA가 CAA(Gln)**로 바뀌면 번역이 멈추지 않고 계속 진행되어 정상보다 긴 단백질(예: 141개 $\\rightarrow$ 172개 아미노산)이 생성된다.",
+        "진핵생물 **mRNA**는 3' 말단에 **poly(A) tail**을 가지므로 **oligo dT(TTTT) column chromatography**를 이용하면 상보적 결합을 통해 mRNA만을 특이적으로 분리할 수 있다."
+      ],
+      "mnemonics": "RNA만 U(우라실)! 복제 교정은 DNA pol 3'→5' exo! 리팜피신은 RNA pol β 소단위! Exon은 DNA·pre-mRNA·mature 모두에! UAA→CAA는 연장 변이! mRNA 분리는 oligo dT!",
+      "questionIds": [
+        1732,
+        1733,
+        2222,
+        2223,
+        2224,
+        2225,
+        2226
+      ],
+      "summary": "DNA와 RNA 염기 차이, DNA 복제 교정 기전, 전사 억제제(Rifampicin)와 역전사효소, 엑손·종결코돈 돌연변이, oligo dT를 이용한 mRNA 분리를 정리한다.",
+      "title": "핵산 구조·복제·전사·RNA 가공 및 돌연변이"
+    }
+  ],
+  "explanations": {
+    "1489": {
+      "answer": "1",
+      "explanation": "Hemoglobin은 알로스테릭 단백질로서 산소 결합 시 양성 협동성을 나타내므로 산소 포화 곡선이 쌍곡선형이 아니라 S자형(sigmoidal)을 띤다. 쌍곡선형 곡선은 단량체 단백질인 Myoglobin의 특징이다."
+    },
+    "1724": {
+      "answer": "2",
+      "explanation": "Aldolase, Enolase, Pyruvate kinase, Phosphoglucose isomerase는 모두 해당과정(glycolysis)의 10단계에 참여하는 효소이다. 반면 Gluconokinase는 글루콘산(gluconate)을 인산화하는 효소로 해당과정에 관여하지 않는다."
+    },
+    "1725": {
+      "answer": "2",
+      "explanation": "유제품 섭취 후 소화 장애, 설사, 가스 생성이 나타나는 것은 소장의 lactase 결핍에 의한 유당불내증(lactose intolerance)의 전형적 증상이다. 유당불내증은 북유럽인보다 아시아계와 아프리카계 인구에서 유병률이 훨씬 높다."
+    },
+    "1726": {
+      "answer": "2",
+      "explanation": "지방산 산화로 간에 축적된 Acetyl-CoA는 미토콘드리아 효소인 pyruvate carboxylase를 다른 자리 입체성으로 활성화하여 피루브산의 oxaloacetate 전환 및 당신생(gluconeogenesis)을 촉진한다. 동시에 pyruvate dehydrogenase 복합체는 저해하여 당의 산화 분해를 억제한다."
+    },
+    "1727": {
+      "answer": "2",
+      "explanation": "정답표에 따라 ② tryptophan으로 채점된 문항이다. 참고로 생화학적 기전상 도파민·노르에피네프린 등 카테콜아민의 직접 전구체는 tyrosine이며, tryptophan은 세로토닌과 멜라토닌의 전구체이다."
+    },
+    "1728": {
+      "answer": "1",
+      "explanation": "헤모글로빈 $\\beta$-소단위체 6번째 아미노산인 친수성 glutamate가 소수성 valine으로 치환되면 탈산소 상태에서 헤모글로빈 중합체가 형성되어 적혈구가 낫 모양으로 변하는 Hb S 질환(겸상적혈구빈혈)이 발생한다."
+    },
+    "1729": {
+      "answer": "3",
+      "explanation": "포유류에서 에너지를 장기간 저장하기 위해 주로 피하 지방조직에 축적하는 지질 형태는 중성지방(triglyceride, triacylglycerol)이다."
+    },
+    "1730": {
+      "answer": "2",
+      "explanation": "Tay-Sachs병은 리소좀의 hexosaminidase A 효소 결핍으로 뇌 신경세포에 $GM_2$ ganglioside가 축적되는 열성 유전질환이다. Gaucher병은 glucocerebrosidase 결핍에 해당한다."
+    },
+    "1731": {
+      "answer": "2",
+      "explanation": "말초 조직에서 아미노산 대사로 생성된 유독한 암모니아는 혈중으로 안전하게 운반되기 위해 일반 말초 조직에서는 glutamine으로, 골격근에서는 포도당-알라닌 회로를 통해 alanine 형태로 간으로 이동한다."
+    },
+    "1732": {
+      "answer": "4",
+      "explanation": "DNA 복제 중 DNA polymerase가 잘못된 염기를 삽입하면 $3' \\rightarrow 5'$ exonuclease 활성(교정 기능, proofreading)을 통해 잘못 짝지어진 뉴클레오타이드를 즉시 절단·제거하여 복제 정확도(fidelity)를 높인다."
+    },
+    "1733": {
+      "answer": "2",
+      "explanation": "결핵 치료 등에 쓰이는 항생제 Rifampicin은 세균 RNA polymerase의 $\\beta$ subunit에 결합하여 전사 개시 및 신장 단계를 선택적으로 억제한다."
+    },
+    "1970": {
+      "answer": "3",
+      "explanation": "Cystine은 두 분자의 cysteine이 갖는 티올기(-SH)가 산화되어 이황화 결합(-S-S-)을 형성한 이량체 아미노산이다. Cysteine 자체는 유리 -SH기를 가지며 이황화 결합을 이룬 상태는 cystine이라 구분한다."
+    },
+    "1971": {
+      "answer": "2",
+      "explanation": "SDS-PAGE는 SDS가 단백질에 균일한 음전하를 부여하여 등전점(pI)의 영향을 배제하고 오직 분자량(크기)에 의해서만 분리한다. 단백질의 pI값에 따라 분리하는 기법은 등전점 전기영동(isoelectric focusing)이다."
+    },
+    "1972": {
+      "answer": "3",
+      "explanation": "괴혈병은 비타민 C 결핍으로 발생하며, 비타민 C는 콜라겐 합성과정에서 proline과 lysine 잔기를 수산화하는 효소의 보조인자로 필수적이므로 콜라겐 삼중나선 구조 형성이 장애를 받는다."
+    },
+    "1973": {
+      "answer": "1,3",
+      "explanation": "단백질이 변성되면 1차 구조인 펩타이드 결합은 끊어지지 않지만 2·3·4차 입체구조(수소결합·소수성 상호작용 등)가 풀리면서 내부 소수성 잔기가 노출되어 용해도가 감소(침전)하고 본래의 생리활성을 잃게 된다."
+    },
+    "1974": {
+      "answer": "5",
+      "explanation": "헤모글로빈은 4개의 소단위체가 양성 협동성을 보이는 알로스테릭 단백질이므로, 산소 분압 증가에 따라 초기에는 서서히 증가하다가 중간 구간에서 급격히 증가한 뒤 포화에 가까워지며 증가폭이 감소하는 S자형(sigmoidal) 곡선을 그린다."
+    },
+    "1975": {
+      "answer": "2",
+      "explanation": "렉틴(lectin)은 세포 표면의 당단백질이나 당지질에 포함된 특정 탄수화물(올리고당) 사슬을 특이적으로 인식·결합하여 세포 간 인지, 부착 및 신호전달을 매개한다."
+    },
+    "1976": {
+      "answer": "1",
+      "explanation": "해당과정에서 대사 흐름을 조절하는 hexokinase, phosphofructokinase-1(PFK-1), pyruvate kinase는 모두 자유에너지 변화($\\Delta G$)가 크게 음수인 비가역반응(단방향 반응)을 촉매한다."
+    },
+    "1977": {
+      "answer": "1",
+      "explanation": "G6PD(glucose 6-phosphate dehydrogenase)가 결핍되면 오탄당 인산 경로를 통한 NADPH 생성이 부족해져 적혈구 내 환원형 글루타티온(GSH)을 유지하지 못하고, 과산화수소 등 산화 손상으로 적혈구 파괴(용혈성 빈혈)가 발생한다."
+    },
+    "1978": {
+      "answer": "4",
+      "explanation": "치료하지 않은 당뇨환자는 인슐린 부족으로 간에서 포도당 신생성(gluconeogenesis)이 과도하게 증가한다. 이로 인해 TCA 회로 중간체인 oxaloacetate가 당신생 기질로 빠져나가 고갈되면서 지방산 산화로 생긴 Acetyl-CoA가 TCA 회로로 진입하지 못하고 간에 축적된다."
+    },
+    "1979": {
+      "answer": "1",
+      "explanation": "Glycerol, lactate, $\\alpha$-ketoglutarate, oxaloacetate는 모두 포도당 신생 경로로 전환될 수 있는 당신생 전구체이다. 반면 acetate(Acetyl-CoA)는 피루브산 탈수소효소 반응이 비가역적이므로 포유류에서 순(net) 포도당 합성의 전구체가 될 수 없다."
+    },
+    "2217": {
+      "answer": "5",
+      "explanation": "괴혈병은 비타민 C 결핍 시 콜라겐(collagen)의 proline·lysine 수산화 반응이 일어나지 않아 콜라겐 섬유가 정상적으로 형성되지 못함으로써 발생한다."
+    },
+    "2218": {
+      "answer": "1",
+      "explanation": "마이오글로빈(myoglobin)에서 heme 고리의 중심 철($Fe^{2+}$) 원자와 5번째 배위결합을 직접 형성하여 heme을 글로빈에 고정시키는 아미노산은 근위 히스티딘(proximal histidine, His F8)이다."
+    },
+    "2219": {
+      "answer": "4",
+      "explanation": "Michaelis-Menten 속도론에서 $K_m$은 반응속도가 $\\frac{1}{2}V_{\\max}$일 때의 기질 농도로, 효소와 기질 간의 친화성을 나타내는 지표이며 $K_m$ 값이 작을수록 친화성이 크다."
+    },
+    "2220": {
+      "answer": "3",
+      "explanation": "Michaelis-Menten 식 $V = \\frac{V_{\\max}[S]}{K_m + [S]}$에 $[S] = K_m$을 대입하면 $V = \\frac{V_{\\max}K_m}{2K_m} = \\frac{1}{2}V_{\\max}$가 된다."
+    },
+    "2221": {
+      "answer": "1",
+      "explanation": "Edman degradation은 phenylisothiocyanate(PITC)를 이용하여 펩타이드의 N-말단(N-terminal) 아미노산부터 순차적으로 절단·동정함으로써 아미노산 배열순서를 결정하는 방법이다."
+    },
+    "2222": {
+      "answer": "5",
+      "explanation": "RNA를 주형으로 상보적인 DNA를 합성하는 과정은 역전사(reverse transcription)이며, 이를 촉매하는 효소는 역전사효소(reverse transcriptase)이다."
+    },
+    "2223": {
+      "answer": "3",
+      "explanation": "Exon은 유전자 발현 시 DNA와 전사 직후의 primary RNA transcript(pre-mRNA)뿐만 아니라 intron이 splicing으로 제거된 후의 mature RNA에도 그대로 보존되어 남는 서열이다."
+    },
+    "2224": {
+      "answer": "4",
+      "explanation": "정상 단백질(141개)보다 긴 172개 아미노산의 $\\beta$-globin이 합성되었다는 것은 정상 종결코돈이 아미노산 지정 코돈으로 변해 번역이 연장되었음을 뜻한다. ④ UAA(종결코돈) $\\rightarrow$ CAA(Gln 코돈) 변이가 이에 해당한다."
+    },
+    "2225": {
+      "answer": "1",
+      "explanation": "진핵생물 mRNA는 3' 말단에 poly(A) 꼬리를 가지므로, 상보적인 oligo dT(TTTT)가 고정된 친화성 크로마토그래피 칼럼을 사용하면 mRNA만 특이적으로 결합시켜 분리할 수 있다."
+    },
+    "2226": {
+      "answer": "2",
+      "explanation": "RNA의 염기는 adenine(A), guanine(G), cytosine(C), uracil(U)로 구성되며, DNA는 uracil 대신 thymine(T)을 가진다. 따라서 RNA에만 함유된 성분은 uracil이다."
+    }
+  }
+}
