@@ -618,7 +618,9 @@
     $('themeToggleBtn').addEventListener('click', () => {
       state.dark = !state.dark;
       document.body.classList.toggle('dark', state.dark);
-      $('themeToggleBtn').textContent = state.dark ? '☀️' : '🌙';
+      const icon = state.dark ? '☀️' : '🌙';
+      $('themeToggleBtn').textContent = icon;
+      if ($('themeToggleExamBtn')) $('themeToggleExamBtn').textContent = icon;
       saveState();
     });
 
@@ -827,7 +829,10 @@
 
     // Backup Export / Import
     $('exportBackupBtn').addEventListener('click', () => {
-      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      let examsBackup = {};
+      try { examsBackup = JSON.parse(localStorage.getItem('odap_last_round_exams_v1') || '{}'); } catch (e) {}
+      const payload = { ...state, lastRoundExams: examsBackup };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
@@ -852,6 +857,9 @@
             dark: !!imported.dark,
           };
           saveState();
+          if (imported.lastRoundExams) {
+            localStorage.setItem('odap_last_round_exams_v1', JSON.stringify(imported.lastRoundExams));
+          }
           document.body.classList.toggle('dark', state.dark);
           renderSidebar();
           renderCards(false);
@@ -869,6 +877,7 @@
     if (state.dark) {
       document.body.classList.add('dark');
       $('themeToggleBtn').textContent = '☀️';
+      if ($('themeToggleExamBtn')) $('themeToggleExamBtn').textContent = '☀️';
     }
     bindEvents();
 
